@@ -1,0 +1,16 @@
+.git
+.gitignore
+.aistudio
+.env
+.env.*
+!.env.example
+node_modules
+dist
+.cache
+coverage
+*.log
+.DS_Store
+public/assets/aistudio/
+private-imports/
+tmp-exports/
+walkthrough.md

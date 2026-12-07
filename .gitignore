@@ -1,0 +1,14 @@
+node_modules/
+build/
+dist/
+coverage/
+.cache/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
+.aistudio/
+public/assets/aistudio/
+private-imports/
+tmp-exports/

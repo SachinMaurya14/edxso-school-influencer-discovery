@@ -1,0 +1,1725 @@
+{
+  "schemaVersion": "1.0.0",
+  "exportMetadata": {
+    "application": "EDXSO — School Influencer Discovery & Intelligence Platform",
+    "exportId": "exp-2a1915dfda5a05cf",
+    "exportedAt": "2026-12-07T10:59:28.511Z",
+    "format": "json",
+    "scope": "shortlist",
+    "isSubset": true,
+    "appliedFilters": null,
+    "includeReviewNotes": false,
+    "recordCounts": {
+      "exportedPosts": 4,
+      "exportedProfessionals": 5,
+      "exportedRankedProfessionals": 5,
+      "exportedUnrankedProfessionals": 0,
+      "exportedComments": 5,
+      "exportedRelationships": 5,
+      "exportedUnresolvedCommenters": 0,
+      "exportedAnalysisResults": 5,
+      "exportedShortlistedCount": 5
+    },
+    "privacyDisclosure": "Contains only discovery run records and explicitly opted-in session review metadata. Excludes session cookies, credentials, server environment variables, raw embedding vectors, and unselected source-dataset records."
+  },
+  "discoveryRun": {
+    "runId": "run-6130f661c49f4e0b",
+    "searchPhrase": "K12 B2B Sales",
+    "matchingMode": "strict_phrase",
+    "recencyWindow": "30d",
+    "customDateRange": null,
+    "targetPostCount": 5,
+    "referenceTimestamp": "2026-12-01T12:00:00.000Z",
+    "referenceClockLabel": "Synthetic fixture reference clock (2026-12-01)",
+    "startedAt": "2026-12-07T10:59:25.899Z",
+    "completedAt": "2026-12-07T10:59:25.916Z",
+    "durationMs": 17.33,
+    "extractionStatus": "partial",
+    "extractionAlgorithmVersion": "phase05-v1.0.0"
+  },
+  "sourceDataset": {
+    "datasetId": "edxso-fixture-k12-v1",
+    "datasetName": "EDXSO K-12 Discovery Evaluation Fixture (Synthetic v1.0)",
+    "providerId": "labelled_test_dataset",
+    "providerLabel": "Labelled Test Dataset (Synthetic)",
+    "sourceType": "synthetic_test",
+    "isSynthetic": true,
+    "authorisationStatus": "synthetic_test",
+    "provenanceDisclosure": "Synthetic evaluation fixture (non-real professionals and posts)."
+  },
+  "extractionSummary": {
+    "wholeRunCounts": {
+      "sourceDatasetPosts": 21,
+      "eligibleMatchingPosts": 6,
+      "selectedDiscoveredPosts": 5,
+      "availableSourceCommentsForSelectedPosts": null,
+      "retrievedCommentEvents": 41,
+      "duplicateCommentEvents": 0,
+      "resolvedUniqueProfiles": 34,
+      "uniqueProfilesWithUrl": 34,
+      "unresolvedCommenterRecords": 0,
+      "identityMergeCount": 2,
+      "identityConflictCount": 0,
+      "relationshipCount": 39,
+      "postsCompleteCoverage": 2,
+      "postsPartialCoverage": 2,
+      "postsUnknownCoverage": 1,
+      "postsUnavailableComments": 0
+    },
+    "note": "Whole-run extraction counts reflect the complete discovery run before any shortlist or filter subsetting."
+  },
+  "analysisSummary": {
+    "analysisRunId": "anrun-637293b30efda40b",
+    "status": "completed",
+    "completedAt": "2026-12-07T10:59:28.399Z",
+    "totalExtractedProfiles": 34,
+    "analysedSuccessCount": 33,
+    "rankedProfileCount": 33,
+    "insufficientEvidenceCount": 1,
+    "failedAnalysisCount": 0,
+    "highRelevanceCount": 4,
+    "moderateRelevanceCount": 17,
+    "lowRelevanceCount": 12,
+    "manualReviewCount": 3
+  },
+  "modelMetadata": {
+    "modelId": "Xenova/all-MiniLM-L6-v2",
+    "modelRevision": "751bff37182d3f1213fa05d7196b954e230abad9",
+    "embeddingAlgorithm": "transformers_js_onnx_mean_l2",
+    "embeddingDimension": 384,
+    "prototypeLibraryVersion": "taxonomy-v1.0.0",
+    "rankingConfigVersion": "ranking-v1.0.0",
+    "isFallbackModel": false
+  },
+  "rankingConfiguration": {
+    "rankingConfigVersion": "ranking-v1.0.0",
+    "dimensionWeights": {
+      "school_ecosystem_relevance": 0.35,
+      "decision_maker_access": 0.25,
+      "multi_school_involvement": 0.2,
+      "target_role_alignment": 0.15,
+      "topic_engagement_relevance": 0.05
+    },
+    "relevanceBandThresholds": {
+      "highMin": 75,
+      "moderateMin": 50
+    },
+    "confidenceNote": "Evidence confidence (0–100) is a separate heuristic evidence-quality index, not a calibrated probability."
+  },
+  "coverage": {
+    "completenessBasis": "synthetic_fixture_declared",
+    "isSyntheticFixture": true,
+    "paginationComplete": true,
+    "postsEvaluatedPages": 1,
+    "commentsEvaluatedPages": 2,
+    "profilesEvaluatedPages": 1,
+    "knownTotalPostsIncluded": 4,
+    "knownTotalPostsExcluded": 1,
+    "knownTotalDenominator": 47,
+    "retrievedWithinKnownDenominator": 34,
+    "supportedCoveragePercent": 72.3,
+    "coverageDisclosure": "72.3% (34/47 comments) across 4 selected posts with known denominators (1 post with unknown totals excluded); based on synthetic fixture declared totals."
+  },
+  "posts": [
+    {
+      "postId": "post-syn-01",
+      "sourcePostId": "urn:li:activity:syn-700101",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700101",
+      "originalUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700101/",
+      "author": "Synthetic Author 01 · K-12 Revenue Advisory",
+      "publishedAt": "2026-11-29T14:20:00.000Z",
+      "contentSnippet": "What actually shortens K12 B2B Sales cycles across multi-school groups? In 2026, enterprise pitches stall unless advisors validate curriculum fit with campus principals before board budget sign-off.",
+      "retrievalOrder": 1,
+      "matchEvidence": {
+        "strategy": "strict_phrase",
+        "normalizedQuery": "K12 B2B Sales",
+        "matchedText": "K12 B2B Sales",
+        "matchedTerms": [
+          "k12",
+          "b2b",
+          "sales"
+        ],
+        "supportingSnippet": "What actually shortens K12 B2B Sales cycles across multi-school groups? In 2026, enterprise pitches stall unless advisors validate curriculum fit with campus principals before board budget sign-off.",
+        "matchStatus": "exact_phrase",
+        "lexicalScore": null,
+        "qualificationReason": "Exact normalised phrase match (\"K12 B2B Sales\") found in authorised post content snippet."
+      },
+      "retrievedCommentCount": 11,
+      "duplicateCommentCount": 0,
+      "uniqueResolvedProfessionalCount": 10,
+      "unresolvedCommenterCount": 0,
+      "knownCommentTotal": 11,
+      "commentCompleteness": "complete",
+      "coverageWarning": null,
+      "sourceType": "synthetic_test",
+      "sourceName": "EDXSO Labelled Synthetic Fixture",
+      "isSynthetic": true
+    },
+    {
+      "postId": "post-syn-02",
+      "sourcePostId": "urn:li:activity:syn-700102",
+      "postUrl": "https://www.linkedin.invalid/posts/syn-author-02_k12-b2b-sales-district-pilots",
+      "originalUrl": "https://linkedin.invalid/posts/syn-author-02_k12-b2b-sales-district-pilots?utm_source=share",
+      "author": "Synthetic Author 02 · District Growth Forum",
+      "publishedAt": "2026-11-26T09:15:00.000Z",
+      "contentSnippet": "Lessons from 40 K12 B2B Sales pilots this semester: independent school directors and former principals care far more about teacher onboarding friction than feature checklists.",
+      "retrievalOrder": 2,
+      "matchEvidence": {
+        "strategy": "strict_phrase",
+        "normalizedQuery": "K12 B2B Sales",
+        "matchedText": "K12 B2B Sales",
+        "matchedTerms": [
+          "k12",
+          "b2b",
+          "sales"
+        ],
+        "supportingSnippet": "Lessons from 40 K12 B2B Sales pilots this semester: independent school directors and former principals care far more about teacher onboarding friction than feature checklists.",
+        "matchStatus": "exact_phrase",
+        "lexicalScore": null,
+        "qualificationReason": "Exact normalised phrase match (\"K12 B2B Sales\") found in authorised post content snippet."
+      },
+      "retrievedCommentCount": 9,
+      "duplicateCommentCount": 0,
+      "uniqueResolvedProfessionalCount": 8,
+      "unresolvedCommenterCount": 0,
+      "knownCommentTotal": 16,
+      "commentCompleteness": "partial",
+      "coverageWarning": "Partial comment coverage: retrieved 9 of 16 source-reported comments.",
+      "sourceType": "synthetic_test",
+      "sourceName": "EDXSO Labelled Synthetic Fixture",
+      "isSynthetic": true
+    },
+    {
+      "postId": "post-syn-03",
+      "sourcePostId": "urn:li:activity:syn-700103",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700103",
+      "originalUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700103",
+      "author": "Synthetic Author 03 · Independent Schools Network",
+      "publishedAt": "2026-11-22T16:40:00.000Z",
+      "contentSnippet": "Why channel partnerships outperform cold outbound in K12 B2B Sales: school consultants and academy trustees already hold multi-year credibility with school owners.",
+      "retrievalOrder": 3,
+      "matchEvidence": {
+        "strategy": "strict_phrase",
+        "normalizedQuery": "K12 B2B Sales",
+        "matchedText": "K12 B2B Sales",
+        "matchedTerms": [
+          "k12",
+          "b2b",
+          "sales"
+        ],
+        "supportingSnippet": "Why channel partnerships outperform cold outbound in K12 B2B Sales: school consultants and academy trustees already hold multi-year credibility with school owners.",
+        "matchStatus": "exact_phrase",
+        "lexicalScore": null,
+        "qualificationReason": "Exact normalised phrase match (\"K12 B2B Sales\") found in authorised post content snippet."
+      },
+      "retrievedCommentCount": 8,
+      "duplicateCommentCount": 0,
+      "uniqueResolvedProfessionalCount": 8,
+      "unresolvedCommenterCount": 0,
+      "knownCommentTotal": 8,
+      "commentCompleteness": "complete",
+      "coverageWarning": null,
+      "sourceType": "synthetic_test",
+      "sourceName": "EDXSO Labelled Synthetic Fixture",
+      "isSynthetic": true
+    },
+    {
+      "postId": "post-syn-05",
+      "sourcePostId": "urn:li:activity:syn-700105",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700105",
+      "originalUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700105",
+      "author": "Synthetic Author 05 · Campus Partnerships Desk",
+      "publishedAt": "2026-11-12T13:30:00.000Z",
+      "contentSnippet": "Common RFP mistakes in K12 B2B Sales: vendors pitch central IT without aligning academic advisors, parent trustees, or regional headteachers.",
+      "retrievalOrder": 5,
+      "matchEvidence": {
+        "strategy": "strict_phrase",
+        "normalizedQuery": "K12 B2B Sales",
+        "matchedText": "K12 B2B Sales",
+        "matchedTerms": [
+          "k12",
+          "b2b",
+          "sales"
+        ],
+        "supportingSnippet": "Common RFP mistakes in K12 B2B Sales: vendors pitch central IT without aligning academic advisors, parent trustees, or regional headteachers.",
+        "matchStatus": "exact_phrase",
+        "lexicalScore": null,
+        "qualificationReason": "Exact normalised phrase match (\"K12 B2B Sales\") found in authorised post content snippet."
+      },
+      "retrievedCommentCount": 6,
+      "duplicateCommentCount": 0,
+      "uniqueResolvedProfessionalCount": 6,
+      "unresolvedCommenterCount": 0,
+      "knownCommentTotal": 12,
+      "commentCompleteness": "partial",
+      "coverageWarning": "Partial comment coverage: retrieved 6 of 12 source-reported comments.",
+      "sourceType": "synthetic_test",
+      "sourceName": "EDXSO Labelled Synthetic Fixture",
+      "isSynthetic": true
+    }
+  ],
+  "professionals": [
+    {
+      "profileId": "res-prof-2e714d37f0ce",
+      "extractionOrder": 21,
+      "sourceRecordIds": [
+        "prof-syn-23"
+      ],
+      "sourceProfileIds": [
+        "src-prof-023"
+      ],
+      "name": "Omar Farooq (Synthetic #23)",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-inst-partner-23",
+      "originalProfileUrls": [
+        "https://www.linkedin.invalid/in/syn-inst-partner-23/"
+      ],
+      "currentRole": "Head of Institutional Partnerships (K-12)",
+      "organisation": "Global Schools Alliance (Synthetic)",
+      "location": "London, UK",
+      "headlineOrSummary": "Building institutional partnerships between school federations, accreditation bodies, and learning platforms.",
+      "professionalEvidence": "Facilitates introductions with 40+ school group CEOs.",
+      "dataCompleteness": {
+        "hasRole": true,
+        "hasOrganisation": true,
+        "hasLocation": true,
+        "hasSummary": true,
+        "missingFields": []
+      },
+      "fieldConflicts": [],
+      "associatedPostIds": [
+        "post-syn-03"
+      ],
+      "associatedCommentIds": [
+        "cmt-syn-025"
+      ],
+      "distinctPostCount": 1,
+      "commentCount": 1,
+      "identityEvidence": {
+        "matchBasis": "single_record",
+        "mergedRecordCount": 1,
+        "sourceRecordIds": [
+          "prof-syn-23"
+        ],
+        "sourceProfileIds": [
+          "src-prof-023"
+        ],
+        "canonicalProfileUrl": "https://www.linkedin.invalid/in/syn-inst-partner-23",
+        "originalProfileUrls": [
+          "https://www.linkedin.invalid/in/syn-inst-partner-23/"
+        ],
+        "note": "Single source profile record (prof-syn-23) verified via canonical URL https://www.linkedin.invalid/in/syn-inst-partner-23."
+      },
+      "shortlisted": true,
+      "sourceType": "synthetic_test",
+      "isSynthetic": true
+    },
+    {
+      "profileId": "res-prof-25ac1ea9ec34",
+      "extractionOrder": 14,
+      "sourceRecordIds": [
+        "prof-syn-20"
+      ],
+      "sourceProfileIds": [
+        "src-prof-020"
+      ],
+      "name": "Dr. Evelyn Harper (Synthetic #20)",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-academic-adv-20",
+      "originalProfileUrls": [
+        "https://www.linkedin.invalid/in/syn-academic-adv-20/"
+      ],
+      "currentRole": "Multi-School Academic Advisor",
+      "organisation": "Heartland Schools Cooperative (Synthetic)",
+      "location": "Minneapolis, MN",
+      "headlineOrSummary": "Supporting curriculum alignment and instructional evaluation for 19 member K-12 schools.",
+      "professionalEvidence": "Publishes annual school curriculum effectiveness review.",
+      "dataCompleteness": {
+        "hasRole": true,
+        "hasOrganisation": true,
+        "hasLocation": true,
+        "hasSummary": true,
+        "missingFields": []
+      },
+      "fieldConflicts": [],
+      "associatedPostIds": [
+        "post-syn-02"
+      ],
+      "associatedCommentIds": [
+        "cmt-syn-016"
+      ],
+      "distinctPostCount": 1,
+      "commentCount": 1,
+      "identityEvidence": {
+        "matchBasis": "single_record",
+        "mergedRecordCount": 1,
+        "sourceRecordIds": [
+          "prof-syn-20"
+        ],
+        "sourceProfileIds": [
+          "src-prof-020"
+        ],
+        "canonicalProfileUrl": "https://www.linkedin.invalid/in/syn-academic-adv-20",
+        "originalProfileUrls": [
+          "https://www.linkedin.invalid/in/syn-academic-adv-20/"
+        ],
+        "note": "Single source profile record (prof-syn-20) verified via canonical URL https://www.linkedin.invalid/in/syn-academic-adv-20."
+      },
+      "shortlisted": true,
+      "sourceType": "synthetic_test",
+      "isSynthetic": true
+    },
+    {
+      "profileId": "res-prof-15e0655e1704",
+      "extractionOrder": 10,
+      "sourceRecordIds": [
+        "prof-syn-49"
+      ],
+      "sourceProfileIds": [
+        "src-prof-049"
+      ],
+      "name": "Jordan Patel (Synthetic)",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-jordan-patel-schools-49",
+      "originalProfileUrls": [
+        "https://www.linkedin.invalid/in/syn-jordan-patel-schools-49/"
+      ],
+      "currentRole": "School Network Procurement Advisor",
+      "organisation": "Crown Academy Schools Trust (Synthetic)",
+      "location": "Leeds, UK",
+      "headlineOrSummary": "Advising 15 K-12 academies on multi-year EdTech procurement and contract governance.",
+      "professionalEvidence": "Leads annual supplier vetting for trust principals.",
+      "dataCompleteness": {
+        "hasRole": true,
+        "hasOrganisation": true,
+        "hasLocation": true,
+        "hasSummary": true,
+        "missingFields": []
+      },
+      "fieldConflicts": [],
+      "associatedPostIds": [
+        "post-syn-01"
+      ],
+      "associatedCommentIds": [
+        "cmt-syn-011"
+      ],
+      "distinctPostCount": 1,
+      "commentCount": 1,
+      "identityEvidence": {
+        "matchBasis": "single_record",
+        "mergedRecordCount": 1,
+        "sourceRecordIds": [
+          "prof-syn-49"
+        ],
+        "sourceProfileIds": [
+          "src-prof-049"
+        ],
+        "canonicalProfileUrl": "https://www.linkedin.invalid/in/syn-jordan-patel-schools-49",
+        "originalProfileUrls": [
+          "https://www.linkedin.invalid/in/syn-jordan-patel-schools-49/"
+        ],
+        "note": "Single source profile record (prof-syn-49) verified via canonical URL https://www.linkedin.invalid/in/syn-jordan-patel-schools-49."
+      },
+      "shortlisted": true,
+      "sourceType": "synthetic_test",
+      "isSynthetic": true
+    },
+    {
+      "profileId": "res-prof-c5706d3c31a5",
+      "extractionOrder": 30,
+      "sourceRecordIds": [
+        "prof-syn-03"
+      ],
+      "sourceProfileIds": [
+        "src-prof-003"
+      ],
+      "name": "Priya Subramanian (Synthetic #03)",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-consultant-03",
+      "originalProfileUrls": [
+        "https://www.linkedin.invalid/in/syn-consultant-03/"
+      ],
+      "currentRole": "School Transformation Consultant",
+      "organisation": "Beacon Learning Advisors (Synthetic)",
+      "location": "Bengaluru, IN",
+      "headlineOrSummary": "Working with K-12 trustees and principals across 25 CBSE and IB schools.",
+      "professionalEvidence": "Leads academic audit panels for multi-city school chains.",
+      "dataCompleteness": {
+        "hasRole": true,
+        "hasOrganisation": true,
+        "hasLocation": true,
+        "hasSummary": true,
+        "missingFields": []
+      },
+      "fieldConflicts": [],
+      "associatedPostIds": [
+        "post-syn-05"
+      ],
+      "associatedCommentIds": [
+        "cmt-syn-036"
+      ],
+      "distinctPostCount": 1,
+      "commentCount": 1,
+      "identityEvidence": {
+        "matchBasis": "single_record",
+        "mergedRecordCount": 1,
+        "sourceRecordIds": [
+          "prof-syn-03"
+        ],
+        "sourceProfileIds": [
+          "src-prof-003"
+        ],
+        "canonicalProfileUrl": "https://www.linkedin.invalid/in/syn-consultant-03",
+        "originalProfileUrls": [
+          "https://www.linkedin.invalid/in/syn-consultant-03/"
+        ],
+        "note": "Single source profile record (prof-syn-03) verified via canonical URL https://www.linkedin.invalid/in/syn-consultant-03."
+      },
+      "shortlisted": true,
+      "sourceType": "synthetic_test",
+      "isSynthetic": true
+    },
+    {
+      "profileId": "res-prof-773c8c526245",
+      "extractionOrder": 31,
+      "sourceRecordIds": [
+        "prof-syn-05"
+      ],
+      "sourceProfileIds": [
+        "src-prof-005"
+      ],
+      "name": "Hannah Lindqvist (Synthetic #05)",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-former-principal-05",
+      "originalProfileUrls": [
+        "https://www.linkedin.invalid/in/syn-former-principal-05/"
+      ],
+      "currentRole": "Principal Emeritus & Governance Fellow",
+      "organisation": "Nordic-UK Schools Forum (Synthetic)",
+      "location": "London, UK",
+      "headlineOrSummary": "Former headteacher of three secondary academies advising school boards on leadership hiring and vendor evaluation.",
+      "professionalEvidence": "Sits on two multi-academy trust advisory panels.",
+      "dataCompleteness": {
+        "hasRole": true,
+        "hasOrganisation": true,
+        "hasLocation": true,
+        "hasSummary": true,
+        "missingFields": []
+      },
+      "fieldConflicts": [],
+      "associatedPostIds": [
+        "post-syn-05"
+      ],
+      "associatedCommentIds": [
+        "cmt-syn-037"
+      ],
+      "distinctPostCount": 1,
+      "commentCount": 1,
+      "identityEvidence": {
+        "matchBasis": "single_record",
+        "mergedRecordCount": 1,
+        "sourceRecordIds": [
+          "prof-syn-05"
+        ],
+        "sourceProfileIds": [
+          "src-prof-005"
+        ],
+        "canonicalProfileUrl": "https://www.linkedin.invalid/in/syn-former-principal-05",
+        "originalProfileUrls": [
+          "https://www.linkedin.invalid/in/syn-former-principal-05/"
+        ],
+        "note": "Single source profile record (prof-syn-05) verified via canonical URL https://www.linkedin.invalid/in/syn-former-principal-05."
+      },
+      "shortlisted": true,
+      "sourceType": "synthetic_test",
+      "isSynthetic": true
+    }
+  ],
+  "comments": [
+    {
+      "commentId": "cmt-syn-011",
+      "sourceCommentId": "src-cmt-0011",
+      "postId": "post-syn-01",
+      "resolvedProfileId": "res-prof-15e0655e1704",
+      "sourceProfileId": "src-prof-049",
+      "commenterProfileId": "prof-syn-49",
+      "identityResolutionStatus": "resolved",
+      "publishedAt": "2026-11-30T10:35:00.000Z",
+      "permittedCommentText": "In our 15-academy trust, joint procurement rubrics are shared with principals every January.",
+      "parentCommentId": null,
+      "sourceType": "synthetic_test",
+      "isSynthetic": true
+    },
+    {
+      "commentId": "cmt-syn-016",
+      "sourceCommentId": "src-cmt-0016",
+      "postId": "post-syn-02",
+      "resolvedProfileId": "res-prof-25ac1ea9ec34",
+      "sourceProfileId": "src-prof-020",
+      "commenterProfileId": "prof-syn-20",
+      "identityResolutionStatus": "resolved",
+      "publishedAt": "2026-11-26T14:25:00.000Z",
+      "permittedCommentText": "Academic advisors across our 19-school cooperative look for measurable teacher prep savings.",
+      "parentCommentId": null,
+      "sourceType": "synthetic_test",
+      "isSynthetic": true
+    },
+    {
+      "commentId": "cmt-syn-025",
+      "sourceCommentId": "src-cmt-0025",
+      "postId": "post-syn-03",
+      "resolvedProfileId": "res-prof-2e714d37f0ce",
+      "sourceProfileId": "src-prof-023",
+      "commenterProfileId": "prof-syn-23",
+      "identityResolutionStatus": "resolved",
+      "publishedAt": "2026-11-23T08:20:00.000Z",
+      "permittedCommentText": "Institutional partnerships with regional school associations create durable trust compared to cold outreach.",
+      "parentCommentId": null,
+      "sourceType": "synthetic_test",
+      "isSynthetic": true
+    },
+    {
+      "commentId": "cmt-syn-036",
+      "sourceCommentId": "src-cmt-0036",
+      "postId": "post-syn-05",
+      "resolvedProfileId": "res-prof-c5706d3c31a5",
+      "sourceProfileId": "src-prof-003",
+      "commenterProfileId": "prof-syn-03",
+      "identityResolutionStatus": "resolved",
+      "publishedAt": "2026-11-12T14:15:00.000Z",
+      "permittedCommentText": "Every failed K-12 RFP I audited last year skipped academic advisor consultation before drafting specs.",
+      "parentCommentId": null,
+      "sourceType": "synthetic_test",
+      "isSynthetic": true
+    },
+    {
+      "commentId": "cmt-syn-037",
+      "sourceCommentId": "src-cmt-0037",
+      "postId": "post-syn-05",
+      "resolvedProfileId": "res-prof-773c8c526245",
+      "sourceProfileId": "src-prof-005",
+      "commenterProfileId": "prof-syn-05",
+      "identityResolutionStatus": "resolved",
+      "publishedAt": "2026-11-12T15:30:00.000Z",
+      "permittedCommentText": "Headteachers need clarity on classroom impact before IT checks integration checkboxes.",
+      "parentCommentId": null,
+      "sourceType": "synthetic_test",
+      "isSynthetic": true
+    }
+  ],
+  "relationships": [
+    {
+      "relationshipId": "rel_post-syn-01__res-prof-15e0655e1704",
+      "postId": "post-syn-01",
+      "resolvedProfileId": "res-prof-15e0655e1704",
+      "associatedCommentCount": 1,
+      "associatedCommentIds": [
+        "cmt-syn-011"
+      ]
+    },
+    {
+      "relationshipId": "rel_post-syn-02__res-prof-25ac1ea9ec34",
+      "postId": "post-syn-02",
+      "resolvedProfileId": "res-prof-25ac1ea9ec34",
+      "associatedCommentCount": 1,
+      "associatedCommentIds": [
+        "cmt-syn-016"
+      ]
+    },
+    {
+      "relationshipId": "rel_post-syn-03__res-prof-2e714d37f0ce",
+      "postId": "post-syn-03",
+      "resolvedProfileId": "res-prof-2e714d37f0ce",
+      "associatedCommentCount": 1,
+      "associatedCommentIds": [
+        "cmt-syn-025"
+      ]
+    },
+    {
+      "relationshipId": "rel_post-syn-05__res-prof-773c8c526245",
+      "postId": "post-syn-05",
+      "resolvedProfileId": "res-prof-773c8c526245",
+      "associatedCommentCount": 1,
+      "associatedCommentIds": [
+        "cmt-syn-037"
+      ]
+    },
+    {
+      "relationshipId": "rel_post-syn-05__res-prof-c5706d3c31a5",
+      "postId": "post-syn-05",
+      "resolvedProfileId": "res-prof-c5706d3c31a5",
+      "associatedCommentCount": 1,
+      "associatedCommentIds": [
+        "cmt-syn-036"
+      ]
+    }
+  ],
+  "unresolvedCommenters": [],
+  "identityConflicts": [],
+  "analysisResults": [
+    {
+      "analysisId": "an-f1fe66c5efcb",
+      "resolvedProfileId": "res-prof-2e714d37f0ce",
+      "rank": 1,
+      "status": "completed",
+      "primaryCategory": "school_network_partnerships",
+      "primaryCategoryLabel": "School Network / Partnerships",
+      "secondaryCategories": [
+        {
+          "categoryId": "other_school_ecosystem_professional",
+          "categoryLabel": "Other School Ecosystem Professional",
+          "similarity": 0.7064
+        }
+      ],
+      "competingNegativeCategory": {
+        "categoryId": "unrelated_business_professional",
+        "categoryLabel": "Unrelated Business Professional",
+        "similarity": 0.5287
+      },
+      "classificationAmbiguous": false,
+      "relevanceScore": 80,
+      "unroundedRelevanceScore": 80.31312,
+      "supportedScoreRange": {
+        "min": 80.3,
+        "max": 80.3
+      },
+      "relevanceBand": "high",
+      "dimensions": [
+        {
+          "key": "school_ecosystem_relevance",
+          "label": "School Ecosystem Relevance",
+          "weight": 0.35,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.7037,
+          "rawNegativeSimilarity": 0.4784,
+          "contrastiveMargin": 0.2252,
+          "normalizedValue": 0.911406,
+          "contribution": 31.89921,
+          "evidenceRefIds": [
+            "ev-4d37f0ce-1",
+            "ev-4d37f0ce-2",
+            "ev-4d37f0ce-3",
+            "ev-4d37f0ce-4"
+          ],
+          "note": "Strong positive semantic alignment over competing non-school context (margin +0.23)."
+        },
+        {
+          "key": "decision_maker_access",
+          "label": "Decision-Maker Access & Authority",
+          "weight": 0.25,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.5647,
+          "rawNegativeSimilarity": 0.4433,
+          "contrastiveMargin": 0.1214,
+          "normalizedValue": 0.641294,
+          "contribution": 16.03235,
+          "evidenceRefIds": [
+            "ev-4d37f0ce-1",
+            "ev-4d37f0ce-2",
+            "ev-4d37f0ce-3",
+            "ev-4d37f0ce-4"
+          ],
+          "note": "Moderate positive semantic alignment in available occupational text (margin +0.12)."
+        },
+        {
+          "key": "multi_school_involvement",
+          "label": "Multi-School Involvement",
+          "weight": 0.2,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.662,
+          "rawNegativeSimilarity": 0.438,
+          "contrastiveMargin": 0.2241,
+          "normalizedValue": 0.909503,
+          "contribution": 18.19006,
+          "evidenceRefIds": [
+            "ev-4d37f0ce-1",
+            "ev-4d37f0ce-2",
+            "ev-4d37f0ce-3",
+            "ev-4d37f0ce-4"
+          ],
+          "note": "Strong positive semantic alignment over competing non-school context (margin +0.22)."
+        },
+        {
+          "key": "target_role_alignment",
+          "label": "Target Professional-Role Alignment",
+          "weight": 0.15,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.7493,
+          "rawNegativeSimilarity": 0.5287,
+          "contrastiveMargin": 0.2206,
+          "normalizedValue": 0.9461,
+          "contribution": 14.191500000000001,
+          "evidenceRefIds": [
+            "ev-4d37f0ce-1",
+            "ev-4d37f0ce-2",
+            "ev-4d37f0ce-3",
+            "ev-4d37f0ce-4"
+          ],
+          "note": "Primary semantic alignment with \"School Network / Partnerships\" (positive-vs-negative margin +0.22)."
+        },
+        {
+          "key": "topic_engagement_relevance",
+          "label": "Topic Engagement Relevance",
+          "weight": 0.05,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.0201,
+          "rawNegativeSimilarity": null,
+          "contrastiveMargin": null,
+          "normalizedValue": 0,
+          "contribution": 0,
+          "evidenceRefIds": [
+            "ev-4d37f0ce-5"
+          ],
+          "note": "Semantic alignment between commenter's own comment statements and the search phrase (capped at 5% weight)."
+        }
+      ],
+      "evidenceConfidence": {
+        "index": 100,
+        "band": "high",
+        "availableFieldCount": 4,
+        "totalExpectedFields": 4,
+        "assessedDimensionCount": 5,
+        "classificationAmbiguous": false,
+        "hasFieldConflicts": false,
+        "missingEvidence": [],
+        "conflictWarnings": [],
+        "manualReviewRecommended": false,
+        "manualReviewReasons": [],
+        "methodologyNote": "Heuristic evidence-quality index (0–100) reflecting supplied professional field availability, substantive description depth, dimension coverage, classification clarity, and field conflicts. Not a statistically calibrated probability."
+      },
+      "explanation": "Strong semantic alignment with School Network / Partnerships (with secondary alignment to Other School Ecosystem Professional), scoring 80/100. Assessment is grounded in supplied role \"Head of Institutional Partnerships (K-12)\" at \"Global Schools Alliance (Synthetic)\" and supplied professional summary and supplied background evidence note. Primary score contributions come from School Ecosystem Relevance (+31.9) and Multi-School Involvement (+18.2). Evidence confidence is high (100/100); comment activity indicates thread engagement only and is not treated as verified decision-maker access.",
+      "evidenceReferences": [
+        {
+          "id": "ev-4d37f0ce-1",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-23",
+          "sourceField": "currentRole",
+          "excerpt": "Head of Institutional Partnerships (K-12)",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "target_role_alignment",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-4d37f0ce-2",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-23",
+          "sourceField": "organisation",
+          "excerpt": "Global Schools Alliance (Synthetic)",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-4d37f0ce-3",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-23",
+          "sourceField": "headlineOrSummary",
+          "excerpt": "Building institutional partnerships between school federations, accreditation bodies, and learning platforms.",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-4d37f0ce-4",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-23",
+          "sourceField": "professionalEvidence",
+          "excerpt": "Facilitates introductions with 40+ school group CEOs.",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-4d37f0ce-5",
+          "sourceRecordType": "comment",
+          "sourceRecordId": "cmt-syn-025",
+          "sourceField": "comment.content",
+          "excerpt": "Institutional partnerships with regional school associations create durable trust compared to cold outreach.",
+          "postId": "post-syn-03",
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "topic_engagement_relevance",
+          "claimType": "explicit_source_fact"
+        }
+      ],
+      "missingInformationWarnings": [],
+      "conflictWarnings": [],
+      "manualReviewRecommended": false,
+      "modelId": "Xenova/all-MiniLM-L6-v2",
+      "modelRevision": "751bff37182d3f1213fa05d7196b954e230abad9",
+      "rankingConfigVersion": "ranking-v1.0.0",
+      "analysedAt": "2026-12-07T10:59:28.174Z",
+      "error": null
+    },
+    {
+      "analysisId": "an-5452c15537fa",
+      "resolvedProfileId": "res-prof-25ac1ea9ec34",
+      "rank": 2,
+      "status": "completed",
+      "primaryCategory": "multi_school_advisor",
+      "primaryCategoryLabel": "Multi-School Academic / Ops Advisor",
+      "secondaryCategories": [
+        {
+          "categoryId": "school_education_consultant",
+          "categoryLabel": "School / Education Consultant",
+          "similarity": 0.6243
+        },
+        {
+          "categoryId": "other_school_ecosystem_professional",
+          "categoryLabel": "Other School Ecosystem Professional",
+          "similarity": 0.6207
+        }
+      ],
+      "competingNegativeCategory": {
+        "categoryId": "individual_tutor",
+        "categoryLabel": "Individual Tutor (Non-Institutional)",
+        "similarity": 0.3843
+      },
+      "classificationAmbiguous": false,
+      "relevanceScore": 80,
+      "unroundedRelevanceScore": 79.528155,
+      "supportedScoreRange": {
+        "min": 79.5,
+        "max": 79.5
+      },
+      "relevanceBand": "high",
+      "dimensions": [
+        {
+          "key": "school_ecosystem_relevance",
+          "label": "School Ecosystem Relevance",
+          "weight": 0.35,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.5915,
+          "rawNegativeSimilarity": 0.3281,
+          "contrastiveMargin": 0.2634,
+          "normalizedValue": 0.899738,
+          "contribution": 31.490830000000003,
+          "evidenceRefIds": [
+            "ev-1ea9ec34-1",
+            "ev-1ea9ec34-2",
+            "ev-1ea9ec34-3",
+            "ev-1ea9ec34-4"
+          ],
+          "note": "Strong positive semantic alignment over competing non-school context (margin +0.26)."
+        },
+        {
+          "key": "decision_maker_access",
+          "label": "Decision-Maker Access & Authority",
+          "weight": 0.25,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.4779,
+          "rawNegativeSimilarity": 0.3412,
+          "contrastiveMargin": 0.1368,
+          "normalizedValue": 0.573263,
+          "contribution": 14.331574999999999,
+          "evidenceRefIds": [
+            "ev-1ea9ec34-1",
+            "ev-1ea9ec34-2",
+            "ev-1ea9ec34-3",
+            "ev-1ea9ec34-4"
+          ],
+          "note": "Moderate positive semantic alignment in available occupational text (margin +0.14)."
+        },
+        {
+          "key": "multi_school_involvement",
+          "label": "Multi-School Involvement",
+          "weight": 0.2,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.6233,
+          "rawNegativeSimilarity": 0.3566,
+          "contrastiveMargin": 0.2667,
+          "normalizedValue": 0.939084,
+          "contribution": 18.78168,
+          "evidenceRefIds": [
+            "ev-1ea9ec34-1",
+            "ev-1ea9ec34-2",
+            "ev-1ea9ec34-3",
+            "ev-1ea9ec34-4"
+          ],
+          "note": "Strong positive semantic alignment over competing non-school context (margin +0.27)."
+        },
+        {
+          "key": "target_role_alignment",
+          "label": "Target Professional-Role Alignment",
+          "weight": 0.15,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.6755,
+          "rawNegativeSimilarity": 0.3843,
+          "contrastiveMargin": 0.2912,
+          "normalizedValue": 0.994938,
+          "contribution": 14.92407,
+          "evidenceRefIds": [
+            "ev-1ea9ec34-1",
+            "ev-1ea9ec34-2",
+            "ev-1ea9ec34-3",
+            "ev-1ea9ec34-4"
+          ],
+          "note": "Primary semantic alignment with \"Multi-School Academic / Ops Advisor\" (positive-vs-negative margin +0.29)."
+        },
+        {
+          "key": "topic_engagement_relevance",
+          "label": "Topic Engagement Relevance",
+          "weight": 0.05,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.0721,
+          "rawNegativeSimilarity": null,
+          "contrastiveMargin": null,
+          "normalizedValue": 0,
+          "contribution": 0,
+          "evidenceRefIds": [
+            "ev-1ea9ec34-5"
+          ],
+          "note": "Semantic alignment between commenter's own comment statements and the search phrase (capped at 5% weight)."
+        }
+      ],
+      "evidenceConfidence": {
+        "index": 100,
+        "band": "high",
+        "availableFieldCount": 4,
+        "totalExpectedFields": 4,
+        "assessedDimensionCount": 5,
+        "classificationAmbiguous": false,
+        "hasFieldConflicts": false,
+        "missingEvidence": [],
+        "conflictWarnings": [],
+        "manualReviewRecommended": false,
+        "manualReviewReasons": [],
+        "methodologyNote": "Heuristic evidence-quality index (0–100) reflecting supplied professional field availability, substantive description depth, dimension coverage, classification clarity, and field conflicts. Not a statistically calibrated probability."
+      },
+      "explanation": "Strong semantic alignment with Multi-School Academic / Ops Advisor (with secondary alignment to School / Education Consultant and Other School Ecosystem Professional), scoring 80/100. Assessment is grounded in supplied role \"Multi-School Academic Advisor\" at \"Heartland Schools Cooperative (Synthetic)\" and supplied professional summary and supplied background evidence note. Primary score contributions come from School Ecosystem Relevance (+31.5) and Multi-School Involvement (+18.8). Evidence confidence is high (100/100); comment activity indicates thread engagement only and is not treated as verified decision-maker access.",
+      "evidenceReferences": [
+        {
+          "id": "ev-1ea9ec34-1",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-20",
+          "sourceField": "currentRole",
+          "excerpt": "Multi-School Academic Advisor",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "target_role_alignment",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-1ea9ec34-2",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-20",
+          "sourceField": "organisation",
+          "excerpt": "Heartland Schools Cooperative (Synthetic)",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-1ea9ec34-3",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-20",
+          "sourceField": "headlineOrSummary",
+          "excerpt": "Supporting curriculum alignment and instructional evaluation for 19 member K-12 schools.",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-1ea9ec34-4",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-20",
+          "sourceField": "professionalEvidence",
+          "excerpt": "Publishes annual school curriculum effectiveness review.",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-1ea9ec34-5",
+          "sourceRecordType": "comment",
+          "sourceRecordId": "cmt-syn-016",
+          "sourceField": "comment.content",
+          "excerpt": "Academic advisors across our 19-school cooperative look for measurable teacher prep savings.",
+          "postId": "post-syn-02",
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "topic_engagement_relevance",
+          "claimType": "explicit_source_fact"
+        }
+      ],
+      "missingInformationWarnings": [],
+      "conflictWarnings": [],
+      "manualReviewRecommended": false,
+      "modelId": "Xenova/all-MiniLM-L6-v2",
+      "modelRevision": "751bff37182d3f1213fa05d7196b954e230abad9",
+      "rankingConfigVersion": "ranking-v1.0.0",
+      "analysedAt": "2026-12-07T10:59:28.042Z",
+      "error": null
+    },
+    {
+      "analysisId": "an-1a9beac4cc98",
+      "resolvedProfileId": "res-prof-15e0655e1704",
+      "rank": 3,
+      "status": "completed",
+      "primaryCategory": "school_procurement_decision_support",
+      "primaryCategoryLabel": "School Procurement / Decision Support",
+      "secondaryCategories": [],
+      "competingNegativeCategory": {
+        "categoryId": "unrelated_business_professional",
+        "categoryLabel": "Unrelated Business Professional",
+        "similarity": 0.4773
+      },
+      "classificationAmbiguous": false,
+      "relevanceScore": 78,
+      "unroundedRelevanceScore": 77.607895,
+      "supportedScoreRange": {
+        "min": 77.6,
+        "max": 77.6
+      },
+      "relevanceBand": "high",
+      "dimensions": [
+        {
+          "key": "school_ecosystem_relevance",
+          "label": "School Ecosystem Relevance",
+          "weight": 0.35,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.5535,
+          "rawNegativeSimilarity": 0.3853,
+          "contrastiveMargin": 0.1682,
+          "normalizedValue": 0.704982,
+          "contribution": 24.67437,
+          "evidenceRefIds": [
+            "ev-655e1704-1",
+            "ev-655e1704-2",
+            "ev-655e1704-3",
+            "ev-655e1704-4"
+          ],
+          "note": "Strong positive semantic alignment over competing non-school context (margin +0.17)."
+        },
+        {
+          "key": "decision_maker_access",
+          "label": "Decision-Maker Access & Authority",
+          "weight": 0.25,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.599,
+          "rawNegativeSimilarity": 0.4023,
+          "contrastiveMargin": 0.1967,
+          "normalizedValue": 0.79989,
+          "contribution": 19.99725,
+          "evidenceRefIds": [
+            "ev-655e1704-1",
+            "ev-655e1704-2",
+            "ev-655e1704-3",
+            "ev-655e1704-4"
+          ],
+          "note": "Strong positive semantic alignment over competing non-school context (margin +0.20)."
+        },
+        {
+          "key": "multi_school_involvement",
+          "label": "Multi-School Involvement",
+          "weight": 0.2,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.5979,
+          "rawNegativeSimilarity": 0.3045,
+          "contrastiveMargin": 0.2934,
+          "normalizedValue": 0.93345,
+          "contribution": 18.669,
+          "evidenceRefIds": [
+            "ev-655e1704-1",
+            "ev-655e1704-2",
+            "ev-655e1704-3",
+            "ev-655e1704-4"
+          ],
+          "note": "Strong positive semantic alignment over competing non-school context (margin +0.29)."
+        },
+        {
+          "key": "target_role_alignment",
+          "label": "Target Professional-Role Alignment",
+          "weight": 0.15,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.6952,
+          "rawNegativeSimilarity": 0.4773,
+          "contrastiveMargin": 0.2179,
+          "normalizedValue": 0.94115,
+          "contribution": 14.11725,
+          "evidenceRefIds": [
+            "ev-655e1704-1",
+            "ev-655e1704-2",
+            "ev-655e1704-3",
+            "ev-655e1704-4"
+          ],
+          "note": "Primary semantic alignment with \"School Procurement / Decision Support\" (positive-vs-negative margin +0.22)."
+        },
+        {
+          "key": "topic_engagement_relevance",
+          "label": "Topic Engagement Relevance",
+          "weight": 0.05,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.1544,
+          "rawNegativeSimilarity": null,
+          "contrastiveMargin": null,
+          "normalizedValue": 0.030005,
+          "contribution": 0.150025,
+          "evidenceRefIds": [
+            "ev-655e1704-5"
+          ],
+          "note": "Semantic alignment between commenter's own comment statements and the search phrase (capped at 5% weight)."
+        }
+      ],
+      "evidenceConfidence": {
+        "index": 100,
+        "band": "high",
+        "availableFieldCount": 4,
+        "totalExpectedFields": 4,
+        "assessedDimensionCount": 5,
+        "classificationAmbiguous": false,
+        "hasFieldConflicts": false,
+        "missingEvidence": [],
+        "conflictWarnings": [],
+        "manualReviewRecommended": false,
+        "manualReviewReasons": [],
+        "methodologyNote": "Heuristic evidence-quality index (0–100) reflecting supplied professional field availability, substantive description depth, dimension coverage, classification clarity, and field conflicts. Not a statistically calibrated probability."
+      },
+      "explanation": "Strong semantic alignment with School Procurement / Decision Support, scoring 78/100. Assessment is grounded in supplied role \"School Network Procurement Advisor\" at \"Crown Academy Schools Trust (Synthetic)\" and supplied professional summary and supplied background evidence note. Primary score contributions come from School Ecosystem Relevance (+24.7) and Decision-Maker Access & Authority (+20.0). Evidence confidence is high (100/100); comment activity indicates thread engagement only and is not treated as verified decision-maker access.",
+      "evidenceReferences": [
+        {
+          "id": "ev-655e1704-1",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-49",
+          "sourceField": "currentRole",
+          "excerpt": "School Network Procurement Advisor",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "target_role_alignment",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-655e1704-2",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-49",
+          "sourceField": "organisation",
+          "excerpt": "Crown Academy Schools Trust (Synthetic)",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-655e1704-3",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-49",
+          "sourceField": "headlineOrSummary",
+          "excerpt": "Advising 15 K-12 academies on multi-year EdTech procurement and contract governance.",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-655e1704-4",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-49",
+          "sourceField": "professionalEvidence",
+          "excerpt": "Leads annual supplier vetting for trust principals.",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-655e1704-5",
+          "sourceRecordType": "comment",
+          "sourceRecordId": "cmt-syn-011",
+          "sourceField": "comment.content",
+          "excerpt": "In our 15-academy trust, joint procurement rubrics are shared with principals every January.",
+          "postId": "post-syn-01",
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "topic_engagement_relevance",
+          "claimType": "explicit_source_fact"
+        }
+      ],
+      "missingInformationWarnings": [],
+      "conflictWarnings": [],
+      "manualReviewRecommended": false,
+      "modelId": "Xenova/all-MiniLM-L6-v2",
+      "modelRevision": "751bff37182d3f1213fa05d7196b954e230abad9",
+      "rankingConfigVersion": "ranking-v1.0.0",
+      "analysedAt": "2026-12-07T10:59:27.970Z",
+      "error": null
+    },
+    {
+      "analysisId": "an-2900cc7953cd",
+      "resolvedProfileId": "res-prof-c5706d3c31a5",
+      "rank": 4,
+      "status": "completed",
+      "primaryCategory": "school_education_consultant",
+      "primaryCategoryLabel": "School / Education Consultant",
+      "secondaryCategories": [
+        {
+          "categoryId": "multi_school_advisor",
+          "categoryLabel": "Multi-School Academic / Ops Advisor",
+          "similarity": 0.6516
+        },
+        {
+          "categoryId": "other_school_ecosystem_professional",
+          "categoryLabel": "Other School Ecosystem Professional",
+          "similarity": 0.6333
+        }
+      ],
+      "competingNegativeCategory": {
+        "categoryId": "unrelated_business_professional",
+        "categoryLabel": "Unrelated Business Professional",
+        "similarity": 0.4806
+      },
+      "classificationAmbiguous": false,
+      "relevanceScore": 75,
+      "unroundedRelevanceScore": 74.60205,
+      "supportedScoreRange": {
+        "min": 74.6,
+        "max": 74.6
+      },
+      "relevanceBand": "high",
+      "dimensions": [
+        {
+          "key": "school_ecosystem_relevance",
+          "label": "School Ecosystem Relevance",
+          "weight": 0.35,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.6079,
+          "rawNegativeSimilarity": 0.4056,
+          "contrastiveMargin": 0.2022,
+          "normalizedValue": 0.818312,
+          "contribution": 28.64092,
+          "evidenceRefIds": [
+            "ev-6d3c31a5-1",
+            "ev-6d3c31a5-2",
+            "ev-6d3c31a5-3",
+            "ev-6d3c31a5-4"
+          ],
+          "note": "Strong positive semantic alignment over competing non-school context (margin +0.20)."
+        },
+        {
+          "key": "decision_maker_access",
+          "label": "Decision-Maker Access & Authority",
+          "weight": 0.25,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.5643,
+          "rawNegativeSimilarity": 0.4513,
+          "contrastiveMargin": 0.113,
+          "normalizedValue": 0.627235,
+          "contribution": 15.680875,
+          "evidenceRefIds": [
+            "ev-6d3c31a5-1",
+            "ev-6d3c31a5-2",
+            "ev-6d3c31a5-3",
+            "ev-6d3c31a5-4"
+          ],
+          "note": "Moderate positive semantic alignment in available occupational text (margin +0.11)."
+        },
+        {
+          "key": "multi_school_involvement",
+          "label": "Multi-School Involvement",
+          "weight": 0.2,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.5953,
+          "rawNegativeSimilarity": 0.3943,
+          "contrastiveMargin": 0.201,
+          "normalizedValue": 0.802882,
+          "contribution": 16.05764,
+          "evidenceRefIds": [
+            "ev-6d3c31a5-1",
+            "ev-6d3c31a5-2",
+            "ev-6d3c31a5-3",
+            "ev-6d3c31a5-4"
+          ],
+          "note": "Strong positive semantic alignment over competing non-school context (margin +0.20)."
+        },
+        {
+          "key": "target_role_alignment",
+          "label": "Target Professional-Role Alignment",
+          "weight": 0.15,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.6727,
+          "rawNegativeSimilarity": 0.4806,
+          "contrastiveMargin": 0.1921,
+          "normalizedValue": 0.885637,
+          "contribution": 13.284555000000001,
+          "evidenceRefIds": [
+            "ev-6d3c31a5-1",
+            "ev-6d3c31a5-2",
+            "ev-6d3c31a5-3",
+            "ev-6d3c31a5-4"
+          ],
+          "note": "Primary semantic alignment with \"School / Education Consultant\" (positive-vs-negative margin +0.19)."
+        },
+        {
+          "key": "topic_engagement_relevance",
+          "label": "Topic Engagement Relevance",
+          "weight": 0.05,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.2301,
+          "rawNegativeSimilarity": null,
+          "contrastiveMargin": null,
+          "normalizedValue": 0.187612,
+          "contribution": 0.93806,
+          "evidenceRefIds": [
+            "ev-6d3c31a5-5"
+          ],
+          "note": "Semantic alignment between commenter's own comment statements and the search phrase (capped at 5% weight)."
+        }
+      ],
+      "evidenceConfidence": {
+        "index": 100,
+        "band": "high",
+        "availableFieldCount": 4,
+        "totalExpectedFields": 4,
+        "assessedDimensionCount": 5,
+        "classificationAmbiguous": false,
+        "hasFieldConflicts": false,
+        "missingEvidence": [],
+        "conflictWarnings": [],
+        "manualReviewRecommended": false,
+        "manualReviewReasons": [],
+        "methodologyNote": "Heuristic evidence-quality index (0–100) reflecting supplied professional field availability, substantive description depth, dimension coverage, classification clarity, and field conflicts. Not a statistically calibrated probability."
+      },
+      "explanation": "Strong semantic alignment with School / Education Consultant (with secondary alignment to Multi-School Academic / Ops Advisor and Other School Ecosystem Professional), scoring 75/100. Assessment is grounded in supplied role \"School Transformation Consultant\" at \"Beacon Learning Advisors (Synthetic)\" and supplied professional summary and supplied background evidence note. Primary score contributions come from School Ecosystem Relevance (+28.6) and Multi-School Involvement (+16.1). Evidence confidence is high (100/100); comment activity indicates thread engagement only and is not treated as verified decision-maker access.",
+      "evidenceReferences": [
+        {
+          "id": "ev-6d3c31a5-1",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-03",
+          "sourceField": "currentRole",
+          "excerpt": "School Transformation Consultant",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "target_role_alignment",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-6d3c31a5-2",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-03",
+          "sourceField": "organisation",
+          "excerpt": "Beacon Learning Advisors (Synthetic)",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-6d3c31a5-3",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-03",
+          "sourceField": "headlineOrSummary",
+          "excerpt": "Working with K-12 trustees and principals across 25 CBSE and IB schools.",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-6d3c31a5-4",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-03",
+          "sourceField": "professionalEvidence",
+          "excerpt": "Leads academic audit panels for multi-city school chains.",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-6d3c31a5-5",
+          "sourceRecordType": "comment",
+          "sourceRecordId": "cmt-syn-036",
+          "sourceField": "comment.content",
+          "excerpt": "Every failed K-12 RFP I audited last year skipped academic advisor consultation before drafting specs.",
+          "postId": "post-syn-05",
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "topic_engagement_relevance",
+          "claimType": "explicit_source_fact"
+        }
+      ],
+      "missingInformationWarnings": [],
+      "conflictWarnings": [],
+      "manualReviewRecommended": false,
+      "modelId": "Xenova/all-MiniLM-L6-v2",
+      "modelRevision": "751bff37182d3f1213fa05d7196b954e230abad9",
+      "rankingConfigVersion": "ranking-v1.0.0",
+      "analysedAt": "2026-12-07T10:59:28.329Z",
+      "error": null
+    },
+    {
+      "analysisId": "an-c4d8c9aee6ee",
+      "resolvedProfileId": "res-prof-773c8c526245",
+      "rank": 5,
+      "status": "completed",
+      "primaryCategory": "former_principal_headteacher",
+      "primaryCategoryLabel": "Former Principal / Headteacher",
+      "secondaryCategories": [
+        {
+          "categoryId": "education_trustee_governance",
+          "categoryLabel": "Education Trustee / Governance",
+          "similarity": 0.6383
+        },
+        {
+          "categoryId": "school_director_leader",
+          "categoryLabel": "School Director / Institutional Leader",
+          "similarity": 0.6032
+        }
+      ],
+      "competingNegativeCategory": {
+        "categoryId": "unrelated_business_professional",
+        "categoryLabel": "Unrelated Business Professional",
+        "similarity": 0.4506
+      },
+      "classificationAmbiguous": false,
+      "relevanceScore": 74,
+      "unroundedRelevanceScore": 74.462245,
+      "supportedScoreRange": {
+        "min": 74.5,
+        "max": 74.5
+      },
+      "relevanceBand": "moderate",
+      "dimensions": [
+        {
+          "key": "school_ecosystem_relevance",
+          "label": "School Ecosystem Relevance",
+          "weight": 0.35,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.5348,
+          "rawNegativeSimilarity": 0.3162,
+          "contrastiveMargin": 0.2186,
+          "normalizedValue": 0.766558,
+          "contribution": 26.82953,
+          "evidenceRefIds": [
+            "ev-8c526245-1",
+            "ev-8c526245-2",
+            "ev-8c526245-3",
+            "ev-8c526245-4"
+          ],
+          "note": "Strong positive semantic alignment over competing non-school context (margin +0.22)."
+        },
+        {
+          "key": "decision_maker_access",
+          "label": "Decision-Maker Access & Authority",
+          "weight": 0.25,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.6024,
+          "rawNegativeSimilarity": 0.4511,
+          "contrastiveMargin": 0.1513,
+          "normalizedValue": 0.730137,
+          "contribution": 18.253425,
+          "evidenceRefIds": [
+            "ev-8c526245-1",
+            "ev-8c526245-2",
+            "ev-8c526245-3",
+            "ev-8c526245-4"
+          ],
+          "note": "Strong positive semantic alignment over competing non-school context (margin +0.15)."
+        },
+        {
+          "key": "multi_school_involvement",
+          "label": "Multi-School Involvement",
+          "weight": 0.2,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.5265,
+          "rawNegativeSimilarity": 0.2975,
+          "contrastiveMargin": 0.2291,
+          "normalizedValue": 0.77458,
+          "contribution": 15.491600000000002,
+          "evidenceRefIds": [
+            "ev-8c526245-1",
+            "ev-8c526245-2",
+            "ev-8c526245-3",
+            "ev-8c526245-4"
+          ],
+          "note": "Strong positive semantic alignment over competing non-school context (margin +0.23)."
+        },
+        {
+          "key": "target_role_alignment",
+          "label": "Target Professional-Role Alignment",
+          "weight": 0.15,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.6677,
+          "rawNegativeSimilarity": 0.4506,
+          "contrastiveMargin": 0.2171,
+          "normalizedValue": 0.925846,
+          "contribution": 13.88769,
+          "evidenceRefIds": [
+            "ev-8c526245-1",
+            "ev-8c526245-2",
+            "ev-8c526245-3",
+            "ev-8c526245-4"
+          ],
+          "note": "Primary semantic alignment with \"Former Principal / Headteacher\" (positive-vs-negative margin +0.22)."
+        },
+        {
+          "key": "topic_engagement_relevance",
+          "label": "Topic Engagement Relevance",
+          "weight": 0.05,
+          "status": "assessed",
+          "rawPositiveSimilarity": 0.0418,
+          "rawNegativeSimilarity": null,
+          "contrastiveMargin": null,
+          "normalizedValue": 0,
+          "contribution": 0,
+          "evidenceRefIds": [
+            "ev-8c526245-5"
+          ],
+          "note": "Semantic alignment between commenter's own comment statements and the search phrase (capped at 5% weight)."
+        }
+      ],
+      "evidenceConfidence": {
+        "index": 100,
+        "band": "high",
+        "availableFieldCount": 4,
+        "totalExpectedFields": 4,
+        "assessedDimensionCount": 5,
+        "classificationAmbiguous": false,
+        "hasFieldConflicts": false,
+        "missingEvidence": [],
+        "conflictWarnings": [],
+        "manualReviewRecommended": false,
+        "manualReviewReasons": [],
+        "methodologyNote": "Heuristic evidence-quality index (0–100) reflecting supplied professional field availability, substantive description depth, dimension coverage, classification clarity, and field conflicts. Not a statistically calibrated probability."
+      },
+      "explanation": "Moderate semantic alignment with Former Principal / Headteacher (with secondary alignment to Education Trustee / Governance and School Director / Institutional Leader), scoring 74/100. Assessment is grounded in supplied role \"Principal Emeritus & Governance Fellow\" at \"Nordic-UK Schools Forum (Synthetic)\" and supplied professional summary and supplied background evidence note. Primary score contributions come from School Ecosystem Relevance (+26.8) and Decision-Maker Access & Authority (+18.3). Evidence confidence is high (100/100); comment activity indicates thread engagement only and is not treated as verified decision-maker access.",
+      "evidenceReferences": [
+        {
+          "id": "ev-8c526245-1",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-05",
+          "sourceField": "currentRole",
+          "excerpt": "Principal Emeritus & Governance Fellow",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "target_role_alignment",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-8c526245-2",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-05",
+          "sourceField": "organisation",
+          "excerpt": "Nordic-UK Schools Forum (Synthetic)",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-8c526245-3",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-05",
+          "sourceField": "headlineOrSummary",
+          "excerpt": "Former headteacher of three secondary academies advising school boards on leadership hiring and vendor evaluation.",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-8c526245-4",
+          "sourceRecordType": "profile",
+          "sourceRecordId": "prof-syn-05",
+          "sourceField": "professionalEvidence",
+          "excerpt": "Sits on two multi-academy trust advisory panels.",
+          "postId": null,
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "school_ecosystem_relevance",
+          "claimType": "explicit_source_fact"
+        },
+        {
+          "id": "ev-8c526245-5",
+          "sourceRecordType": "comment",
+          "sourceRecordId": "cmt-syn-037",
+          "sourceField": "comment.content",
+          "excerpt": "Headteachers need clarity on classroom impact before IT checks integration checkboxes.",
+          "postId": "post-syn-05",
+          "provenanceLabel": "Labelled Test Dataset (Synthetic)",
+          "isSynthetic": true,
+          "supportedDimension": "topic_engagement_relevance",
+          "claimType": "explicit_source_fact"
+        }
+      ],
+      "missingInformationWarnings": [],
+      "conflictWarnings": [],
+      "manualReviewRecommended": false,
+      "modelId": "Xenova/all-MiniLM-L6-v2",
+      "modelRevision": "751bff37182d3f1213fa05d7196b954e230abad9",
+      "rankingConfigVersion": "ranking-v1.0.0",
+      "analysedAt": "2026-12-07T10:59:28.348Z",
+      "error": null
+    }
+  ],
+  "shortlist": [
+    "res-prof-2e714d37f0ce",
+    "res-prof-25ac1ea9ec34",
+    "res-prof-15e0655e1704",
+    "res-prof-c5706d3c31a5",
+    "res-prof-773c8c526245"
+  ],
+  "userReviewDecisions": [
+    {
+      "profileId": "res-prof-2e714d37f0ce",
+      "status": "relevant_for_review",
+      "noteExcludedByDefault": true,
+      "updatedAt": "2026-12-07T10:59:28.399Z",
+      "judgmentSource": "user_session_manual_review"
+    },
+    {
+      "profileId": "res-prof-25ac1ea9ec34",
+      "status": "relevant_for_review",
+      "noteExcludedByDefault": true,
+      "updatedAt": "2026-12-07T10:59:28.399Z",
+      "judgmentSource": "user_session_manual_review"
+    },
+    {
+      "profileId": "res-prof-15e0655e1704",
+      "status": "relevant_for_review",
+      "noteExcludedByDefault": true,
+      "updatedAt": "2026-12-07T10:59:28.399Z",
+      "judgmentSource": "user_session_manual_review"
+    },
+    {
+      "profileId": "res-prof-c5706d3c31a5",
+      "status": "relevant_for_review",
+      "noteExcludedByDefault": true,
+      "updatedAt": "2026-12-07T10:59:28.399Z",
+      "judgmentSource": "user_session_manual_review"
+    },
+    {
+      "profileId": "res-prof-773c8c526245",
+      "status": "relevant_for_review",
+      "noteExcludedByDefault": true,
+      "updatedAt": "2026-12-07T10:59:28.399Z",
+      "judgmentSource": "user_session_manual_review"
+    }
+  ],
+  "warnings": [
+    "3 of 5 selected posts have partial, unknown, or unavailable comment coverage.",
+    "Source comment coverage is partial; rankings reflect only the available extracted commenters.",
+    "1 profile lacked sufficient professional context and were kept unranked for manual review.",
+    "This export contains a shortlist subset (5 of 34 extracted professionals). Whole-run extraction totals are preserved separately under extractionSummary."
+  ]
+}

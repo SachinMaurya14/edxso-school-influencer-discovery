@@ -1,0 +1,165 @@
+{
+  "evaluationRunId": "eval-9ac44577cc57",
+  "executedAt": "2026-12-07T12:13:25.685Z",
+  "partitionEvaluated": "heldout",
+  "frozenProductionConfig": {
+    "capturedAt": "2026-12-07T12:13:20.784Z",
+    "configFingerprintSha256": "b1310092a644832046b3c6c61caeb848b44eeab8fd33ef2556b7a65fadef40d4",
+    "modelId": "Xenova/all-MiniLM-L6-v2",
+    "modelRevision": "751bff37182d3f1213fa05d7196b954e230abad9",
+    "runtimePackage": "@huggingface/transformers",
+    "runtimePackageVersion": "^4.3.2",
+    "onnxQuantization": "q8",
+    "embeddingDimension": 384,
+    "embeddingAlgorithm": "transformers_js_onnx_mean_l2",
+    "taxonomyVersion": "taxonomy-v1.0.0",
+    "prototypeLibraryVersion": "taxonomy-v1.0.0",
+    "rankingConfigVersion": "ranking-v1.0.0",
+    "relevanceWeights": {
+      "school_ecosystem_relevance": 0.35,
+      "decision_maker_access": 0.25,
+      "multi_school_involvement": 0.2,
+      "target_role_alignment": 0.15,
+      "topic_engagement_relevance": 0.05
+    },
+    "similarityTransformation": {
+      "contrastiveDimensions": {
+        "posFloor": 0.24,
+        "posCeil": 0.66,
+        "marginFloor": -0.06,
+        "marginCeil": 0.28,
+        "posWeight": 0.45,
+        "marginWeight": 0.55,
+        "negativeMarginPenaltyMultiplier": 0.55,
+        "negativeMarginSlope": 3.5
+      },
+      "targetRoleDimension": {
+        "posFloor": 0.28,
+        "posCeil": 0.68,
+        "marginFloor": -0.05,
+        "marginCeil": 0.25,
+        "nonTargetPenaltyFactor": 0.5
+      },
+      "topicEngagementDimension": {
+        "floor": 0.14,
+        "ceil": 0.62
+      }
+    },
+    "classificationThresholds": {
+      "minPositiveSimilarity": 0.34,
+      "minPositiveOverNegativeMargin": 0.03,
+      "secondaryPositiveFloor": 0.38,
+      "secondaryDeltaFromPrimary": 0.08,
+      "ambiguityMarginBand": 0.06,
+      "negativeFloor": 0.25
+    },
+    "evidenceConfidenceMethodology": "Heuristic 0–100 evidence-quality index: field availability (40 pts) + substantive char depth up to 180 chars (25 pts) + assessed dimensions (20 pts) + contrastive margin clarity (15 pts) minus 18 pts for unresolved conflicts; capped at 25 when professional context gate fails. Not a calibrated probability.",
+    "relevanceBandThresholds": {
+      "highMin": 75,
+      "moderateMin": 50
+    },
+    "missingContextAbstentionPolicy": "Profiles lacking at least one core occupational descriptor (currentRole, headlineOrSummary, or professionalEvidence) or having < 12 non-generic characters abstain with relevanceScore=null, rank=null, and status=insufficient_evidence.",
+    "scoreAdjustmentAndGatingRules": "Negative contrastive margin applies penaltyFactor=clamp01(1+margin*3.5)*0.55. Non-target primary category scales D4 by 0.5x. Missing D5 comment text contributes 0 without redistributing weight; supportedScoreRange exposes [min, max] uncertainty.",
+    "rankingTieBreakingPolicy": "1) Assessable completed profiles strictly before unranked profiles; 2) descending unroundedRelevanceScore (1e-9 epsilon); 3) descending evidenceConfidence.index; 4) ascending resolvedProfileId."
+  },
+  "benchmarkSummary": {
+    "benchmarkVersion": "edxso-eval-benchmark-v1.0.0",
+    "annotationVersion": "rubric-v1.0.0",
+    "datasetFingerprintSha256": "ead1f9528f5bab0103e32836b5d81a0ce8fce9e046872c33a91bd6a6ad30456d",
+    "frozenAt": "2026-12-06T00:00:00Z",
+    "totalRecords": 180,
+    "developmentRecordCount": 50,
+    "heldoutRecordCount": 130,
+    "scenarioCount": 8,
+    "gradeDistribution": {
+      "grade3": 59,
+      "grade2": 28,
+      "grade1": 14,
+      "grade0": 59,
+      "uncertain": 20
+    },
+    "heldoutGradeDistribution": {
+      "grade3": 42,
+      "grade2": 21,
+      "grade1": 11,
+      "grade0": 44,
+      "uncertain": 12
+    },
+    "sliceCountsHeldout": {
+      "standard_positive": 46,
+      "semantic_paraphrase": 17,
+      "boundary_weak": 11,
+      "hard_negative": 26,
+      "standard_negative": 18,
+      "conflicting_evidence": 4,
+      "insufficient_context": 8
+    },
+    "labelProvenance": "AI-authored rubric-based synthetic labels (rubric-v1.0.0) generated independently of Phase 04 fixtures and Phase 06 prototypes. Not independently human-annotated; human review CSV template provided at data/evaluation/annotation-review-template.csv.",
+    "humanValidated": false,
+    "limitations": [
+      "All 180 records are synthetic evaluation personas (SYNTHETIC_EVALUATION_RECORD) rather than live LinkedIn commenters.",
+      "Ground-truth grades and supported categories are AI-authored rubric-based synthetic labels (humanValidated: false), so all benchmark conclusions are provisional pending independent multi-annotator human review.",
+      "Held-out evaluation covers 8 K12 discovery scenarios (130 records; 15–20 records per scenario), so per-scenario metrics carry wide statistical uncertainty."
+    ],
+    "leakageCheck": {
+      "passed": true,
+      "checkedAt": "2026-12-07T12:13:20.841Z",
+      "methodology": "Deterministic check across record IDs, normalized display names, archetypeGroupIds, verbatim production prototype substrings (>=30 chars), and word-trigram Jaccard similarity (threshold 0.65) comparing evaluation partitions against data/fixtures/k12-discovery-test-dataset.json and against each other.",
+      "nearDuplicateJaccardThreshold": 0.65,
+      "fixtureIdOverlapCount": 0,
+      "fixtureNameOverlapCount": 0,
+      "fixtureNearDuplicateCount": 0,
+      "prototypeVerbatimCopyCount": 0,
+      "crossPartitionIdOverlapCount": 0,
+      "crossPartitionArchetypeOverlapCount": 0,
+      "crossPartitionNearDuplicateCount": 0,
+      "maxFixtureSimilarity": 0.0714,
+      "maxCrossPartitionSimilarity": 0.4286,
+      "details": [
+        "Verified 0 ID/name overlaps, 0 near-duplicates (max fixture Jaccard=0.0714, max dev-vs-heldout Jaccard=0.4286 < 0.65), 0 verbatim prototype copies, and 0 shared archetypeGroupIds across partitions."
+      ]
+    }
+  },
+  "availableArtifacts": [
+    {
+      "name": "evaluation-results.json",
+      "format": "json",
+      "description": "Complete structured Phase 09 evaluation report including frozen config, metrics, slices, and integrity checks."
+    },
+    {
+      "name": "model-comparison.csv",
+      "format": "csv",
+      "description": "Macro ranking metrics (P@K, R@K, F1@K, NDCG@K, MAP, MRR, CIs, runtime) comparing M1, M2, and M3."
+    },
+    {
+      "name": "per-scenario-metrics.csv",
+      "format": "csv",
+      "description": "Per-scenario ranking metrics for all 8 discovery scenarios across M1, M2, and M3."
+    },
+    {
+      "name": "classification-results.csv",
+      "format": "csv",
+      "description": "M3 per-category precision, recall, F1, support, and low-support indicators."
+    },
+    {
+      "name": "predictions.csv",
+      "format": "csv",
+      "description": "Candidate-level predictions, scores, ranks, abstentions, and ground-truth labels for all models."
+    },
+    {
+      "name": "evidence-validation.json",
+      "format": "json",
+      "description": "Automated grounding, excerpt verification, score reconciliation, and 12-record structured sample review."
+    },
+    {
+      "name": "extraction-validation.json",
+      "format": "json",
+      "description": "Independent post-selection, comment deduplication, pairwise identity-resolution, and K12 regression results."
+    },
+    {
+      "name": "benchmark-manifest.json",
+      "format": "json",
+      "description": "Frozen production configuration fingerprint, dataset SHA-256 hash, partition summary, and leakage report."
+    }
+  ]
+}

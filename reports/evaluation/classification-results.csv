@@ -1,0 +1,18 @@
+﻿evaluation_run_id,category_id,category_label,support,predicted_count,true_positives,false_positives,false_negatives,precision,recall,f1,low_support_warning
+eval-9ac44577cc57,school_education_consultant,School / Education Consultant,7,6,2,4,5,0.3333,0.2857,0.3077,false
+eval-9ac44577cc57,former_principal_headteacher,Former Principal / Headteacher,8,9,5,4,3,0.5556,0.6250,0.5883,false
+eval-9ac44577cc57,school_director_leader,School Director / Institutional Leader,8,12,4,8,4,0.3333,0.5000,0.4000,false
+eval-9ac44577cc57,school_owner_proprietor,School Owner / Proprietor,6,7,6,1,0,0.8571,1.0000,0.9231,false
+eval-9ac44577cc57,education_trustee_governance,Education Trustee / Governance,9,16,9,7,0,0.5625,1.0000,0.7200,false
+eval-9ac44577cc57,education_entrepreneur,Education Entrepreneur,8,6,6,0,2,1.0000,0.7500,0.8571,false
+eval-9ac44577cc57,school_network_partnerships,School Network / Partnerships,5,10,3,7,2,0.3000,0.6000,0.4000,false
+eval-9ac44577cc57,multi_school_advisor,Multi-School Academic / Ops Advisor,6,6,3,3,3,0.5000,0.5000,0.5000,false
+eval-9ac44577cc57,school_procurement_decision_support,School Procurement / Decision Support,7,9,3,6,4,0.3333,0.4286,0.3750,false
+eval-9ac44577cc57,other_school_ecosystem_professional,Other School Ecosystem Professional,6,8,4,4,2,0.5000,0.6667,0.5714,false
+eval-9ac44577cc57,unrelated_sales_professional,Unrelated Sales Professional,8,7,6,1,2,0.8571,0.7500,0.8000,false
+eval-9ac44577cc57,unrelated_technology_professional,Unrelated Technology Professional,8,6,6,0,2,1.0000,0.7500,0.8571,false
+eval-9ac44577cc57,student_early_career,Student / Early-Career Learner,8,4,4,0,4,1.0000,0.5000,0.6667,false
+eval-9ac44577cc57,individual_tutor,Individual Tutor (Non-Institutional),7,8,7,1,0,0.8750,1.0000,0.9333,false
+eval-9ac44577cc57,unrelated_business_professional,Unrelated Business Professional,17,8,4,4,13,0.5000,0.2353,0.3200,false
+eval-9ac44577cc57,insufficient_professional_context,Insufficient Professional Context,8,8,8,0,0,1.0000,1.0000,1.0000,false
+eval-9ac44577cc57,conflicting_professional_evidence,Conflicting Professional Evidence,4,0,0,0,4,,0.0000,0.0000,true

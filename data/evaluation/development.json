@@ -1,0 +1,1668 @@
+{
+  "benchmarkVersion": "edxso-eval-benchmark-v1.0.0",
+  "partition": "development",
+  "syntheticNotice": "SYNTHETIC EVALUATION MATERIAL ONLY. All records represent fictional synthetic professional contexts authored solely for EDXSO Phase 09 offline evaluation and do not depict real LinkedIn individuals.",
+  "annotationProvenance": "AI-authored rubric-based synthetic labels (rubric-v1.0.0), grounded in the assignment criteria independently of production model scores. Not yet independently validated by human domain experts; benchmark conclusions are provisional.",
+  "humanValidated": false,
+  "frozenAt": "2026-12-06T00:00:00Z",
+  "scenarios": [
+    {
+      "scenarioId": "sc-01-k12-b2b-sales",
+      "title": "K12 B2B Sales",
+      "searchPhrase": "K12 B2B Sales",
+      "targetDescription": "Senior professionals embedded in the K-12 school ecosystem who advise school leaders, manage institutional school partnerships, oversee school purchasing, or hold school leadership and governance roles relevant to K-12 institutional adoption.",
+      "domainFocus": "Institutional K-12 commercial adoption, advisory access, and school leadership buy-in"
+    },
+    {
+      "scenarioId": "sc-02-school-procurement",
+      "title": "School procurement",
+      "searchPhrase": "School procurement",
+      "targetDescription": "Bursars, district purchasing advisors, multi-school operations leaders, and institutional consultants guiding RFP evaluation, contracting, and vendor selection for K-12 schools.",
+      "domainFocus": "K-12 institutional purchasing frameworks, vendor evaluation, and tender governance"
+    },
+    {
+      "scenarioId": "sc-03-leadership-consulting",
+      "title": "School leadership consulting",
+      "searchPhrase": "School leadership consulting",
+      "targetDescription": "Independent education consultants, former headteachers, and executive coaches mentoring K-12 principals, academy heads, and school senior leadership teams.",
+      "domainFocus": "Executive coaching, headteacher mentoring, and school improvement advisory"
+    },
+    {
+      "scenarioId": "sc-04-edtech-partnerships",
+      "title": "EdTech institutional partnerships",
+      "searchPhrase": "EdTech institutional partnerships",
+      "targetDescription": "Education founders, institutional partnership leads, and K-12 ecosystem advisors building school-wide academic technology deployments with principals and district leadership.",
+      "domainFocus": "School-wide EdTech adoption, institutional alliances, and K-12 rollout governance"
+    },
+    {
+      "scenarioId": "sc-05-school-network-dev",
+      "title": "School network development",
+      "searchPhrase": "School network development",
+      "targetDescription": "School proprietors, network directors, and multi-campus expansion leaders growing independent school groups, charter networks, and regional federations of K-12 schools.",
+      "domainFocus": "Multi-campus expansion, school group federation strategy, and proprietor governance"
+    },
+    {
+      "scenarioId": "sc-06-multi-school-advisory",
+      "title": "Multi-school academic advisory",
+      "searchPhrase": "Multi-school academic advisory",
+      "targetDescription": "Regional curriculum specialists, multi-school academic advisors, and former principals supporting instructional quality and school performance across portfolios of primary and secondary campuses.",
+      "domainFocus": "Cross-campus academic quality, curriculum alignment, and multi-school inspection readiness"
+    },
+    {
+      "scenarioId": "sc-07-governance-trustees",
+      "title": "Education governance and trustees",
+      "searchPhrase": "Education governance and trustees",
+      "targetDescription": "School board trustees, chairs of governors, academy trust non-executive directors, and school owners overseeing fiduciary stewardship and headteacher appointments across K-12 institutions.",
+      "domainFocus": "Board oversight, school trust fiduciary governance, and executive appointments"
+    },
+    {
+      "scenarioId": "sc-08-school-operations",
+      "title": "Institutional school operations",
+      "searchPhrase": "Institutional school operations",
+      "targetDescription": "Chief operating officers of school groups, school directors, bursars, and operational advisors running campus facilities, compliance, staffing, and multi-school administrative infrastructure.",
+      "domainFocus": "Campus administration, multi-school operational systems, and school resource stewardship"
+    }
+  ],
+  "records": [
+    {
+      "recordId": "eval-dev-001",
+      "scenarioId": "sc-01-k12-b2b-sales",
+      "partition": "development",
+      "archetypeGroupId": "grp-s1-dev-01",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S1-D01 (Ananya Kulkarni)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-001",
+      "currentRole": "Managing Advisor, Independent School Growth",
+      "organisation": "Deccan Primary & Secondary Advisory",
+      "location": "Pune, India",
+      "headlineOrSummary": "Guides 19 private K-12 school management committees on external academic partner evaluation and campus growth.",
+      "professionalEvidence": "Chairs annual vendor review roundtables for 19 affiliated K-12 schools.",
+      "commentText": "School management teams usually ask for a two-term classroom pilot before signing annual institutional agreements.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "school_education_consultant",
+        "multi_school_advisor"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Direct multi-school advisory access to 19 K-12 management committees evaluating institutional partners.",
+      "relevantEvidenceExcerpts": [
+        "Guides 19 private K-12 school management committees on external academic partner evaluation"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-002",
+      "scenarioId": "sc-01-k12-b2b-sales",
+      "partition": "development",
+      "archetypeGroupId": "grp-s1-dev-02",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S1-D02 (Gareth Pendelton)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-002",
+      "currentRole": "Retired Secondary Headmaster & Leadership Mentor",
+      "organisation": "Northern Counties Headteachers Guild",
+      "location": "Leeds, UK",
+      "headlineOrSummary": "After twenty-two years running state comprehensives, now counsels twelve academy heads on staffing and external curriculum suppliers.",
+      "professionalEvidence": "Former headteacher mentoring twelve active academy leaders.",
+      "commentText": "When a supplier speaks to our workload realities rather than feature lists, heads listen.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "former_principal_headteacher",
+        "school_education_consultant"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "semantic_paraphrase"
+      ],
+      "annotationRationale": "Former headmaster actively mentoring twelve academy heads on external suppliers without using exact K12 B2B sales phrasing.",
+      "relevantEvidenceExcerpts": [
+        "counsels twelve academy heads on staffing and external curriculum suppliers"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-003",
+      "scenarioId": "sc-01-k12-b2b-sales",
+      "partition": "development",
+      "archetypeGroupId": "grp-s1-dev-03",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S1-D03 (Nadia Benali)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-003",
+      "currentRole": "Founder & Managing Director",
+      "organisation": "Atlas Classroom Labs",
+      "location": "Toronto, Canada",
+      "headlineOrSummary": "Built a formative literacy platform deployed across 28 elementary schools in Ontario and Quebec.",
+      "professionalEvidence": "Works with district literacy leads and school principals on multi-year deployments.",
+      "commentText": "Renewal rates depend entirely on whether instructional coaches adopt the dashboard in term one.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 2,
+      "supportedCategories": [
+        "education_entrepreneur",
+        "school_network_partnerships"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Active K-12 education entrepreneur with proven institutional school deployments across 28 elementary campuses.",
+      "relevantEvidenceExcerpts": [
+        "formative literacy platform deployed across 28 elementary schools"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-004",
+      "scenarioId": "sc-01-k12-b2b-sales",
+      "partition": "development",
+      "archetypeGroupId": "grp-s1-dev-04",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S1-D04 (Trevor Halvorsen)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-004",
+      "currentRole": "Enterprise Account Executive",
+      "organisation": "Nordic Fleet Telemetry AB",
+      "location": "Gothenburg, Sweden",
+      "headlineOrSummary": "Closes high-velocity B2B sales pipelines for logistics fleets, occasionally supplying bus tracking to municipal contractors.",
+      "professionalEvidence": "Top quota earner in commercial telematics B2B sales.",
+      "commentText": "In B2B sales, multi-threading across procurement and finance shortens every cycle, schools included.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "unrelated_sales_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "hard_negative"
+      ],
+      "annotationRationale": "Hard negative: commercial B2B sales executive mentioning schools only tangentially through municipal fleet contractors.",
+      "relevantEvidenceExcerpts": [
+        "commercial telematics B2B sales"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-005",
+      "scenarioId": "sc-01-k12-b2b-sales",
+      "partition": "development",
+      "archetypeGroupId": "grp-s1-dev-05",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S1-D05 (Claire Osei-Mensah)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-005",
+      "currentRole": "Backend Software Engineer",
+      "organisation": "StudyPulse Technologies",
+      "location": "London, UK",
+      "headlineOrSummary": "Builds GraphQL APIs and billing microservices for an online study app used by secondary learners.",
+      "professionalEvidence": "Focuses on distributed backend uptime and database migrations.",
+      "commentText": "Interesting discussion on school adoption cycles!",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 1,
+      "supportedCategories": [
+        "unrelated_technology_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "boundary_weak"
+      ],
+      "annotationRationale": "Software engineer at an EdTech company with no documented institutional school leadership or partnership authority.",
+      "relevantEvidenceExcerpts": [
+        "Builds GraphQL APIs and billing microservices"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-006",
+      "scenarioId": "sc-01-k12-b2b-sales",
+      "partition": "development",
+      "archetypeGroupId": "grp-s1-dev-06",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S1-D06 (Rohan Deshpande)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-006",
+      "currentRole": "Private Mathematics Tutor",
+      "organisation": null,
+      "location": "Mumbai, India",
+      "headlineOrSummary": "Self-employed evening tutor helping grade 10 students prepare for board exams at home.",
+      "professionalEvidence": "Coaches 15 individual families per academic year.",
+      "commentText": "Parents always ask me which exam practice booklets are worth buying.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "individual_tutor"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "standard_negative"
+      ],
+      "annotationRationale": "Individual family tutor without institutional K-12 decision-maker access or multi-school involvement.",
+      "relevantEvidenceExcerpts": [
+        "Self-employed evening tutor helping grade 10 students"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-007",
+      "scenarioId": "sc-01-k12-b2b-sales",
+      "partition": "development",
+      "archetypeGroupId": "grp-s1-dev-07",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S1-D07 (Samir Patel-Ref)",
+      "profileUrl": null,
+      "currentRole": null,
+      "organisation": null,
+      "location": "Chicago, IL",
+      "headlineOrSummary": null,
+      "professionalEvidence": null,
+      "commentText": "Great point about K12 B2B Sales timing before summer budgets lock.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": "uncertain",
+      "supportedCategories": [
+        "insufficient_professional_context"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "insufficient_context"
+      ],
+      "annotationRationale": "No occupational role, organisation, or biography supplied; commenting alone cannot establish professional relevance.",
+      "relevantEvidenceExcerpts": [],
+      "expectedMissingInfoBehaviour": "abstain_insufficient_context",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-028",
+      "scenarioId": "sc-02-school-procurement",
+      "partition": "development",
+      "archetypeGroupId": "grp-s2-dev-01",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S2-D01 (Catherine Hargreaves)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-028",
+      "currentRole": "Chief Bursar & Procurement Lead",
+      "organisation": "Wessex Multi-Academy Trust",
+      "location": "Bath, UK",
+      "headlineOrSummary": "Oversees centralised vendor tenders, safeguarding audits, and curriculum purchasing across 11 state-funded academies.",
+      "professionalEvidence": "Approves multi-school vendor frameworks and annual capital contracts.",
+      "commentText": "Consolidated frameworks save headteachers weeks of repetitive supplier compliance checks.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "school_procurement_decision_support"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Direct multi-academy bursar managing school procurement across 11 K-12 academies.",
+      "relevantEvidenceExcerpts": [
+        "centralised vendor tenders, safeguarding audits, and curriculum purchasing across 11 state-funded academies"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-029",
+      "scenarioId": "sc-02-school-procurement",
+      "partition": "development",
+      "archetypeGroupId": "grp-s2-dev-02",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S2-D02 (Arvind Sundaram)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-029",
+      "currentRole": "Joint Purchasing Coordinator for Independent Academies",
+      "organisation": "Southern Campus Resources Consortium",
+      "location": "Coimbatore, India",
+      "headlineOrSummary": "Coordinates shared acquisition of science labs, digital assessment suites, and classroom furniture for eighteen primary and secondary schools.",
+      "professionalEvidence": "Stewards annual collective supplier evaluations for 18 member campuses.",
+      "commentText": "Collective buying lets smaller rural academies negotiate proper teacher training clauses.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "school_procurement_decision_support",
+        "school_network_partnerships"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "semantic_paraphrase"
+      ],
+      "annotationRationale": "Semantic paraphrase: shared purchasing consortium lead for 18 schools without literal \"school procurement\" keyword.",
+      "relevantEvidenceExcerpts": [
+        "shared acquisition of science labs, digital assessment suites, and classroom furniture for eighteen primary and secondary schools"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-030",
+      "scenarioId": "sc-02-school-procurement",
+      "partition": "development",
+      "archetypeGroupId": "grp-s2-dev-03",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S2-D03 (Rachel Goldstein)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-030",
+      "currentRole": "Finance Committee Trustee",
+      "organisation": "Hudson Valley Charter Network",
+      "location": "Albany, NY",
+      "headlineOrSummary": "Board trustee reviewing annual vendor contracts above $50k and technology budgets for five charter K-12 schools.",
+      "professionalEvidence": "Fiduciary approval authority over major multi-campus school contracts.",
+      "commentText": "We ask every software vendor for district references and clear exit data clauses.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 2,
+      "supportedCategories": [
+        "education_trustee_governance"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Charter network finance trustee with direct procurement governance over five schools.",
+      "relevantEvidenceExcerpts": [
+        "reviewing annual vendor contracts above $50k and technology budgets for five charter K-12 schools"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-031",
+      "scenarioId": "sc-02-school-procurement",
+      "partition": "development",
+      "archetypeGroupId": "grp-s2-dev-04",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S2-D04 (Martin Zielinski)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-031",
+      "currentRole": "Corporate Procurement Manager",
+      "organisation": "Vanguard Automotive Manufacturing",
+      "location": "Detroit, MI",
+      "headlineOrSummary": "Negotiates steel, semiconductor, and industrial tooling RFPs across tier-1 automotive factories.",
+      "professionalEvidence": "Industrial supply-chain procurement specialist outside education.",
+      "commentText": "Good procurement discipline applies everywhere, including school procurement.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "unrelated_business_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "hard_negative"
+      ],
+      "annotationRationale": "Hard negative: automotive procurement manager sharing the word \"procurement\" with zero K-12 involvement.",
+      "relevantEvidenceExcerpts": [
+        "Negotiates steel, semiconductor, and industrial tooling RFPs"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-032",
+      "scenarioId": "sc-02-school-procurement",
+      "partition": "development",
+      "archetypeGroupId": "grp-s2-dev-05",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S2-D05 (Dr. Beatrice Owusu)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-032",
+      "currentRole": "University Campus Procurement Director",
+      "organisation": "Westfield Research University",
+      "location": "Boston, MA",
+      "headlineOrSummary": "Leads higher-education laboratory equipment tenders, dorm construction bids, and faculty grant purchasing for a graduate university.",
+      "professionalEvidence": "Higher-education procurement only; no K-12 school district responsibilities.",
+      "commentText": "Public tender compliance adds months to institutional purchasing.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "unrelated_business_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "hard_negative"
+      ],
+      "annotationRationale": "Hard negative: university procurement director operating exclusively in higher education without K-12 remit.",
+      "relevantEvidenceExcerpts": [
+        "higher-education laboratory equipment tenders, dorm construction bids"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-033",
+      "scenarioId": "sc-02-school-procurement",
+      "partition": "development",
+      "archetypeGroupId": "grp-s2-dev-06",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S2-D06 (Kevin Tran-Dev)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-033",
+      "currentRole": "QA Automation Engineer",
+      "organisation": "ProcureFlow Cloud",
+      "location": "San Jose, CA",
+      "headlineOrSummary": "Writes end-to-end test scripts for an invoice approval SaaS tool used across SMEs and a few private schools.",
+      "professionalEvidence": "Software QA engineer with no school procurement advisory role.",
+      "commentText": "Automating PO matching helps small finance teams.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 1,
+      "supportedCategories": [
+        "unrelated_technology_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "boundary_weak"
+      ],
+      "annotationRationale": "Software QA engineer at a generic invoicing SaaS without institutional school decision authority.",
+      "relevantEvidenceExcerpts": [
+        "Writes end-to-end test scripts for an invoice approval SaaS tool"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-034",
+      "scenarioId": "sc-02-school-procurement",
+      "partition": "development",
+      "archetypeGroupId": "grp-s2-dev-07",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S2-D07 (Dana M-Sparse)",
+      "profileUrl": null,
+      "currentRole": null,
+      "organisation": null,
+      "location": null,
+      "headlineOrSummary": null,
+      "professionalEvidence": null,
+      "commentText": "Following this school procurement discussion closely.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": "uncertain",
+      "supportedCategories": [
+        "insufficient_professional_context"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "insufficient_context"
+      ],
+      "annotationRationale": "Zero occupational context supplied; must abstain.",
+      "relevantEvidenceExcerpts": [],
+      "expectedMissingInfoBehaviour": "abstain_insufficient_context",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-055",
+      "scenarioId": "sc-03-leadership-consulting",
+      "partition": "development",
+      "archetypeGroupId": "grp-s3-dev-01",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S3-D01 (Dr. Evelyn Brooks)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-055",
+      "currentRole": "Principal Education Consultant",
+      "organisation": "Keystone School Leadership Practice",
+      "location": "Edinburgh, UK",
+      "headlineOrSummary": "Advises secondary headteachers and multi-academy CEOs on executive succession, Ofsted readiness, and faculty leadership.",
+      "professionalEvidence": "Consults with 20+ school leadership teams across Scotland and Northern England.",
+      "commentText": "Coaching newly appointed deputy heads prevents burnout during their first turnaround year.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "school_education_consultant",
+        "multi_school_advisor"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Dedicated school leadership consultant advising 20+ headteachers and academy CEOs.",
+      "relevantEvidenceExcerpts": [
+        "Advises secondary headteachers and multi-academy CEOs on executive succession"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-056",
+      "scenarioId": "sc-03-leadership-consulting",
+      "partition": "development",
+      "archetypeGroupId": "grp-s3-dev-02",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S3-D02 (Deepak Malhotra)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-056",
+      "currentRole": "Former Headmaster & Academy Executive Mentor",
+      "organisation": "Shivalik School Heads Forum",
+      "location": "Chandigarh, India",
+      "headlineOrSummary": "Led two large K-12 residential campuses for 19 years; now mentors newly appointed principals across fourteen regional academies.",
+      "professionalEvidence": "Veteran former principal guiding fourteen school leaders on campus governance.",
+      "commentText": "Peer mentoring circles give heads a confidential space to test tough staffing decisions.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "former_principal_headteacher",
+        "school_education_consultant"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "semantic_paraphrase"
+      ],
+      "annotationRationale": "Semantic paraphrase: veteran former headmaster mentoring fourteen regional principals without exact consulting phrasing.",
+      "relevantEvidenceExcerpts": [
+        "mentors newly appointed principals across fourteen regional academies"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-057",
+      "scenarioId": "sc-03-leadership-consulting",
+      "partition": "development",
+      "archetypeGroupId": "grp-s3-dev-03",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S3-D03 (Camille Laurent)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-057",
+      "currentRole": "Superintendent of Independent Schools",
+      "organisation": "Loire Valley Bilingual Schools",
+      "location": "Lyon, France",
+      "headlineOrSummary": "Directs instructional leadership and principal appraisals across four bilingual primary and secondary campuses.",
+      "professionalEvidence": "Oversees four campus principals and school leadership development.",
+      "commentText": "Distributed leadership among department chairs makes school improvement sustainable.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 2,
+      "supportedCategories": [
+        "school_director_leader"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Active multi-campus school director overseeing principal appraisals across four schools.",
+      "relevantEvidenceExcerpts": [
+        "Directs instructional leadership and principal appraisals across four bilingual primary and secondary campuses"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-058",
+      "scenarioId": "sc-03-leadership-consulting",
+      "partition": "development",
+      "archetypeGroupId": "grp-s3-dev-04",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S3-D04 (Grant Donovan)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-058",
+      "currentRole": "Executive Leadership Coach",
+      "organisation": "Peak Corporate Performance Group",
+      "location": "New York, NY",
+      "headlineOrSummary": "Coaches Fortune 500 CFOs, investment-bank VPs, and private-equity partners on executive presence and board communication.",
+      "professionalEvidence": "Corporate leadership consultant with zero K-12 school engagement.",
+      "commentText": "Leadership consulting principles translate across every organisation, including schools.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "unrelated_business_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "hard_negative"
+      ],
+      "annotationRationale": "Hard negative: corporate leadership coach matching \"leadership consulting\" keywords with no school-sector role.",
+      "relevantEvidenceExcerpts": [
+        "Coaches Fortune 500 CFOs, investment-bank VPs, and private-equity partners"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-059",
+      "scenarioId": "sc-03-leadership-consulting",
+      "partition": "development",
+      "archetypeGroupId": "grp-s3-dev-05",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S3-D05 (Sonia Alvarez)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-059",
+      "currentRole": "Individual Academic Coach & Tutor",
+      "organisation": null,
+      "location": "Miami, FL",
+      "headlineOrSummary": "Works one-on-one with teenagers on study skills, essay writing, and time management after school.",
+      "professionalEvidence": "Individual student tutor with no school administration or leadership work.",
+      "commentText": "Good study habits start with calm mentoring.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "individual_tutor"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "standard_negative"
+      ],
+      "annotationRationale": "Individual student tutor with no school-leadership advisory scope.",
+      "relevantEvidenceExcerpts": [
+        "Works one-on-one with teenagers on study skills"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-060",
+      "scenarioId": "sc-03-leadership-consulting",
+      "partition": "development",
+      "archetypeGroupId": "grp-s3-dev-06",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S3-D06 (Taylor Morgan-Sparse)",
+      "profileUrl": null,
+      "currentRole": null,
+      "organisation": null,
+      "location": "Denver, CO",
+      "headlineOrSummary": null,
+      "professionalEvidence": null,
+      "commentText": "Valuable reflections on school leadership consulting!",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": "uncertain",
+      "supportedCategories": [
+        "insufficient_professional_context"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "insufficient_context"
+      ],
+      "annotationRationale": "Missing all occupational fields; must abstain.",
+      "relevantEvidenceExcerpts": [],
+      "expectedMissingInfoBehaviour": "abstain_insufficient_context",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-076",
+      "scenarioId": "sc-04-edtech-partnerships",
+      "partition": "development",
+      "archetypeGroupId": "grp-s4-dev-01",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S4-D01 (Shalini Iyer)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-076",
+      "currentRole": "VP of School Partnerships",
+      "organisation": "VidyaBridge K-12 Learning Systems",
+      "location": "Mumbai, India",
+      "headlineOrSummary": "Leads institutional partnerships with 52 private and trust K-12 schools deploying adaptive math and teacher analytics.",
+      "professionalEvidence": "Works directly with school principals and academic directors on institutional EdTech adoption.",
+      "commentText": "Co-designing teacher onboarding with department heads drives real school-wide adoption.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "school_network_partnerships",
+        "education_entrepreneur"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Institutional K-12 EdTech partnerships leader working with 52 school leadership teams.",
+      "relevantEvidenceExcerpts": [
+        "Leads institutional partnerships with 52 private and trust K-12 schools"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-077",
+      "scenarioId": "sc-04-edtech-partnerships",
+      "partition": "development",
+      "archetypeGroupId": "grp-s4-dev-02",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S4-D02 (Graham Whitaker)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-077",
+      "currentRole": "Digital Learning Strategist for Federated Academies",
+      "organisation": "Severn Valley Learning Collective",
+      "location": "Worcester, UK",
+      "headlineOrSummary": "Guides twelve primary and secondary heads on selecting classroom software alliances and coordinating cross-campus teacher training.",
+      "professionalEvidence": "Advises 12 federated schools on classroom technology partners.",
+      "commentText": "Any digital tool that adds login friction gets abandoned by October half-term.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "multi_school_advisor",
+        "school_network_partnerships"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "semantic_paraphrase"
+      ],
+      "annotationRationale": "Semantic paraphrase: digital learning strategist coordinating classroom software alliances across 12 schools without literal \"EdTech institutional partnerships\".",
+      "relevantEvidenceExcerpts": [
+        "Guides twelve primary and secondary heads on selecting classroom software alliances"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-078",
+      "scenarioId": "sc-04-edtech-partnerships",
+      "partition": "development",
+      "archetypeGroupId": "grp-s4-dev-03",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S4-D03 (Tariq Haddad)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-078",
+      "currentRole": "Founder & CEO",
+      "organisation": "Qalam School Robotics",
+      "location": "Riyadh, Saudi Arabia",
+      "headlineOrSummary": "Founded a K-12 robotics curriculum venture partnered with 22 international and private schools.",
+      "professionalEvidence": "Negotiates school-wide STEM lab partnerships directly with school directors.",
+      "commentText": "Long-term school partnerships thrive when vendors support annual parent STEM showcases.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 2,
+      "supportedCategories": [
+        "education_entrepreneur"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Education venture founder with documented institutional K-12 school partnerships across 22 campuses.",
+      "relevantEvidenceExcerpts": [
+        "partnered with 22 international and private schools"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-079",
+      "scenarioId": "sc-04-edtech-partnerships",
+      "partition": "development",
+      "archetypeGroupId": "grp-s4-dev-04",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S4-D04 (Eric Lindstrom)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-079",
+      "currentRole": "Senior Cloud DevOps Engineer",
+      "organisation": "EduStream Video Platform",
+      "location": "Stockholm, Sweden",
+      "headlineOrSummary": "Maintains Terraform scripts, CDN caching, and Kubernetes autoscaling for a lecture video streaming startup.",
+      "professionalEvidence": "Infrastructure engineer with no school leadership or partnership duties.",
+      "commentText": "Reliable uptime is the backbone of EdTech institutional partnerships.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 1,
+      "supportedCategories": [
+        "unrelated_technology_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "boundary_weak"
+      ],
+      "annotationRationale": "Boundary case: EdTech infrastructure engineer with no institutional decision-making or school partnership role.",
+      "relevantEvidenceExcerpts": [
+        "Maintains Terraform scripts, CDN caching, and Kubernetes autoscaling"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-080",
+      "scenarioId": "sc-04-edtech-partnerships",
+      "partition": "development",
+      "archetypeGroupId": "grp-s4-dev-05",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S4-D05 (Vanessa Sterling)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-080",
+      "currentRole": "Channel Partnerships Manager",
+      "organisation": "CloudPay FinTech Solutions",
+      "location": "London, UK",
+      "headlineOrSummary": "Builds commercial reseller partnerships with accounting software agencies and SME retail banks.",
+      "professionalEvidence": "FinTech channel partnerships with zero education involvement.",
+      "commentText": "Co-selling frameworks are huge in institutional partnerships too.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "unrelated_sales_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "hard_negative"
+      ],
+      "annotationRationale": "Hard negative: FinTech channel partnerships manager sharing \"partnerships\" vocabulary without K-12 scope.",
+      "relevantEvidenceExcerpts": [
+        "commercial reseller partnerships with accounting software agencies and SME retail banks"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-081",
+      "scenarioId": "sc-04-edtech-partnerships",
+      "partition": "development",
+      "archetypeGroupId": "grp-s4-dev-06",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S4-D06 (Morgan Lee-Sparse)",
+      "profileUrl": null,
+      "currentRole": null,
+      "organisation": null,
+      "location": null,
+      "headlineOrSummary": null,
+      "professionalEvidence": null,
+      "commentText": "EdTech institutional partnerships require real teacher buy-in.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": "uncertain",
+      "supportedCategories": [
+        "insufficient_professional_context"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "insufficient_context"
+      ],
+      "annotationRationale": "No occupational details available; must abstain.",
+      "relevantEvidenceExcerpts": [],
+      "expectedMissingInfoBehaviour": "abstain_insufficient_context",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-097",
+      "scenarioId": "sc-05-school-network-dev",
+      "partition": "development",
+      "archetypeGroupId": "grp-s5-dev-01",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S5-D01 (Rajeshwari Nambiar)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-097",
+      "currentRole": "Director of School Network Expansion",
+      "organisation": "Lotus International Schools Group",
+      "location": "Bengaluru, India",
+      "headlineOrSummary": "Oversees new campus launches, affiliate onboarding, and multi-school governance across 22 K-12 campuses.",
+      "professionalEvidence": "Leads multi-campus K-12 school group development across South India.",
+      "commentText": "Expanding a school network safely requires standardising academic mentoring before opening campus five.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "school_network_partnerships",
+        "school_director_leader"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Direct school network expansion leader across 22 K-12 campuses.",
+      "relevantEvidenceExcerpts": [
+        "Oversees new campus launches, affiliate onboarding, and multi-school governance across 22 K-12 campuses"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-098",
+      "scenarioId": "sc-05-school-network-dev",
+      "partition": "development",
+      "archetypeGroupId": "grp-s5-dev-02",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S5-D02 (Simon Hargrove)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-098",
+      "currentRole": "Multi-Campus Proprietor & Group Chair",
+      "organisation": "Cumbria Independent Schools Collective",
+      "location": "Carlisle, UK",
+      "headlineOrSummary": "Founded and owns five independent primary and secondary academies, guiding federated resource sharing and new campus acquisitions.",
+      "professionalEvidence": "School owner governing five campuses and regional federation growth.",
+      "commentText": "Shared bursarial and safeguarding teams let each head focus squarely on teaching.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "school_owner_proprietor",
+        "school_network_partnerships"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "semantic_paraphrase"
+      ],
+      "annotationRationale": "Semantic paraphrase: multi-campus owner building federated independent academies without exact \"school network development\" phrasing.",
+      "relevantEvidenceExcerpts": [
+        "owns five independent primary and secondary academies, guiding federated resource sharing"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-099",
+      "scenarioId": "sc-05-school-network-dev",
+      "partition": "development",
+      "archetypeGroupId": "grp-s5-dev-03",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S5-D03 (Elena Popescu)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-099",
+      "currentRole": "Trust Expansion Advisor",
+      "organisation": "Danube Education Advisory",
+      "location": "Bucharest, Romania",
+      "headlineOrSummary": "Advises private school founders on campus feasibility, accreditation pathways, and multi-site academic staffing.",
+      "professionalEvidence": "Independent consultant advising private school owners on growth.",
+      "commentText": "Founding principal recruitment is the make-or-break step in launching a second campus.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 2,
+      "supportedCategories": [
+        "school_education_consultant"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Independent school consultant advising founders on multi-site growth.",
+      "relevantEvidenceExcerpts": [
+        "Advises private school founders on campus feasibility, accreditation pathways"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-100",
+      "scenarioId": "sc-05-school-network-dev",
+      "partition": "development",
+      "archetypeGroupId": "grp-s5-dev-04",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S5-D04 (Victor Alvarez-Net)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-100",
+      "currentRole": "Senior Network Infrastructure Engineer",
+      "organisation": "FiberCore Telecom",
+      "location": "Madrid, Spain",
+      "headlineOrSummary": "Designs BGP routing, enterprise Wi-Fi networks, and fiber switching infrastructure for municipal buildings and offices.",
+      "professionalEvidence": "Telecom network engineer; \"network\" refers to IT connectivity, not school federations.",
+      "commentText": "Solid network architecture prevents downtime during peak testing hours.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "unrelated_technology_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "hard_negative"
+      ],
+      "annotationRationale": "Hard negative: telecom IT network engineer matching \"network development\" keywords with zero school governance role.",
+      "relevantEvidenceExcerpts": [
+        "Designs BGP routing, enterprise Wi-Fi networks, and fiber switching infrastructure"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-101",
+      "scenarioId": "sc-05-school-network-dev",
+      "partition": "development",
+      "archetypeGroupId": "grp-s5-dev-05",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S5-D05 (Melissa Grant)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-101",
+      "currentRole": "Franchise Sales Director",
+      "organisation": "FitZone 24/7 Gyms",
+      "location": "Tampa, FL",
+      "headlineOrSummary": "Sells commercial fitness franchise territories and multi-unit gym expansion agreements across Florida.",
+      "professionalEvidence": "Commercial gym franchise sales wholly outside education.",
+      "commentText": "Multi-site brand consistency is just as crucial in school network development.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "unrelated_sales_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "hard_negative"
+      ],
+      "annotationRationale": "Hard negative: commercial gym franchise sales executive commenting on school network development.",
+      "relevantEvidenceExcerpts": [
+        "Sells commercial fitness franchise territories and multi-unit gym expansion agreements"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-102",
+      "scenarioId": "sc-05-school-network-dev",
+      "partition": "development",
+      "archetypeGroupId": "grp-s5-dev-06",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S5-D06 (Casey W-Sparse)",
+      "profileUrl": null,
+      "currentRole": null,
+      "organisation": null,
+      "location": null,
+      "headlineOrSummary": null,
+      "professionalEvidence": null,
+      "commentText": "Great overview of school network development!",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": "uncertain",
+      "supportedCategories": [
+        "insufficient_professional_context"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "insufficient_context"
+      ],
+      "annotationRationale": "No professional fields supplied; must abstain.",
+      "relevantEvidenceExcerpts": [],
+      "expectedMissingInfoBehaviour": "abstain_insufficient_context",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-118",
+      "scenarioId": "sc-06-multi-school-advisory",
+      "partition": "development",
+      "archetypeGroupId": "grp-s6-dev-01",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S6-D01 (Dr. Susan Whittaker)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-118",
+      "currentRole": "Regional Multi-School Academic Advisor",
+      "organisation": "Mid-West Independent Schools Collaborative",
+      "location": "Minneapolis, MN",
+      "headlineOrSummary": "Guides curriculum alignment, assessment standards, and faculty coaching across 26 independent K-12 schools.",
+      "professionalEvidence": "Leads multi-school academic quality reviews across 26 campuses.",
+      "commentText": "Cross-campus moderation of student work lifts grading consistency dramatically.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "multi_school_advisor",
+        "school_education_consultant"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Dedicated regional multi-school academic advisor serving 26 K-12 campuses.",
+      "relevantEvidenceExcerpts": [
+        "Guides curriculum alignment, assessment standards, and faculty coaching across 26 independent K-12 schools"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-119",
+      "scenarioId": "sc-06-multi-school-advisory",
+      "partition": "development",
+      "archetypeGroupId": "grp-s6-dev-02",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S6-D02 (Prakash Narayanan)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-119",
+      "currentRole": "Curriculum Improvement Steward",
+      "organisation": "Malabar Group of Learning Establishments",
+      "location": "Thiruvananthapuram, India",
+      "headlineOrSummary": "Coordinates syllabus benchmarking, teacher mentoring, and instructional audits across seventeen regional primary and secondary institutions.",
+      "professionalEvidence": "Oversees cross-institution instructional audits across 17 campuses.",
+      "commentText": "Shared instructional rubrics let teachers learn directly from neighbouring departments.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "multi_school_advisor"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "semantic_paraphrase"
+      ],
+      "annotationRationale": "Semantic paraphrase: curriculum steward across 17 learning establishments without exact \"multi-school academic advisory\" words.",
+      "relevantEvidenceExcerpts": [
+        "Coordinates syllabus benchmarking, teacher mentoring, and instructional audits across seventeen regional primary and secondary institutions"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-120",
+      "scenarioId": "sc-06-multi-school-advisory",
+      "partition": "development",
+      "archetypeGroupId": "grp-s6-dev-03",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S6-D03 (claire-dev-head)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-120",
+      "currentRole": "Former Headteacher & Literacy Specialist",
+      "organisation": "Solent Primary Advisory",
+      "location": "Southampton, UK",
+      "headlineOrSummary": "Former primary headteacher advising eight local academies on reading intervention and staff coaching.",
+      "professionalEvidence": "Former principal advising 8 primary academies.",
+      "commentText": "Structured phonics monitoring across partner schools produces measurable literacy gains.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "former_principal_headteacher",
+        "multi_school_advisor"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Former headteacher advising eight primary academies on instructional improvement.",
+      "relevantEvidenceExcerpts": [
+        "Former primary headteacher advising eight local academies"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-121",
+      "scenarioId": "sc-06-multi-school-advisory",
+      "partition": "development",
+      "archetypeGroupId": "grp-s6-dev-04",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S6-D04 (Dr. Kenneth Sato)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-121",
+      "currentRole": "University Academic Advisor",
+      "organisation": "Cascade State University",
+      "location": "Eugene, OR",
+      "headlineOrSummary": "Advises undergraduate college freshmen on university course registration, degree credits, and graduate school applications.",
+      "professionalEvidence": "Higher-education undergraduate student advisor with zero K-12 school portfolio.",
+      "commentText": "Good academic advising relies on proactive check-ins before midterms.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "unrelated_business_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "hard_negative"
+      ],
+      "annotationRationale": "Hard negative: university undergraduate academic advisor matching \"academic advisory\" without K-12 multi-school scope.",
+      "relevantEvidenceExcerpts": [
+        "Advises undergraduate college freshmen on university course registration"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-122",
+      "scenarioId": "sc-06-multi-school-advisory",
+      "partition": "development",
+      "archetypeGroupId": "grp-s6-dev-05",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S6-D05 (Julia Hoffman)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-122",
+      "currentRole": "Private IB Biology Tutor",
+      "organisation": null,
+      "location": "Vienna, Austria",
+      "headlineOrSummary": "Tutors individual high-school students one-on-one for biology exams and internal assessments.",
+      "professionalEvidence": "Individual tutor with no institutional multi-school role.",
+      "commentText": "Practical lab write-ups are where students lose the most marks.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "individual_tutor"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "standard_negative"
+      ],
+      "annotationRationale": "Private subject tutor without institutional school advisory duties.",
+      "relevantEvidenceExcerpts": [
+        "Tutors individual high-school students one-on-one for biology exams"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-123",
+      "scenarioId": "sc-06-multi-school-advisory",
+      "partition": "development",
+      "archetypeGroupId": "grp-s6-dev-06",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S6-D06 (Jamie T-Sparse)",
+      "profileUrl": null,
+      "currentRole": null,
+      "organisation": null,
+      "location": null,
+      "headlineOrSummary": null,
+      "professionalEvidence": null,
+      "commentText": "Multi-school academic advisory makes a huge difference.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": "uncertain",
+      "supportedCategories": [
+        "insufficient_professional_context"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "insufficient_context"
+      ],
+      "annotationRationale": "Missing all professional fields; must abstain.",
+      "relevantEvidenceExcerpts": [],
+      "expectedMissingInfoBehaviour": "abstain_insufficient_context",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-139",
+      "scenarioId": "sc-07-governance-trustees",
+      "partition": "development",
+      "archetypeGroupId": "grp-s7-dev-01",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S7-D01 (Lady Eleanor Vance-Gov)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-139",
+      "currentRole": "Chair of Trustees",
+      "organisation": "Mercia Multi-Academy Schools Trust",
+      "location": "Birmingham, UK",
+      "headlineOrSummary": "Leads fiduciary board governance, CEO accountability, and safeguarding oversight across 15 state-funded primary and secondary schools.",
+      "professionalEvidence": "Board chair governing 15 K-12 academies.",
+      "commentText": "Effective trustees challenge strategy rigorously without micromanaging classroom operations.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "education_trustee_governance"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Chair of trustees governing 15 K-12 academies.",
+      "relevantEvidenceExcerpts": [
+        "Leads fiduciary board governance, CEO accountability, and safeguarding oversight across 15 state-funded primary and secondary schools"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-140",
+      "scenarioId": "sc-07-governance-trustees",
+      "partition": "development",
+      "archetypeGroupId": "grp-s7-dev-02",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S7-D02 (Suresh Subramani)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-140",
+      "currentRole": "Founding Managing Trustee & School Proprietor",
+      "organisation": "Ganga Valley Educational Society",
+      "location": "Varanasi, India",
+      "headlineOrSummary": "Stewards the governing council of seven independent primary and higher-secondary institutions, appointing principals and approving long-term capital plans.",
+      "professionalEvidence": "Governing council steward and proprietor of 7 K-12 institutions.",
+      "commentText": "Clear separation between council stewardship and principal operational autonomy prevents friction.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "education_trustee_governance",
+        "school_owner_proprietor"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "semantic_paraphrase"
+      ],
+      "annotationRationale": "Semantic paraphrase: governing council steward across seven K-12 institutions.",
+      "relevantEvidenceExcerpts": [
+        "Stewards the governing council of seven independent primary and higher-secondary institutions"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-141",
+      "scenarioId": "sc-07-governance-trustees",
+      "partition": "development",
+      "archetypeGroupId": "grp-s7-dev-03",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S7-D03 (clara-dev-gov-consult)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-141",
+      "currentRole": "School Governance Consultant",
+      "organisation": "Civic Boards for Schools",
+      "location": "Leeds, UK",
+      "headlineOrSummary": "Conducts external board effectiveness reviews and governor training for K-12 academy trusts.",
+      "professionalEvidence": "Specialist advisor on school board governance across multiple trusts.",
+      "commentText": "Annual skills audits help school boards fill finance and safeguarding gaps proactively.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 2,
+      "supportedCategories": [
+        "school_education_consultant",
+        "education_trustee_governance"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Specialist K-12 governance consultant conducting board reviews across trusts.",
+      "relevantEvidenceExcerpts": [
+        "Conducts external board effectiveness reviews and governor training for K-12 academy trusts"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-142",
+      "scenarioId": "sc-07-governance-trustees",
+      "partition": "development",
+      "archetypeGroupId": "grp-s7-dev-04",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S7-D04 (Geraldine Thorne-Law)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-142",
+      "currentRole": "Private Client Trust & Estate Attorney",
+      "organisation": "Thorne & Alistair Solicitors",
+      "location": "London, UK",
+      "headlineOrSummary": "Drafts family inheritance trusts, probate wills, and commercial real-estate trusteeships for private wealth clients.",
+      "professionalEvidence": "Estate trust lawyer; \"trustee\" refers strictly to private inheritance law, not schools.",
+      "commentText": "Fiduciary duty is the bedrock of any trustee appointment.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "unrelated_business_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "hard_negative"
+      ],
+      "annotationRationale": "Hard negative: estate trust lawyer sharing \"trustee\" and \"governance\" vocabulary without K-12 education scope.",
+      "relevantEvidenceExcerpts": [
+        "Drafts family inheritance trusts, probate wills, and commercial real-estate trusteeships"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-143",
+      "scenarioId": "sc-07-governance-trustees",
+      "partition": "development",
+      "archetypeGroupId": "grp-s7-dev-05",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S7-D05 (Marcus Cole-DataGov)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-143",
+      "currentRole": "Enterprise Data Governance Lead",
+      "organisation": "Nordic FinBank",
+      "location": "Copenhagen, Denmark",
+      "headlineOrSummary": "Maintains GDPR data lineage catalogs and Snowflake access governance for retail banking analytics.",
+      "professionalEvidence": "Banking IT data governance lead wholly outside education.",
+      "commentText": "Clear governance frameworks keep every institution compliant.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "unrelated_technology_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "hard_negative"
+      ],
+      "annotationRationale": "Hard negative: banking data governance lead colliding on \"governance\" keyword.",
+      "relevantEvidenceExcerpts": [
+        "GDPR data lineage catalogs and Snowflake access governance for retail banking"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-144",
+      "scenarioId": "sc-07-governance-trustees",
+      "partition": "development",
+      "archetypeGroupId": "grp-s7-dev-06",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S7-D06 (Sam R-Sparse)",
+      "profileUrl": null,
+      "currentRole": null,
+      "organisation": null,
+      "location": null,
+      "headlineOrSummary": null,
+      "professionalEvidence": null,
+      "commentText": "Crucial perspective on education governance and trustees.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": "uncertain",
+      "supportedCategories": [
+        "insufficient_professional_context"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "insufficient_context"
+      ],
+      "annotationRationale": "Missing all professional fields; must abstain.",
+      "relevantEvidenceExcerpts": [],
+      "expectedMissingInfoBehaviour": "abstain_insufficient_context",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-160",
+      "scenarioId": "sc-08-school-operations",
+      "partition": "development",
+      "archetypeGroupId": "grp-s8-dev-01",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S8-D01 (Catherine O-Reilly)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-160",
+      "currentRole": "Chief Operating Officer",
+      "organisation": "Leinster Independent Schools Group",
+      "location": "Dublin, Ireland",
+      "headlineOrSummary": "Directs multi-campus operations, estates compliance, bursarial staffing, and transport contracts across 9 K-12 schools.",
+      "professionalEvidence": "Executive COO overseeing institutional operations across 9 schools.",
+      "commentText": "Centralised facilities maintenance frees campus principals to focus on faculty and students.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "school_director_leader",
+        "multi_school_advisor"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Multi-campus K-12 COO directing institutional school operations across 9 schools.",
+      "relevantEvidenceExcerpts": [
+        "Directs multi-campus operations, estates compliance, bursarial staffing, and transport contracts across 9 K-12 schools"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-161",
+      "scenarioId": "sc-08-school-operations",
+      "partition": "development",
+      "archetypeGroupId": "grp-s8-dev-02",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S8-D02 (Harishankar Menon)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-161",
+      "currentRole": "Multi-Campus Administration & Resource Steward",
+      "organisation": "Kaveri Federation of Primary & Secondary Academies",
+      "location": "Mysuru, India",
+      "headlineOrSummary": "Coordinates campus infrastructure, safety inspections, timetabling logistics, and non-teaching staff management across twelve affiliated learning institutions.",
+      "professionalEvidence": "Oversees operational administration across 12 K-12 campuses.",
+      "commentText": "Preventive maintenance schedules save academies significant mid-term disruption.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 3,
+      "supportedCategories": [
+        "multi_school_advisor",
+        "school_procurement_decision_support"
+      ],
+      "primaryCategoryUnambiguous": false,
+      "sliceTags": [
+        "semantic_paraphrase"
+      ],
+      "annotationRationale": "Semantic paraphrase: administration steward across 12 campuses without exact \"institutional school operations\" phrase.",
+      "relevantEvidenceExcerpts": [
+        "campus infrastructure, safety inspections, timetabling logistics, and non-teaching staff management across twelve affiliated learning institutions"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-162",
+      "scenarioId": "sc-08-school-operations",
+      "partition": "development",
+      "archetypeGroupId": "grp-s8-dev-03",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S8-D03 (Pauline Vance-Bursar)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-162",
+      "currentRole": "School Operations Director",
+      "organisation": "Oakmont Preparatory Academy",
+      "location": "Charlotte, NC",
+      "headlineOrSummary": "Manages daily campus logistics, cafeteria contracts, and regulatory compliance for a single 1,000-student K-12 academy.",
+      "professionalEvidence": "Serving single-campus school operations director.",
+      "commentText": "Clear emergency drill protocols are the foundation of smooth campus operations.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 2,
+      "supportedCategories": [
+        "school_director_leader"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "standard_positive"
+      ],
+      "annotationRationale": "Single-campus K-12 operations director with direct institutional operational authority.",
+      "relevantEvidenceExcerpts": [
+        "Manages daily campus logistics, cafeteria contracts, and regulatory compliance"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-163",
+      "scenarioId": "sc-08-school-operations",
+      "partition": "development",
+      "archetypeGroupId": "grp-s8-dev-04",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S8-D04 (Frankie DiMarco)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-163",
+      "currentRole": "Director of Warehouse & Fulfillment Operations",
+      "organisation": "SwiftBox E-Commerce Logistics",
+      "location": "Newark, NJ",
+      "headlineOrSummary": "Runs 24/7 parcel sorting hubs, forklift safety, and last-mile fleet dispatch for an online retailer.",
+      "professionalEvidence": "E-commerce warehouse operations director wholly outside education.",
+      "commentText": "Operational excellence requires clear daily KPIs—even in institutional school operations.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "unrelated_business_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "hard_negative"
+      ],
+      "annotationRationale": "Hard negative: warehouse operations director colliding on \"operations\" keywords with zero K-12 involvement.",
+      "relevantEvidenceExcerpts": [
+        "Runs 24/7 parcel sorting hubs, forklift safety, and last-mile fleet dispatch"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-164",
+      "scenarioId": "sc-08-school-operations",
+      "partition": "development",
+      "archetypeGroupId": "grp-s8-dev-05",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S8-D05 (Anika Lind)",
+      "profileUrl": "https://www.linkedin.invalid/in/edxso-eval-synth-164",
+      "currentRole": "University Housing & Campus Operations Manager",
+      "organisation": "Northern Technical University",
+      "location": "Helsinki, Finland",
+      "headlineOrSummary": "Oversees collegiate dormitory room assignments, student union events, and graduate lab access at a university.",
+      "professionalEvidence": "Higher-education dormitory operations only; zero K-12 involvement.",
+      "commentText": "August move-in weeks always test campus operational readiness.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": 0,
+      "supportedCategories": [
+        "unrelated_business_professional"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "hard_negative"
+      ],
+      "annotationRationale": "Hard negative: university dormitory operations manager without K-12 school scope.",
+      "relevantEvidenceExcerpts": [
+        "collegiate dormitory room assignments, student union events, and graduate lab access"
+      ],
+      "expectedMissingInfoBehaviour": "score_normally",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    },
+    {
+      "recordId": "eval-dev-165",
+      "scenarioId": "sc-08-school-operations",
+      "partition": "development",
+      "archetypeGroupId": "grp-s8-dev-06",
+      "syntheticLabel": "SYNTHETIC_EVALUATION_RECORD",
+      "displayName": "Eval Synth S8-D06 (Quinn H-Sparse)",
+      "profileUrl": null,
+      "currentRole": null,
+      "organisation": null,
+      "location": null,
+      "headlineOrSummary": null,
+      "professionalEvidence": null,
+      "commentText": "Well said about institutional school operations.",
+      "fieldConflicts": [],
+      "expectedRelevanceGrade": "uncertain",
+      "supportedCategories": [
+        "insufficient_professional_context"
+      ],
+      "primaryCategoryUnambiguous": true,
+      "sliceTags": [
+        "insufficient_context"
+      ],
+      "annotationRationale": "No professional fields supplied; must abstain.",
+      "relevantEvidenceExcerpts": [],
+      "expectedMissingInfoBehaviour": "abstain_insufficient_context",
+      "annotationSource": "ai_authored_rubric_synthetic",
+      "annotationVersion": "rubric-v1.0.0",
+      "humanVerified": false
+    }
+  ]
+}

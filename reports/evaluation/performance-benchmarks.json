@@ -1,0 +1,99 @@
+{
+  "measuredAt": "2026-12-06T13:55:02.314Z",
+  "nodeVersion": "v22.23.5",
+  "platform": "linux/x64",
+  "modelId": "Xenova/all-MiniLM-L6-v2",
+  "modelRevision": "751bff37182d3f1213fa05d7196b954e230abad9",
+  "aiSingleJobProfileLimit": 500,
+  "memoryBaseline": {
+    "rssMb": 181.27,
+    "heapUsedMb": 17.78,
+    "heapTotalMb": 31.49
+  },
+  "modelInitialization": {
+    "coldInitMs": 1608.46,
+    "warmInitMs": 0.01,
+    "memoryAfterColdInit": {
+      "rssMb": 393.52,
+      "heapUsedMb": 53.37,
+      "heapTotalMb": 80.4
+    }
+  },
+  "embeddingInference": {
+    "singleTextMs": 22.52,
+    "tenTextsTotalMs": 128.4,
+    "tenTextsMeanMs": 12.84
+  },
+  "k12EndToEndPipeline": {
+    "profilesResolved": 34,
+    "rankedProfiles": 33,
+    "discoveryMs": 59.12,
+    "aiAnalysisMs": 1176.29,
+    "resultsIntelligenceMs": 9.74,
+    "exportCsvAndJsonMs": 13.65,
+    "totalEndToEndMs": 1258.8,
+    "csvBytes": 41149,
+    "jsonBytes": 387929
+  },
+  "scaledWorkloads": [
+    {
+      "workload": "small",
+      "profileCount": 50,
+      "resolvedProfiles": 50,
+      "retrievedComments": 50,
+      "discoveryMs": 10.44,
+      "aiAnalysisMs": 1074.93,
+      "aiMsPerProfile": 21.5,
+      "intelligenceMs": 2.96,
+      "rankedCount": 50,
+      "aiLimitEnforced": false,
+      "aiStatus": "completed",
+      "memoryAfter": {
+        "rssMb": 407.05,
+        "heapUsedMb": 62.53,
+        "heapTotalMb": 88.2
+      }
+    },
+    {
+      "workload": "medium",
+      "profileCount": 250,
+      "resolvedProfiles": 250,
+      "retrievedComments": 250,
+      "discoveryMs": 34.59,
+      "aiAnalysisMs": 5223.49,
+      "aiMsPerProfile": 20.89,
+      "intelligenceMs": 14.29,
+      "rankedCount": 250,
+      "aiLimitEnforced": false,
+      "aiStatus": "completed",
+      "memoryAfter": {
+        "rssMb": 421.98,
+        "heapUsedMb": 70.01,
+        "heapTotalMb": 95.25
+      }
+    },
+    {
+      "workload": "larger",
+      "profileCount": 1000,
+      "resolvedProfiles": 1000,
+      "retrievedComments": 1000,
+      "discoveryMs": 114.2,
+      "aiAnalysisMs": null,
+      "aiMsPerProfile": null,
+      "intelligenceMs": null,
+      "rankedCount": 0,
+      "aiLimitEnforced": true,
+      "aiStatus": "bounded_413_limit_enforced (max=500)",
+      "memoryAfter": {
+        "rssMb": 430.6,
+        "heapUsedMb": 73.18,
+        "heapTotalMb": 98.62
+      }
+    }
+  ],
+  "finalMemory": {
+    "rssMb": 430.6,
+    "heapUsedMb": 73.19,
+    "heapTotalMb": 98.62
+  }
+}

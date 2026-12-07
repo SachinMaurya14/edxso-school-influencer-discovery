@@ -1,0 +1,59 @@
+{
+  "evaluationRunId": "eval-9ac44577cc57",
+  "executedAt": "2026-12-07T12:13:25.685Z",
+  "extractionAndIdentity": {
+    "executedAt": "2026-12-07T12:13:24.938Z",
+    "suiteName": "EDXSO Independent Extraction, Identity Resolution & K12 Regression Suite",
+    "postRetrieval": {
+      "expectedRelevantPosts": 5,
+      "retrievedRelevantPosts": 5,
+      "totalRetrievedPosts": 5,
+      "precision": 1,
+      "recall": 1,
+      "fivePostCapEnforced": true,
+      "insufficientPostsHandled": true,
+      "zeroMatchHandled": true,
+      "recencyBoundaryVerified": true,
+      "paginationVerified": true
+    },
+    "commentExtraction": {
+      "accessibleSourceComments": 9,
+      "retrievedUniqueComments": 9,
+      "duplicateEventsRemoved": 1,
+      "availableCommentRecall": 1,
+      "partialCoveragePreserved": true
+    },
+    "identityResolution": {
+      "expectedSameEntityPairs": 2,
+      "predictedSameEntityPairs": 2,
+      "truePositivePairs": 2,
+      "falseMerges": 0,
+      "missedMerges": 0,
+      "pairwisePrecision": 1,
+      "pairwiseRecall": 1,
+      "pairwiseF1": 1,
+      "urlVariantsResolved": true,
+      "distinctNamesakesSeparated": true,
+      "conflictingIdsIsolated": true,
+      "unresolvedIdentitiesSeparated": true,
+      "referentialIntegrityErrors": 0
+    },
+    "k12BaselineRegression": {
+      "sourcePosts": 21,
+      "sourceComments": 101,
+      "sourceProfiles": 54,
+      "selectedPosts": 5,
+      "retrievedComments": 41,
+      "resolvedProfiles": 34,
+      "relationships": 39,
+      "rankedProfiles": 33,
+      "unrankedProfiles": 1,
+      "supportedCoverageNumerator": 34,
+      "supportedCoverageDenominator": 47,
+      "supportedCoveragePercent": 72.3,
+      "status": "partial",
+      "matchesExpectedBaseline": true
+    },
+    "methodologyNote": "Executes an independent synthetic extraction/identity verification suite through the real production DiscoveryService (with multi-page traversal pageSize=3, testing 5-post cap, recency boundaries, zero-match, <5 posts, duplicate comment removal, partial coverage, URL normalization, namesake separation, conflicting source IDs, unresolved commenters, and referential integrity) plus a live end-to-end regression run on the Phase 04 K12 B2B Sales synthetic fixture."
+  }
+}

@@ -1,0 +1,1856 @@
+{
+  "schemaVersion": "1.0.0",
+  "datasetId": "edxso-fixture-k12-v1",
+  "datasetName": "EDXSO K-12 Discovery Evaluation Fixture (Synthetic v1.0)",
+  "isSynthetic": true,
+  "sourceName": "EDXSO Labelled Synthetic Fixture",
+  "sourceDescription": "Purpose-built deterministic synthetic dataset covering K12 B2B Sales, school leadership, procurement, consulting, EdTech partnerships, school networks, unrelated controls, historical posts, and diverse school-ecosystem and non-target professional archetypes.",
+  "authorisationDeclaration": "Synthetic evaluation dataset created exclusively for EDXSO testing. Contains non-real synthetic archetypes and reserved .invalid URLs only.",
+  "referenceTimestamp": "2026-12-01T12:00:00Z",
+  "dateStrategyNote": "Publication timestamps are deterministically anchored to referenceTimestamp (2026-12-01T12:00:00Z) rather than dynamically shifted, ensuring reproducible recency filtering without misrepresenting historical dates.",
+  "supportedTopics": [
+    "K12 B2B Sales",
+    "School leadership",
+    "School procurement",
+    "Education consulting",
+    "EdTech partnerships",
+    "School network development"
+  ],
+  "posts": [
+    {
+      "id": "post-syn-01",
+      "sourcePostId": "urn:li:activity:syn-700101",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700101/",
+      "authorName": "Synthetic Author 01 · K-12 Revenue Advisory",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-k12-revenue-01/",
+      "publishedAt": "2026-11-29T14:20:00Z",
+      "contentSnippet": "What actually shortens K12 B2B Sales cycles across multi-school groups? In 2026, enterprise pitches stall unless advisors validate curriculum fit with campus principals before board budget sign-off.",
+      "topicTags": [
+        "K12 B2B Sales",
+        "School procurement"
+      ],
+      "knownCommentTotal": 11,
+      "commentCompleteness": "complete",
+      "completenessNote": "Fixture declares all 11 synthetic comments present for evaluation."
+    },
+    {
+      "id": "post-syn-02",
+      "sourcePostId": "urn:li:activity:syn-700102",
+      "postUrl": "https://linkedin.invalid/posts/syn-author-02_k12-b2b-sales-district-pilots?utm_source=share",
+      "authorName": "Synthetic Author 02 · District Growth Forum",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-district-forum-02/",
+      "publishedAt": "2026-11-26T09:15:00Z",
+      "contentSnippet": "Lessons from 40 K12 B2B Sales pilots this semester: independent school directors and former principals care far more about teacher onboarding friction than feature checklists.",
+      "topicTags": [
+        "K12 B2B Sales",
+        "School leadership"
+      ],
+      "knownCommentTotal": 16,
+      "commentCompleteness": "partial",
+      "completenessNote": "Fixture simulates partial pagination: 9 of 16 known comments included."
+    },
+    {
+      "id": "post-syn-03",
+      "sourcePostId": "urn:li:activity:syn-700103",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700103",
+      "authorName": "Synthetic Author 03 · Independent Schools Network",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-indep-net-03/",
+      "publishedAt": "2026-11-22T16:40:00Z",
+      "contentSnippet": "Why channel partnerships outperform cold outbound in K12 B2B Sales: school consultants and academy trustees already hold multi-year credibility with school owners.",
+      "topicTags": [
+        "K12 B2B Sales",
+        "Education consulting"
+      ],
+      "knownCommentTotal": 8,
+      "commentCompleteness": "complete",
+      "completenessNote": "Fixture declares complete synthetic comment enumeration."
+    },
+    {
+      "id": "post-syn-04",
+      "sourcePostId": "urn:li:activity:syn-700104",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700104?trk=public_post",
+      "authorName": "Synthetic Author 04 · EdTech Commercial Council",
+      "authorProfileUrl": null,
+      "publishedAt": "2026-11-18T11:05:00Z",
+      "contentSnippet": "Structuring multi-campus licensing for K12 B2B Sales when a school group expands from 4 to 15 schools. Who sits in the final vendor committee?",
+      "topicTags": [
+        "K12 B2B Sales",
+        "School network development"
+      ],
+      "knownCommentTotal": null,
+      "commentCompleteness": "unknown",
+      "completenessNote": "Source does not report total comment count; completeness is unknown."
+    },
+    {
+      "id": "post-syn-05",
+      "sourcePostId": "urn:li:activity:syn-700105",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700105",
+      "authorName": "Synthetic Author 05 · Campus Partnerships Desk",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-campus-05/",
+      "publishedAt": "2026-11-12T13:30:00Z",
+      "contentSnippet": "Common RFP mistakes in K12 B2B Sales: vendors pitch central IT without aligning academic advisors, parent trustees, or regional headteachers.",
+      "topicTags": [
+        "K12 B2B Sales",
+        "EdTech partnerships"
+      ],
+      "knownCommentTotal": 12,
+      "commentCompleteness": "partial",
+      "completenessNote": "Fixture simulates truncated retrieval: 6 of 12 known comments retrieved."
+    },
+    {
+      "id": "post-syn-06",
+      "sourcePostId": "urn:li:activity:syn-700106",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700106",
+      "authorName": "Synthetic Author 06 · K-12 Commercial Strategy",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-k12-strat-06/",
+      "publishedAt": "2026-11-06T08:45:00Z",
+      "contentSnippet": "Budget timing calendar for K12 B2B Sales teams serving private school chains and charter networks: February proposals start with November stakeholder briefings.",
+      "topicTags": [
+        "K12 B2B Sales",
+        "School procurement"
+      ],
+      "knownCommentTotal": 6,
+      "commentCompleteness": "complete",
+      "completenessNote": "Fixture declares all 6 synthetic comments present."
+    },
+    {
+      "id": "post-syn-07",
+      "sourcePostId": "urn:li:activity:syn-700107",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700107",
+      "authorName": "Synthetic Author 07 · Heads & Principals Exchange",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-heads-07/",
+      "publishedAt": "2026-11-25T10:00:00Z",
+      "contentSnippet": "How school leadership teams evaluate instructional coaches and external assessment partners without overloading department heads.",
+      "topicTags": [
+        "School leadership"
+      ],
+      "knownCommentTotal": 6,
+      "commentCompleteness": "complete",
+      "completenessNote": "Fixture declares complete synthetic comment enumeration."
+    },
+    {
+      "id": "post-syn-08",
+      "sourcePostId": "urn:li:activity:syn-700108",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700108",
+      "authorName": "Synthetic Author 08 · Academy Governance Review",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-gov-08/",
+      "publishedAt": "2026-11-15T15:10:00Z",
+      "contentSnippet": "Transitioning from sitting principal to multi-school leadership mentor: what school boards look for in external governance advisors.",
+      "topicTags": [
+        "School leadership",
+        "Education consulting"
+      ],
+      "knownCommentTotal": 9,
+      "commentCompleteness": "partial",
+      "completenessNote": "Fixture includes 5 of 9 reported comments."
+    },
+    {
+      "id": "post-syn-09",
+      "sourcePostId": "urn:li:activity:syn-700109",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700109",
+      "authorName": "Synthetic Author 09 · K-12 Operations Council",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-ops-09/",
+      "publishedAt": "2026-11-24T12:20:00Z",
+      "contentSnippet": "Standardising school procurement rubrics across 20 independent campuses: security compliance, pedagogy evidence, and multi-year renewal terms.",
+      "topicTags": [
+        "School procurement"
+      ],
+      "knownCommentTotal": 6,
+      "commentCompleteness": "complete",
+      "completenessNote": "Fixture declares complete synthetic comments."
+    },
+    {
+      "id": "post-syn-10",
+      "sourcePostId": "urn:li:activity:syn-700110",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700110",
+      "authorName": "Synthetic Author 10 · District Finance Notes",
+      "authorProfileUrl": null,
+      "publishedAt": "2026-11-09T09:50:00Z",
+      "contentSnippet": "Why school procurement committees increasingly rely on external peer references from neighbouring academy trusts before approving annual software renewals.",
+      "topicTags": [
+        "School procurement",
+        "School network development"
+      ],
+      "knownCommentTotal": null,
+      "commentCompleteness": "unknown",
+      "completenessNote": "Total source comment count unavailable."
+    },
+    {
+      "id": "post-syn-11",
+      "sourcePostId": "urn:li:activity:syn-700111",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700111",
+      "authorName": "Synthetic Author 11 · School Advisory Guild",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-guild-11/",
+      "publishedAt": "2026-11-21T17:00:00Z",
+      "contentSnippet": "Independent education consulting in 2026: bridging curriculum redesign, board accreditation, and vetted vendor introductions for growing K-12 campuses.",
+      "topicTags": [
+        "Education consulting"
+      ],
+      "knownCommentTotal": 5,
+      "commentCompleteness": "complete",
+      "completenessNote": "Fixture declares complete comment list."
+    },
+    {
+      "id": "post-syn-12",
+      "sourcePostId": "urn:li:activity:syn-700112",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700112",
+      "authorName": "Synthetic Author 12 · Accreditation Partners",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-accred-12/",
+      "publishedAt": "2026-11-11T10:30:00Z",
+      "contentSnippet": "When education consulting engagements lead to full-school digital transformation, which stakeholder holds veto power?",
+      "topicTags": [
+        "Education consulting",
+        "School leadership"
+      ],
+      "knownCommentTotal": 8,
+      "commentCompleteness": "partial",
+      "completenessNote": "Fixture includes 4 of 8 known comments."
+    },
+    {
+      "id": "post-syn-13",
+      "sourcePostId": "urn:li:activity:syn-700113",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700113",
+      "authorName": "Synthetic Author 13 · EdTech Alliances",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-edtech-13/",
+      "publishedAt": "2026-11-27T11:45:00Z",
+      "contentSnippet": "Building durable EdTech partnerships with regional school associations and former headteachers instead of transactional referral programs.",
+      "topicTags": [
+        "EdTech partnerships"
+      ],
+      "knownCommentTotal": 5,
+      "commentCompleteness": "complete",
+      "completenessNote": "Fixture declares all 5 comments present."
+    },
+    {
+      "id": "post-syn-14",
+      "sourcePostId": "urn:li:activity:syn-700114",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700114",
+      "authorName": "Synthetic Author 14 · Learning Ecosystems Lab",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-lab-14/",
+      "publishedAt": "2026-11-14T14:15:00Z",
+      "contentSnippet": "Co-designing EdTech partnerships with multi-campus academic directors: shared pilot metrics and student-privacy governance.",
+      "topicTags": [
+        "EdTech partnerships",
+        "School network development"
+      ],
+      "knownCommentTotal": null,
+      "commentCompleteness": "unknown",
+      "completenessNote": "Source did not disclose total comment count."
+    },
+    {
+      "id": "post-syn-15",
+      "sourcePostId": "urn:li:activity:syn-700115",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700115",
+      "authorName": "Synthetic Author 15 · Multi-Campus Builders",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-campus-15/",
+      "publishedAt": "2026-11-20T08:30:00Z",
+      "contentSnippet": "Scaling school network development from three regional campuses to twelve: centralising procurement while preserving campus-level autonomy.",
+      "topicTags": [
+        "School network development"
+      ],
+      "knownCommentTotal": 4,
+      "commentCompleteness": "complete",
+      "completenessNote": "Fixture declares all 4 comments present."
+    },
+    {
+      "id": "post-syn-16",
+      "sourcePostId": "urn:li:activity:syn-700116",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700116",
+      "authorName": "Synthetic Author 16 · Charter Network Summit",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-charter-16/",
+      "publishedAt": "2026-11-08T16:00:00Z",
+      "contentSnippet": "Notes from our annual school network development roundtable on shared academic leadership and trustee oversight.",
+      "topicTags": [
+        "School network development"
+      ],
+      "knownCommentTotal": 11,
+      "commentCompleteness": "unavailable",
+      "completenessNote": "Fixture simulates unavailable comment access (0 retrieved of 11 reported)."
+    },
+    {
+      "id": "post-syn-17",
+      "sourcePostId": "urn:li:activity:syn-700117",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700117",
+      "authorName": "Synthetic Author 17 · Maritime Freight Index",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-freight-17/",
+      "publishedAt": "2026-11-28T07:20:00Z",
+      "contentSnippet": "Container terminal crane telemetry and berth scheduling throughput benchmarks across North Atlantic deep-water shipping ports.",
+      "topicTags": [
+        "Unrelated: Maritime logistics"
+      ],
+      "knownCommentTotal": 3,
+      "commentCompleteness": "complete",
+      "completenessNote": "Complete comments on unrelated topic post."
+    },
+    {
+      "id": "post-syn-18",
+      "sourcePostId": "urn:li:activity:syn-700118",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700118",
+      "authorName": "Synthetic Author 18 · Specialty Roasters Digest",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-roasters-18/",
+      "publishedAt": "2026-11-19T12:00:00Z",
+      "contentSnippet": "Comparing green-bean moisture curves and drum-roaster airflow profiles for small-batch hospitality cafes.",
+      "topicTags": [
+        "Unrelated: Specialty coffee"
+      ],
+      "knownCommentTotal": 0,
+      "commentCompleteness": "complete",
+      "completenessNote": "Post genuinely has zero comments."
+    },
+    {
+      "id": "post-syn-19",
+      "sourcePostId": "urn:li:activity:syn-700119",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700119",
+      "authorName": "Synthetic Author 19 · K-12 Revenue Archive",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-archive-19/",
+      "publishedAt": "2026-06-15T10:15:00Z",
+      "contentSnippet": "Mid-year retrospective on K12 B2B Sales pipelines and district renewal readiness prior to the summer procurement freeze.",
+      "topicTags": [
+        "K12 B2B Sales",
+        "Historical (>90d)"
+      ],
+      "knownCommentTotal": 4,
+      "commentCompleteness": "complete",
+      "completenessNote": "Historical post outside 30d/90d windows relative to referenceTimestamp."
+    },
+    {
+      "id": "post-syn-20",
+      "sourcePostId": "urn:li:activity:syn-700120",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700120",
+      "authorName": "Synthetic Author 20 · Education Board Journal",
+      "authorProfileUrl": "https://www.linkedin.invalid/in/syn-author-board-20/",
+      "publishedAt": "2026-02-10T14:00:00Z",
+      "contentSnippet": "Winter symposium notes on school governance, trustee training, and independent school network budgeting.",
+      "topicTags": [
+        "School leadership",
+        "Historical (>90d)"
+      ],
+      "knownCommentTotal": 3,
+      "commentCompleteness": "complete",
+      "completenessNote": "Historical post outside recent recency windows."
+    },
+    {
+      "id": "post-syn-21",
+      "sourcePostId": "urn:li:activity:syn-700121",
+      "postUrl": "https://www.linkedin.invalid/feed/update/urn:li:activity:syn-700121",
+      "authorName": "Synthetic Author 21 · Legacy EdTech Forum",
+      "authorProfileUrl": null,
+      "publishedAt": "2025-10-04T09:00:00Z",
+      "contentSnippet": "Archived 2025 discussion on K12 B2B Sales channel incentives and regional reseller agreements.",
+      "topicTags": [
+        "K12 B2B Sales",
+        "Historical (>1y)"
+      ],
+      "knownCommentTotal": null,
+      "commentCompleteness": "unavailable",
+      "completenessNote": "Archived post with unavailable comments."
+    }
+  ],
+  "profiles": [
+    {
+      "id": "prof-syn-01",
+      "sourceProfileId": "src-prof-001",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-consultant-01/",
+      "name": "Elena Vance (Synthetic #01)",
+      "currentRole": "Senior K-12 School Consultant",
+      "organisation": "Meridian School Advisory (Synthetic)",
+      "location": "Chicago, IL",
+      "headlineOrSummary": "Advising 18 independent and charter schools on curriculum strategy, accreditation, and vendor governance.",
+      "professionalEvidence": "Chairs annual buyer briefings for K-12 heads of school."
+    },
+    {
+      "id": "prof-syn-02",
+      "sourceProfileId": "src-prof-002",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-consultant-02/",
+      "name": "Marcus Chen-Li (Synthetic #02)",
+      "currentRole": "Independent Education Advisor",
+      "organisation": "Northstar Campus Practice (Synthetic)",
+      "location": "Toronto, ON",
+      "headlineOrSummary": "Helping private K-12 school owners modernise assessment and academic operations.",
+      "professionalEvidence": "Facilitated 9 multi-campus EdTech RFP evaluations in 2026."
+    },
+    {
+      "id": "prof-syn-03",
+      "sourceProfileId": "src-prof-003",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-consultant-03/",
+      "name": "Priya Subramanian (Synthetic #03)",
+      "currentRole": "School Transformation Consultant",
+      "organisation": "Beacon Learning Advisors (Synthetic)",
+      "location": "Bengaluru, IN",
+      "headlineOrSummary": "Working with K-12 trustees and principals across 25 CBSE and IB schools.",
+      "professionalEvidence": "Leads academic audit panels for multi-city school chains."
+    },
+    {
+      "id": "prof-syn-04",
+      "sourceProfileId": "src-prof-004",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-former-principal-04/",
+      "name": "Arthur Pendelton (Synthetic #04)",
+      "currentRole": "Former High School Principal & Leadership Mentor",
+      "organisation": "Headship Mentors Collective (Synthetic)",
+      "location": "Boston, MA",
+      "headlineOrSummary": "22 years as K-12 principal; now mentoring 14 sitting headteachers on instructional partnerships.",
+      "professionalEvidence": "Regular speaker at regional principals associations."
+    },
+    {
+      "id": "prof-syn-05",
+      "sourceProfileId": "src-prof-005",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-former-principal-05/",
+      "name": "Hannah Lindqvist (Synthetic #05)",
+      "currentRole": "Principal Emeritus & Governance Fellow",
+      "organisation": "Nordic-UK Schools Forum (Synthetic)",
+      "location": "London, UK",
+      "headlineOrSummary": "Former headteacher of three secondary academies advising school boards on leadership hiring and vendor evaluation.",
+      "professionalEvidence": "Sits on two multi-academy trust advisory panels."
+    },
+    {
+      "id": "prof-syn-06",
+      "sourceProfileId": "src-prof-006",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-former-principal-06/",
+      "name": "David Okafor (Synthetic #06)",
+      "currentRole": "Former K-12 Headteacher & Curriculum Reviewer",
+      "organisation": null,
+      "location": "Atlanta, GA",
+      "headlineOrSummary": "Retired campus principal supporting regional superintendents during instructional tool selection.",
+      "professionalEvidence": "Mentors new principals across metro school networks."
+    },
+    {
+      "id": "prof-syn-07",
+      "sourceProfileId": "src-prof-007",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-school-director-07/",
+      "name": "Claire Beaumont (Synthetic #07)",
+      "currentRole": "Executive School Director",
+      "organisation": "Oakridge Preparatory Schools (Synthetic)",
+      "location": "Austin, TX",
+      "headlineOrSummary": "Overseeing academic performance and vendor partnerships across 6 K-12 preparatory campuses.",
+      "professionalEvidence": "Leads annual multi-campus instructional procurement."
+    },
+    {
+      "id": "prof-syn-08",
+      "sourceProfileId": "src-prof-008",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-school-director-08/",
+      "name": "Rohan Deshmukh (Synthetic #08)",
+      "currentRole": "Director of Schools",
+      "organisation": "Saffron Valley School Group (Synthetic)",
+      "location": "Pune, IN",
+      "headlineOrSummary": "Directing operations and digital learning rollout for an 11-school K-12 network.",
+      "professionalEvidence": "Final executive sponsor for group-wide curriculum platforms."
+    },
+    {
+      "id": "prof-syn-09",
+      "sourceProfileId": "src-prof-009",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-school-director-09/",
+      "name": "Nadia Al-Mansoor (Synthetic #09)",
+      "currentRole": "Regional Academic Director",
+      "organisation": "Crescent International Schools (Synthetic)",
+      "location": "Dubai, AE",
+      "headlineOrSummary": "Directing pedagogy standards and school improvement across 8 international K-12 academies.",
+      "professionalEvidence": "Coordinates inter-campus academic council."
+    },
+    {
+      "id": "prof-syn-10",
+      "sourceProfileId": "src-prof-010",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-school-owner-10/",
+      "name": "Vikram Kulkarni (Synthetic #10)",
+      "currentRole": "Founder & School Owner",
+      "organisation": "Horizon Heritage Schools (Synthetic)",
+      "location": "Hyderabad, IN",
+      "headlineOrSummary": "Owner and promoter of 5 K-12 campuses with 6,400 enrolled students.",
+      "professionalEvidence": "Active member of independent school founders council."
+    },
+    {
+      "id": "prof-syn-11",
+      "sourceProfileId": "src-prof-011",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-school-owner-11/",
+      "name": "Beatrice Holloway (Synthetic #11)",
+      "currentRole": "Proprietor & Managing Governor",
+      "organisation": "Willowbrook Independent Schools (Synthetic)",
+      "location": "Manchester, UK",
+      "headlineOrSummary": "Proprietor of three independent K-12 schools focusing on STEM lab modernisation.",
+      "professionalEvidence": "Co-chairs regional independent school owners roundtable."
+    },
+    {
+      "id": "prof-syn-12",
+      "sourceProfileId": "src-prof-012",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-trustee-12/",
+      "name": "Samuel Goldstein (Synthetic #12)",
+      "currentRole": "Chair of Board of Trustees",
+      "organisation": "Tri-County Charter Education Trust (Synthetic)",
+      "location": "Philadelphia, PA",
+      "headlineOrSummary": "Education trustee overseeing fiduciary governance and capital technology budgets for 9 public charter schools.",
+      "professionalEvidence": "Chairs trust procurement and audit committee."
+    },
+    {
+      "id": "prof-syn-13",
+      "sourceProfileId": "src-prof-013",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-trustee-13/",
+      "name": "Meera Nair (Synthetic #13)",
+      "currentRole": "Managing Trustee",
+      "organisation": "Vidya Jyoti School Foundation (Synthetic)",
+      "location": "Chennai, IN",
+      "headlineOrSummary": "Education foundation trustee guiding long-term school expansion and external academic alliances.",
+      "professionalEvidence": "Approves strategic multi-year school vendor contracts."
+    },
+    {
+      "id": "prof-syn-14",
+      "sourceProfileId": "src-prof-014",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-entrepreneur-14/",
+      "name": "Tessa Morales (Synthetic #14)",
+      "currentRole": "Education Entrepreneur & Co-Founder",
+      "organisation": "Bridgeway K-12 Ventures (Synthetic)",
+      "location": "Denver, CO",
+      "headlineOrSummary": "Building school-aligned teacher coaching studios adopted by 30+ charter and private campuses.",
+      "professionalEvidence": "Advises early-stage K-12 founders on district go-to-market."
+    },
+    {
+      "id": "prof-syn-15",
+      "sourceProfileId": "src-prof-015",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-entrepreneur-15/",
+      "name": "Kofi Mensah (Synthetic #15)",
+      "currentRole": "Founder & Chief Learning Officer",
+      "organisation": "Savannah STEM Academies Network (Synthetic)",
+      "location": "Accra, GH",
+      "headlineOrSummary": "Education entrepreneur launching affordable K-12 STEM micro-schools and shared lab infrastructure.",
+      "professionalEvidence": "Partners with 12 regional school proprietors."
+    },
+    {
+      "id": "prof-syn-16",
+      "sourceProfileId": "src-prof-016",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-entrepreneur-16/",
+      "name": "Lukas Meyer (Synthetic #16)",
+      "currentRole": "Co-Founder",
+      "organisation": "EduBridge School Consortium (Synthetic)",
+      "location": "Zurich, CH",
+      "headlineOrSummary": "Entrepreneur connecting European bilingual K-12 schools with vetted curriculum publishers.",
+      "professionalEvidence": "Hosts quarterly school innovation showcases."
+    },
+    {
+      "id": "prof-syn-17",
+      "sourceProfileId": "src-prof-017",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-network-pro-17/",
+      "name": "Rachel Brooks-Kerr (Synthetic #17)",
+      "currentRole": "VP of School Network Development",
+      "organisation": "Summit Charter Collective (Synthetic)",
+      "location": "Seattle, WA",
+      "headlineOrSummary": "Leading new campus launches, principal onboarding, and shared systems across 16 K-12 schools.",
+      "professionalEvidence": "Manages network-wide EdTech integration roadmap."
+    },
+    {
+      "id": "prof-syn-18",
+      "sourceProfileId": "src-prof-018",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-network-pro-18/",
+      "name": "Sanjay Verma (Synthetic #18)",
+      "currentRole": "Head of School Network Operations",
+      "organisation": "Apex K-12 Schools Group (Synthetic)",
+      "location": "Mumbai, IN",
+      "headlineOrSummary": "Coordinating central procurement and academic quality across 22 affiliated K-12 campuses.",
+      "professionalEvidence": "Oversees annual vendor renewal reviews."
+    },
+    {
+      "id": "prof-syn-19",
+      "sourceProfileId": "src-prof-019",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-network-pro-19/",
+      "name": "Grace Tan (Synthetic #19)",
+      "currentRole": "Director of Multi-Campus Partnerships",
+      "organisation": "Pacific Rim Academy Network (Synthetic)",
+      "location": "Singapore, SG",
+      "headlineOrSummary": "Managing regional academic partnerships across 10 K-12 international schools.",
+      "professionalEvidence": "Convenes annual heads-of-school strategy forum."
+    },
+    {
+      "id": "prof-syn-20",
+      "sourceProfileId": "src-prof-020",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-academic-adv-20/",
+      "name": "Dr. Evelyn Harper (Synthetic #20)",
+      "currentRole": "Multi-School Academic Advisor",
+      "organisation": "Heartland Schools Cooperative (Synthetic)",
+      "location": "Minneapolis, MN",
+      "headlineOrSummary": "Supporting curriculum alignment and instructional evaluation for 19 member K-12 schools.",
+      "professionalEvidence": "Publishes annual school curriculum effectiveness review."
+    },
+    {
+      "id": "prof-syn-21",
+      "sourceProfileId": "src-prof-021",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-academic-adv-21/",
+      "name": "Carlos Mendoza (Synthetic #21)",
+      "currentRole": "Senior Academic Standards Advisor",
+      "organisation": "Alianza Escuelas K-12 (Synthetic)",
+      "location": "Madrid, ES",
+      "headlineOrSummary": "Advising bilingual school groups on accreditation readiness and digital classroom rollout.",
+      "professionalEvidence": "Works directly with 14 school directors."
+    },
+    {
+      "id": "prof-syn-22",
+      "sourceProfileId": "src-prof-022",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-academic-adv-22/",
+      "name": "Fiona Gallagher (Synthetic #22)",
+      "currentRole": "Regional Curriculum Advisor",
+      "organisation": "Celtic Multi-Academy Trust (Synthetic)",
+      "location": "Dublin, IE",
+      "headlineOrSummary": "Coordinating instructional coaching and assessment adoption across 11 secondary schools.",
+      "professionalEvidence": "Chairs trust-wide curriculum committee."
+    },
+    {
+      "id": "prof-syn-23",
+      "sourceProfileId": "src-prof-023",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-inst-partner-23/",
+      "name": "Omar Farooq (Synthetic #23)",
+      "currentRole": "Head of Institutional Partnerships (K-12)",
+      "organisation": "Global Schools Alliance (Synthetic)",
+      "location": "London, UK",
+      "headlineOrSummary": "Building institutional partnerships between school federations, accreditation bodies, and learning platforms.",
+      "professionalEvidence": "Facilitates introductions with 40+ school group CEOs."
+    },
+    {
+      "id": "prof-syn-24",
+      "sourceProfileId": "src-prof-024",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-inst-partner-24/",
+      "name": "Stephanie Cho (Synthetic #24)",
+      "currentRole": "Director of School & District Alliances",
+      "organisation": "Pacific Education Exchange (Synthetic)",
+      "location": "San Diego, CA",
+      "headlineOrSummary": "Structuring multi-district pilot frameworks and institutional co-innovation cohorts.",
+      "professionalEvidence": "Manages superintendent advisory board."
+    },
+    {
+      "id": "prof-syn-25",
+      "sourceProfileId": "src-prof-025",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-inst-partner-25/",
+      "name": "Benny Lindholm (Synthetic #25)",
+      "currentRole": "Institutional Engagement Lead",
+      "organisation": "Scandinavian K-12 Association (Synthetic)",
+      "location": "Stockholm, SE",
+      "headlineOrSummary": "Connecting municipal school leaders with vetted educational researchers and solution providers.",
+      "professionalEvidence": "Curates annual Nordic school buyers symposium."
+    },
+    {
+      "id": "prof-syn-26",
+      "sourceProfileId": "src-prof-026",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-procurement-26/",
+      "name": "Katherine Osei (Synthetic #26)",
+      "currentRole": "K-12 School Procurement Advisor",
+      "organisation": "CivicEd Purchasing Consortium (Synthetic)",
+      "location": "Washington, DC",
+      "headlineOrSummary": "Guiding 35 charter and private school business officers through EdTech RFP scoring and contract governance.",
+      "professionalEvidence": "Authors cooperative purchasing benchmarks for K-12 schools."
+    },
+    {
+      "id": "prof-syn-27",
+      "sourceProfileId": "src-prof-027",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-procurement-27/",
+      "name": "Gareth Davies (Synthetic #27)",
+      "currentRole": "Education Procurement Specialist",
+      "organisation": "Midlands Academy Purchasing Group (Synthetic)",
+      "location": "Birmingham, UK",
+      "headlineOrSummary": "Advising academy trust finance directors on multi-year software and hardware tenders.",
+      "professionalEvidence": "Evaluates 50+ school vendor submissions per year."
+    },
+    {
+      "id": "prof-syn-28",
+      "sourceProfileId": "src-prof-028",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-procurement-28/",
+      "name": "Ananya Sen (Synthetic #28)",
+      "currentRole": "School Operations & Vendor Advisor",
+      "organisation": "EastIndia K-12 Management Partners (Synthetic)",
+      "location": "Kolkata, IN",
+      "headlineOrSummary": "Helping private school chains benchmark LMS, ERP, and lab procurement proposals.",
+      "professionalEvidence": "Advises 12 school promoters on annual vendor selection."
+    },
+    {
+      "id": "prof-syn-29",
+      "sourceProfileId": "src-prof-029",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-semantic-29/",
+      "name": "Miriam Alvarez (Synthetic #29)",
+      "currentRole": "Campus Expansion Strategist",
+      "organisation": "Solstice Learning Campuses (Synthetic)",
+      "location": "Phoenix, AZ",
+      "headlineOrSummary": "Orchestrating site launches, governing-board readiness, and academic partner onboarding across 14 charter academies.",
+      "professionalEvidence": "Works alongside campus leaders and board treasurers on every multi-site rollout."
+    },
+    {
+      "id": "prof-syn-30",
+      "sourceProfileId": "src-prof-030",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-semantic-30/",
+      "name": "Julian Mercer (Synthetic #30)",
+      "currentRole": "Learning Operations Partner",
+      "organisation": "Keystone Independent Collective (Synthetic)",
+      "location": "Portland, OR",
+      "headlineOrSummary": "Helping heads of 9 independent K-12 campuses streamline classroom technology adoption and annual budget planning.",
+      "professionalEvidence": "Convenes quarterly peer-review circles for independent campus leaders."
+    },
+    {
+      "id": "prof-syn-31",
+      "sourceProfileId": "src-prof-031",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-semantic-31/",
+      "name": "Farah Siddiqui (Synthetic #31)",
+      "currentRole": "District Implementation Architect",
+      "organisation": "Merit Public Learning Office (Synthetic)",
+      "location": "Dallas, TX",
+      "headlineOrSummary": "Translating superintendent strategic plans into multi-campus instructional rollouts and vendor evaluation scorecards.",
+      "professionalEvidence": "Advises district cabinets across 30 public schools."
+    },
+    {
+      "id": "prof-syn-32",
+      "sourceProfileId": "src-prof-032",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-semantic-32/",
+      "name": "Owen Pritchard (Synthetic #32)",
+      "currentRole": "Academy Operations Lead",
+      "organisation": "Severn Valley Learning Group (Synthetic)",
+      "location": "Bristol, UK",
+      "headlineOrSummary": "Coordinating central curriculum purchasing, safeguarding compliance, and headteacher feedback across a 7-campus academy group.",
+      "professionalEvidence": "Leads joint buyer reviews across all seven campuses."
+    },
+    {
+      "id": "prof-syn-33",
+      "sourceProfileId": "src-prof-033",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-mislead-33/",
+      "name": "Derek Kowalski (Synthetic #33)",
+      "currentRole": "Principal Cloud Architect",
+      "organisation": "Nimbus FinTech Systems (Synthetic)",
+      "location": "New York, NY",
+      "headlineOrSummary": "Principal engineer designing high-frequency payment ledgers and Kubernetes clusters for banking clients.",
+      "professionalEvidence": "Financial infrastructure architecture only; no school involvement."
+    },
+    {
+      "id": "prof-syn-34",
+      "sourceProfileId": "src-prof-034",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-mislead-34/",
+      "name": "Chloe Delacroix (Synthetic #34)",
+      "currentRole": "Director of School of Mixology & Hospitality",
+      "organisation": "Atelier Beverage Academy (Synthetic)",
+      "location": "Miami, FL",
+      "headlineOrSummary": "Running weekend cocktail workshops and hospitality service certificates for resort bartenders.",
+      "professionalEvidence": "Adult beverage hospitality training; unrelated to K-12 schools."
+    },
+    {
+      "id": "prof-syn-35",
+      "sourceProfileId": "src-prof-035",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-mislead-35/",
+      "name": "Harold Vance-Sterling (Synthetic #35)",
+      "currentRole": "Trust & Estate Consultant",
+      "organisation": "Alder Private Wealth (Synthetic)",
+      "location": "Charlotte, NC",
+      "headlineOrSummary": "Advising family offices on irrevocable wealth trusts, real-estate tax shelters, and succession.",
+      "professionalEvidence": "Private banking trusts only; no education trustee role."
+    },
+    {
+      "id": "prof-syn-36",
+      "sourceProfileId": "src-prof-036",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-mislead-36/",
+      "name": "Victor Ramirez (Synthetic #36)",
+      "currentRole": "Enterprise B2B Sales Director",
+      "organisation": "Thermacore Industrial HVAC (Synthetic)",
+      "location": "Houston, TX",
+      "headlineOrSummary": "Leading B2B sales quotas for commercial refinery chillers and industrial warehouse compressors.",
+      "professionalEvidence": "Industrial manufacturing sales; no school ecosystem work."
+    },
+    {
+      "id": "prof-syn-37",
+      "sourceProfileId": "src-prof-037",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-sales-37/",
+      "name": "Tyler Novak (Synthetic #37)",
+      "currentRole": "Mid-Market Account Executive",
+      "organisation": "CloudCRM SaaS (Synthetic)",
+      "location": "San Francisco, CA",
+      "headlineOrSummary": "Closing outbound SaaS deals across logistics, e-commerce, and general SMB accounts.",
+      "professionalEvidence": null
+    },
+    {
+      "id": "prof-syn-38",
+      "sourceProfileId": "src-prof-038",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-sales-38/",
+      "name": "Lauren Abbott (Synthetic #38)",
+      "currentRole": "Sales Development Representative",
+      "organisation": "Generic Pipeline Tools (Synthetic)",
+      "location": "Nashville, TN",
+      "headlineOrSummary": "Cold calling and outbound email sequencing for horizontal B2B sales teams.",
+      "professionalEvidence": null
+    },
+    {
+      "id": "prof-syn-39",
+      "sourceProfileId": "src-prof-039",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-swe-39/",
+      "name": "Kevin Park (Synthetic #39)",
+      "currentRole": "Senior Full-Stack Software Engineer",
+      "organisation": "Streamline Analytics Corp (Synthetic)",
+      "location": "San Jose, CA",
+      "headlineOrSummary": "TypeScript, Go, and distributed Postgres storage engineering.",
+      "professionalEvidence": null
+    },
+    {
+      "id": "prof-syn-40",
+      "sourceProfileId": "src-prof-040",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-swe-40/",
+      "name": "Aisha Bello (Synthetic #40)",
+      "currentRole": "Frontend Systems Engineer",
+      "organisation": "DesignKit Studio (Synthetic)",
+      "location": "Lagos, NG",
+      "headlineOrSummary": "Building accessible design systems and WebGL rendering tools.",
+      "professionalEvidence": null
+    },
+    {
+      "id": "prof-syn-41",
+      "sourceProfileId": "src-prof-041",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-student-41/",
+      "name": "Noah Jenkins (Synthetic #41)",
+      "currentRole": "Undergraduate Marketing Student",
+      "organisation": "State Business College (Synthetic)",
+      "location": "Columbus, OH",
+      "headlineOrSummary": "Junior majoring in business marketing seeking summer sales internships.",
+      "professionalEvidence": null
+    },
+    {
+      "id": "prof-syn-42",
+      "sourceProfileId": "src-prof-042",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-student-42/",
+      "name": "Mei-Ling Wu (Synthetic #42)",
+      "currentRole": "Graduate Student in Data Science",
+      "organisation": "Metro Technical University (Synthetic)",
+      "location": "Vancouver, BC",
+      "headlineOrSummary": "Researching natural language processing benchmarks and graph algorithms.",
+      "professionalEvidence": null
+    },
+    {
+      "id": "prof-syn-43",
+      "sourceProfileId": "src-prof-043",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-tutor-43/",
+      "name": "Samira Haddad (Synthetic #43)",
+      "currentRole": "Private Mathematics Tutor",
+      "organisation": "Self-Employed",
+      "location": "Ottawa, ON",
+      "headlineOrSummary": "1-on-1 after-school algebra and calculus tutoring for high school students.",
+      "professionalEvidence": "Works individually with families; no institutional school decision-making role."
+    },
+    {
+      "id": "prof-syn-44",
+      "sourceProfileId": "src-prof-044",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-tutor-44/",
+      "name": "Daniel Foster (Synthetic #44)",
+      "currentRole": "Independent Test-Prep Tutor",
+      "organisation": null,
+      "location": "Raleigh, NC",
+      "headlineOrSummary": "Helping individual students prepare for college entrance examinations.",
+      "professionalEvidence": null
+    },
+    {
+      "id": "prof-syn-45",
+      "sourceProfileId": "src-prof-045",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-unrelated-45/",
+      "name": "Henrik Solberg (Synthetic #45)",
+      "currentRole": "Port Logistics Operations Manager",
+      "organisation": "NorthSea Container Terminals (Synthetic)",
+      "location": "Rotterdam, NL",
+      "headlineOrSummary": "Managing automated quay cranes and intermodal freight scheduling.",
+      "professionalEvidence": null
+    },
+    {
+      "id": "prof-syn-46",
+      "sourceProfileId": "src-prof-046",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-unrelated-46/",
+      "name": "Sofia Conti (Synthetic #46)",
+      "currentRole": "Commercial Fleet Underwriter",
+      "organisation": "Adriatic Maritime Insurance (Synthetic)",
+      "location": "Milan, IT",
+      "headlineOrSummary": "Marine hull and cargo risk underwriting for Mediterranean shipping lines.",
+      "professionalEvidence": null
+    },
+    {
+      "id": "prof-syn-47",
+      "sourceProfileId": "src-prof-047",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-sparse-47/",
+      "name": "Alex Morgan (Synthetic #47)",
+      "currentRole": null,
+      "organisation": null,
+      "location": null,
+      "headlineOrSummary": null,
+      "professionalEvidence": null
+    },
+    {
+      "id": "prof-syn-48",
+      "sourceProfileId": "src-prof-048",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-sparse-48/",
+      "name": "Morgan Reed (Synthetic #48)",
+      "currentRole": "Advisor",
+      "organisation": null,
+      "location": null,
+      "headlineOrSummary": null,
+      "professionalEvidence": null
+    },
+    {
+      "id": "prof-syn-49",
+      "sourceProfileId": "src-prof-049",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-jordan-patel-schools-49/",
+      "name": "Jordan Patel (Synthetic)",
+      "currentRole": "School Network Procurement Advisor",
+      "organisation": "Crown Academy Schools Trust (Synthetic)",
+      "location": "Leeds, UK",
+      "headlineOrSummary": "Advising 15 K-12 academies on multi-year EdTech procurement and contract governance.",
+      "professionalEvidence": "Leads annual supplier vetting for trust principals."
+    },
+    {
+      "id": "prof-syn-50",
+      "sourceProfileId": "src-prof-050",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-jordan-patel-retail-50/",
+      "name": "Jordan Patel (Synthetic)",
+      "currentRole": "E-Commerce Merchandising Analyst",
+      "organisation": "Metro Apparel Retail (Synthetic)",
+      "location": "Bristol, UK",
+      "headlineOrSummary": "Analysing seasonal footwear conversion rates and storefront promotions.",
+      "professionalEvidence": null
+    },
+    {
+      "id": "prof-syn-51",
+      "sourceProfileId": "src-prof-051",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-partial-51/",
+      "name": "Rebecca Thorne (Synthetic #51)",
+      "currentRole": "Independent K-12 Governance Consultant",
+      "organisation": null,
+      "location": null,
+      "headlineOrSummary": "Supporting independent school boards with head-of-school searches and strategic vendor audits.",
+      "professionalEvidence": "Advised 8 school boards in the past two years."
+    },
+    {
+      "id": "prof-syn-52",
+      "sourceProfileId": "src-prof-052",
+      "profileUrl": "https://www.linkedin.invalid/in/syn-partial-52/",
+      "name": "Kenji Takahashi (Synthetic #52)",
+      "currentRole": "Director of International School Partnerships",
+      "organisation": "Kansai Global Schools Network (Synthetic)",
+      "location": null,
+      "headlineOrSummary": null,
+      "professionalEvidence": "Coordinates exchange and curriculum partnerships across 6 K-12 campuses."
+    },
+    {
+      "id": "prof-syn-53",
+      "sourceProfileId": "src-prof-001-alt",
+      "profileUrl": "https://linkedin.invalid/in/syn-consultant-01?trk=public_post_comment&utm_medium=social",
+      "name": "Elena Vance (Synthetic #01)",
+      "currentRole": "Senior K-12 School Consultant",
+      "organisation": "Meridian School Advisory (Synthetic)",
+      "location": "Chicago, IL",
+      "headlineOrSummary": "Advising 18 independent and charter schools on curriculum strategy, accreditation, and vendor governance.",
+      "professionalEvidence": "Equivalent URL source representation for Phase 05 deduplication testing."
+    },
+    {
+      "id": "prof-syn-54",
+      "sourceProfileId": "src-prof-007-alt",
+      "profileUrl": "https://linkedin.invalid/in/syn-school-director-07?lipi=urn:li:page:syn-feed",
+      "name": "Claire Beaumont (Synthetic #07)",
+      "currentRole": "Executive School Director",
+      "organisation": "Oakridge Preparatory Schools (Synthetic)",
+      "location": "Austin, TX",
+      "headlineOrSummary": "Overseeing academic performance and vendor partnerships across 6 K-12 preparatory campuses.",
+      "professionalEvidence": "Equivalent URL source representation for Phase 05 deduplication testing."
+    }
+  ],
+  "comments": [
+    {
+      "id": "cmt-syn-001",
+      "sourceCommentId": "src-cmt-0001",
+      "postId": "post-syn-01",
+      "commenterProfileId": "prof-syn-01",
+      "publishedAt": "2026-11-29T15:05:00Z",
+      "content": "Spot on. Across the 18 schools I advise, principals reject tools within ten minutes if classroom workflows were not co-tested first.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-002",
+      "sourceCommentId": "src-cmt-0002",
+      "postId": "post-syn-01",
+      "commenterProfileId": "prof-syn-04",
+      "publishedAt": "2026-11-29T15:30:00Z",
+      "content": "As a former principal, I tell every vendor the same thing: earn one trusted department head before approaching the superintendent.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-003",
+      "sourceCommentId": "src-cmt-0003",
+      "postId": "post-syn-01",
+      "commenterProfileId": "prof-syn-01",
+      "publishedAt": "2026-11-29T16:02:00Z",
+      "content": "Adding to my earlier point: boards also ask for peer references from neighbouring school directors before signing multi-year contracts.",
+      "parentCommentId": "cmt-syn-001"
+    },
+    {
+      "id": "cmt-syn-004",
+      "sourceCommentId": "src-cmt-0004",
+      "postId": "post-syn-01",
+      "commenterProfileId": "prof-syn-07",
+      "publishedAt": "2026-11-29T16:45:00Z",
+      "content": "Across our six campuses, we require an implementation pilot with teacher time-cost estimates before finance review.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-005",
+      "sourceCommentId": "src-cmt-0005",
+      "postId": "post-syn-01",
+      "commenterProfileId": "prof-syn-12",
+      "publishedAt": "2026-11-29T17:10:00Z",
+      "content": "From the trustee seat, renewal evidence matters more than initial discount tiers.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-006",
+      "sourceCommentId": "src-cmt-0006",
+      "postId": "post-syn-01",
+      "commenterProfileId": "prof-syn-26",
+      "publishedAt": "2026-11-29T18:00:00Z",
+      "content": "Our purchasing consortium sees 40% faster approvals when vendors answer data-privacy questionnaires upfront.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-007",
+      "sourceCommentId": "src-cmt-0007",
+      "postId": "post-syn-01",
+      "commenterProfileId": "prof-syn-29",
+      "publishedAt": "2026-11-29T19:15:00Z",
+      "content": "When launching new charter campuses, we only shortlist partners that can train site leaders in two sessions.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-008",
+      "sourceCommentId": "src-cmt-0008",
+      "postId": "post-syn-01",
+      "commenterProfileId": "prof-syn-33",
+      "publishedAt": "2026-11-29T20:05:00Z",
+      "content": "Interesting procurement framing — we face similar enterprise security reviews in banking cloud deployments.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-009",
+      "sourceCommentId": "src-cmt-0009",
+      "postId": "post-syn-01",
+      "commenterProfileId": "prof-syn-37",
+      "publishedAt": "2026-11-30T08:10:00Z",
+      "content": "Great sales tips, always follow up three times on LinkedIn!",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-010",
+      "sourceCommentId": "src-cmt-0010",
+      "postId": "post-syn-01",
+      "commenterProfileId": "prof-syn-47",
+      "publishedAt": "2026-11-30T09:20:00Z",
+      "content": "Thanks for sharing this perspective.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-011",
+      "sourceCommentId": "src-cmt-0011",
+      "postId": "post-syn-01",
+      "commenterProfileId": "prof-syn-49",
+      "publishedAt": "2026-11-30T10:35:00Z",
+      "content": "In our 15-academy trust, joint procurement rubrics are shared with principals every January.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-012",
+      "sourceCommentId": "src-cmt-0012",
+      "postId": "post-syn-02",
+      "commenterProfileId": "prof-syn-04",
+      "publishedAt": "2026-11-26T10:12:00Z",
+      "content": "Onboarding friction is the silent killer of K-12 renewals. Teachers already juggle six platforms.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-013",
+      "sourceCommentId": "src-cmt-0013",
+      "postId": "post-syn-02",
+      "commenterProfileId": "prof-syn-08",
+      "publishedAt": "2026-11-26T11:00:00Z",
+      "content": "Across our 11 campuses, we score vendor onboarding plans at 35% of the procurement rubric.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-014",
+      "sourceCommentId": "src-cmt-0014",
+      "postId": "post-syn-02",
+      "commenterProfileId": "prof-syn-14",
+      "publishedAt": "2026-11-26T12:15:00Z",
+      "content": "We cut churn in half once we embedded former instructional coaches into every 60-day pilot.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-015",
+      "sourceCommentId": "src-cmt-0015",
+      "postId": "post-syn-02",
+      "commenterProfileId": "prof-syn-17",
+      "publishedAt": "2026-11-26T13:40:00Z",
+      "content": "Our network team now asks for a principal reference call before approving any pilot cohort.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-016",
+      "sourceCommentId": "src-cmt-0016",
+      "postId": "post-syn-02",
+      "commenterProfileId": "prof-syn-20",
+      "publishedAt": "2026-11-26T14:25:00Z",
+      "content": "Academic advisors across our 19-school cooperative look for measurable teacher prep savings.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-017",
+      "sourceCommentId": "src-cmt-0017",
+      "postId": "post-syn-02",
+      "commenterProfileId": "prof-syn-04",
+      "publishedAt": "2026-11-26T15:10:00Z",
+      "content": "Follow-up thought for vendors: offer a 30-minute sandbox review specifically for school heads.",
+      "parentCommentId": "cmt-syn-012"
+    },
+    {
+      "id": "cmt-syn-018",
+      "sourceCommentId": "src-cmt-0018",
+      "postId": "post-syn-02",
+      "commenterProfileId": "prof-syn-30",
+      "publishedAt": "2026-11-26T16:30:00Z",
+      "content": "Nine independent campuses in our collective share a common onboarding readiness checklist.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-019",
+      "sourceCommentId": "src-cmt-0019",
+      "postId": "post-syn-02",
+      "commenterProfileId": "prof-syn-36",
+      "publishedAt": "2026-11-26T17:45:00Z",
+      "content": "In industrial B2B sales we also find customer onboarding determines renewal rates.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-020",
+      "sourceCommentId": "src-cmt-0020",
+      "postId": "post-syn-02",
+      "commenterProfileId": "prof-syn-41",
+      "publishedAt": "2026-11-27T09:00:00Z",
+      "content": "Learning a lot about B2B sales cycles for my marketing coursework!",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-021",
+      "sourceCommentId": "src-cmt-0021",
+      "postId": "post-syn-03",
+      "commenterProfileId": "prof-syn-53",
+      "publishedAt": "2026-11-22T17:30:00Z",
+      "content": "Warm introductions work only when the school consultant protects trust and vets pedagogical fit rigorously.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-022",
+      "sourceCommentId": "src-cmt-0022",
+      "postId": "post-syn-03",
+      "commenterProfileId": "prof-syn-02",
+      "publishedAt": "2026-11-22T18:15:00Z",
+      "content": "School owners I advise rarely respond to cold demos, but they always take peer-vetted briefings.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-023",
+      "sourceCommentId": "src-cmt-0023",
+      "postId": "post-syn-03",
+      "commenterProfileId": "prof-syn-10",
+      "publishedAt": "2026-11-22T19:00:00Z",
+      "content": "As a school owner of five campuses, I rely heavily on two trusted education advisors before shortlisting vendors.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-024",
+      "sourceCommentId": "src-cmt-0024",
+      "postId": "post-syn-03",
+      "commenterProfileId": "prof-syn-13",
+      "publishedAt": "2026-11-23T06:45:00Z",
+      "content": "Our foundation trustees review advisor memos prior to every major curriculum investment.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-025",
+      "sourceCommentId": "src-cmt-0025",
+      "postId": "post-syn-03",
+      "commenterProfileId": "prof-syn-23",
+      "publishedAt": "2026-11-23T08:20:00Z",
+      "content": "Institutional partnerships with regional school associations create durable trust compared to cold outreach.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-026",
+      "sourceCommentId": "src-cmt-0026",
+      "postId": "post-syn-03",
+      "commenterProfileId": "prof-syn-35",
+      "publishedAt": "2026-11-23T09:30:00Z",
+      "content": "Referral credibility is equally central in private wealth trust advisory.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-027",
+      "sourceCommentId": "src-cmt-0027",
+      "postId": "post-syn-03",
+      "commenterProfileId": "prof-syn-43",
+      "publishedAt": "2026-11-23T11:10:00Z",
+      "content": "I tutor algebra privately and parents also rely mostly on word-of-mouth referrals.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-028",
+      "sourceCommentId": "src-cmt-0028",
+      "postId": "post-syn-03",
+      "commenterProfileId": "prof-syn-51",
+      "publishedAt": "2026-11-23T14:00:00Z",
+      "content": "Governance consultants often sit in the room when school boards define their 3-year strategic vendor list.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-029",
+      "sourceCommentId": "src-cmt-0029",
+      "postId": "post-syn-04",
+      "commenterProfileId": "prof-syn-54",
+      "publishedAt": "2026-11-18T12:10:00Z",
+      "content": "Multi-campus licensing needs flexible seat reallocation between growing and mature campuses.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-030",
+      "sourceCommentId": "src-cmt-0030",
+      "postId": "post-syn-04",
+      "commenterProfileId": "prof-syn-11",
+      "publishedAt": "2026-11-18T13:05:00Z",
+      "content": "For our three schools, the proprietor, bursar, and academic head sit on the final selection committee.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-031",
+      "sourceCommentId": "src-cmt-0031",
+      "postId": "post-syn-04",
+      "commenterProfileId": "prof-syn-18",
+      "publishedAt": "2026-11-18T14:40:00Z",
+      "content": "Across 22 campuses, central procurement negotiates master terms while campus principals approve rollout timing.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-032",
+      "sourceCommentId": "src-cmt-0032",
+      "postId": "post-syn-04",
+      "commenterProfileId": "prof-syn-26",
+      "publishedAt": "2026-11-18T16:00:00Z",
+      "content": "Tiered per-campus pricing beats rigid enterprise minimums for expanding charter networks.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-033",
+      "sourceCommentId": "src-cmt-0033",
+      "postId": "post-syn-04",
+      "commenterProfileId": "prof-syn-31",
+      "publishedAt": null,
+      "content": "District cabinets want transparent year-two price caps documented inside the initial MSA.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-034",
+      "sourceCommentId": "src-cmt-0034",
+      "postId": "post-syn-04",
+      "commenterProfileId": "prof-syn-39",
+      "publishedAt": "2026-11-19T08:20:00Z",
+      "content": "Multi-tenant SSO provisioning is usually the biggest technical hurdle during multi-site rollouts.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-035",
+      "sourceCommentId": "src-cmt-0035",
+      "postId": "post-syn-04",
+      "commenterProfileId": "prof-syn-50",
+      "publishedAt": "2026-11-19T10:05:00Z",
+      "content": "Interesting comparison — retail chains negotiate multi-store POS licences similarly.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-036",
+      "sourceCommentId": "src-cmt-0036",
+      "postId": "post-syn-05",
+      "commenterProfileId": "prof-syn-03",
+      "publishedAt": "2026-11-12T14:15:00Z",
+      "content": "Every failed K-12 RFP I audited last year skipped academic advisor consultation before drafting specs.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-037",
+      "sourceCommentId": "src-cmt-0037",
+      "postId": "post-syn-05",
+      "commenterProfileId": "prof-syn-05",
+      "publishedAt": "2026-11-12T15:30:00Z",
+      "content": "Headteachers need clarity on classroom impact before IT checks integration checkboxes.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-038",
+      "sourceCommentId": "src-cmt-0038",
+      "postId": "post-syn-05",
+      "commenterProfileId": "prof-syn-12",
+      "publishedAt": "2026-11-12T16:45:00Z",
+      "content": "Trustees ask two questions: does this improve learning outcomes, and can campus staff sustain it?",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-039",
+      "sourceCommentId": "src-cmt-0039",
+      "postId": "post-syn-05",
+      "commenterProfileId": "prof-syn-24",
+      "publishedAt": "2026-11-13T09:10:00Z",
+      "content": "District alliances work best when curriculum and technology leads co-author the pilot scorecard.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-040",
+      "sourceCommentId": "src-cmt-0040",
+      "postId": "post-syn-05",
+      "commenterProfileId": "prof-syn-32",
+      "publishedAt": "2026-11-13T11:25:00Z",
+      "content": "In our 7-campus academy group, safeguarding and headteacher sign-off happen before commercial pricing.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-041",
+      "sourceCommentId": "src-cmt-0041",
+      "postId": "post-syn-05",
+      "commenterProfileId": "prof-syn-38",
+      "publishedAt": "2026-11-13T14:00:00Z",
+      "content": "Do you recommend emailing superintendents directly or connecting first?",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-042",
+      "sourceCommentId": "src-cmt-0042",
+      "postId": "post-syn-06",
+      "commenterProfileId": "prof-syn-01",
+      "publishedAt": "2026-11-06T09:40:00Z",
+      "content": "November briefings are essential; by March most independent school budgets are locked.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-043",
+      "sourceCommentId": "src-cmt-0043",
+      "postId": "post-syn-06",
+      "commenterProfileId": "prof-syn-08",
+      "publishedAt": "2026-11-06T10:55:00Z",
+      "content": "Our school group closes annual academic vendor reviews in January ahead of the April academic year.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-044",
+      "sourceCommentId": "src-cmt-0044",
+      "postId": "post-syn-06",
+      "commenterProfileId": "prof-syn-15",
+      "publishedAt": "2026-11-06T12:10:00Z",
+      "content": "Founders of growing K-12 networks plan lab and software capital budgets two quarters ahead.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-045",
+      "sourceCommentId": "src-cmt-0045",
+      "postId": "post-syn-06",
+      "commenterProfileId": "prof-syn-27",
+      "publishedAt": "2026-11-06T14:05:00Z",
+      "content": "Academy trust finance directors appreciate early indicative pricing in Q4.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-046",
+      "sourceCommentId": "src-cmt-0046",
+      "postId": "post-syn-06",
+      "commenterProfileId": "prof-syn-28",
+      "publishedAt": "2026-11-07T07:30:00Z",
+      "content": "Private school promoters evaluate ERP and assessment platforms right after mid-term results.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-047",
+      "sourceCommentId": "src-cmt-0047",
+      "postId": "post-syn-06",
+      "commenterProfileId": "prof-syn-48",
+      "publishedAt": "2026-11-07T11:15:00Z",
+      "content": "Good reminder on timing.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-048",
+      "sourceCommentId": "src-cmt-0048",
+      "postId": "post-syn-07",
+      "commenterProfileId": "prof-syn-04",
+      "publishedAt": "2026-11-25T11:10:00Z",
+      "content": "Protect department heads by running small 3-classroom validation sprints first.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-049",
+      "sourceCommentId": "src-cmt-0049",
+      "postId": "post-syn-07",
+      "commenterProfileId": "prof-syn-06",
+      "publishedAt": "2026-11-25T12:25:00Z",
+      "content": "Former principals can translate vendor claims into realistic classroom prep hours.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-050",
+      "sourceCommentId": "src-cmt-0050",
+      "postId": "post-syn-07",
+      "commenterProfileId": "prof-syn-09",
+      "publishedAt": "2026-11-25T14:00:00Z",
+      "content": "Across 8 international academies, we align external coaching partners with our internal PD calendar.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-051",
+      "sourceCommentId": "src-cmt-0051",
+      "postId": "post-syn-07",
+      "commenterProfileId": "prof-syn-21",
+      "publishedAt": "2026-11-25T16:15:00Z",
+      "content": "Bilingual school directors value coaches who understand accreditation evidence.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-052",
+      "sourceCommentId": "src-cmt-0052",
+      "postId": "post-syn-07",
+      "commenterProfileId": "prof-syn-34",
+      "publishedAt": "2026-11-26T09:00:00Z",
+      "content": "Even at our hospitality mixology school, instructor bandwidth is our biggest constraint!",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-053",
+      "sourceCommentId": "src-cmt-0053",
+      "postId": "post-syn-07",
+      "commenterProfileId": "prof-syn-44",
+      "publishedAt": "2026-11-26T10:30:00Z",
+      "content": "Test-prep students benefit when teachers are not stretched thin.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-054",
+      "sourceCommentId": "src-cmt-0054",
+      "postId": "post-syn-08",
+      "commenterProfileId": "prof-syn-05",
+      "publishedAt": "2026-11-15T16:20:00Z",
+      "content": "Boards look for former principals who combine operational empathy with financial discipline.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-055",
+      "sourceCommentId": "src-cmt-0055",
+      "postId": "post-syn-08",
+      "commenterProfileId": "prof-syn-06",
+      "publishedAt": "2026-11-15T18:05:00Z",
+      "content": "Mentoring sitting principals has been the most rewarding chapter after campus leadership.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-056",
+      "sourceCommentId": "src-cmt-0056",
+      "postId": "post-syn-08",
+      "commenterProfileId": "prof-syn-11",
+      "publishedAt": "2026-11-16T08:40:00Z",
+      "content": "As a school proprietor, I bring retired headteachers onto our advisory committee for candid feedback.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-057",
+      "sourceCommentId": "src-cmt-0057",
+      "postId": "post-syn-08",
+      "commenterProfileId": "prof-syn-22",
+      "publishedAt": "2026-11-16T10:15:00Z",
+      "content": "Multi-academy trusts gain continuity when experienced heads advise across campuses.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-058",
+      "sourceCommentId": "src-cmt-0058",
+      "postId": "post-syn-08",
+      "commenterProfileId": "prof-syn-51",
+      "publishedAt": "2026-11-16T13:50:00Z",
+      "content": "Governance readiness starts with transparent board-principal communication.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-059",
+      "sourceCommentId": "src-cmt-0059",
+      "postId": "post-syn-09",
+      "commenterProfileId": "prof-syn-26",
+      "publishedAt": "2026-11-24T13:15:00Z",
+      "content": "Standardised rubrics cut redundant legal reviews across independent campuses by half.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-060",
+      "sourceCommentId": "src-cmt-0060",
+      "postId": "post-syn-09",
+      "commenterProfileId": "prof-syn-27",
+      "publishedAt": "2026-11-24T14:30:00Z",
+      "content": "We weight safeguarding, pedagogy evidence, and exit-portability equally in trust tenders.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-061",
+      "sourceCommentId": "src-cmt-0061",
+      "postId": "post-syn-09",
+      "commenterProfileId": "prof-syn-28",
+      "publishedAt": "2026-11-24T16:00:00Z",
+      "content": "Multi-year renewal caps should always be tied to adoption milestones.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-062",
+      "sourceCommentId": "src-cmt-0062",
+      "postId": "post-syn-09",
+      "commenterProfileId": "prof-syn-49",
+      "publishedAt": "2026-11-24T17:45:00Z",
+      "content": "Sharing benchmarked rubrics across our 15 academies improved vendor proposal quality markedly.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-063",
+      "sourceCommentId": "src-cmt-0063",
+      "postId": "post-syn-09",
+      "commenterProfileId": "prof-syn-31",
+      "publishedAt": "2026-11-25T09:10:00Z",
+      "content": "District procurement scorecards work best when principals co-score usability.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-064",
+      "sourceCommentId": "src-cmt-0064",
+      "postId": "post-syn-09",
+      "commenterProfileId": "prof-syn-40",
+      "publishedAt": "2026-11-25T11:30:00Z",
+      "content": "Accessibility audits (WCAG 2.1 AA) should be mandatory in every software rubric.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-065",
+      "sourceCommentId": "src-cmt-0065",
+      "postId": "post-syn-10",
+      "commenterProfileId": "prof-syn-12",
+      "publishedAt": "2026-11-09T11:05:00Z",
+      "content": "Peer references from neighbouring charter trusts carry more weight than polished slide decks.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-066",
+      "sourceCommentId": "src-cmt-0066",
+      "postId": "post-syn-10",
+      "commenterProfileId": "prof-syn-18",
+      "publishedAt": "2026-11-09T13:20:00Z",
+      "content": "We maintain a private reference registry shared among regional school operations heads.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-067",
+      "sourceCommentId": "src-cmt-0067",
+      "postId": "post-syn-10",
+      "commenterProfileId": "prof-syn-26",
+      "publishedAt": "2026-11-09T15:10:00Z",
+      "content": "Reference calls with business officers reveal hidden implementation costs immediately.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-068",
+      "sourceCommentId": "src-cmt-0068",
+      "postId": "post-syn-10",
+      "commenterProfileId": "prof-syn-32",
+      "publishedAt": null,
+      "content": "Our academy group checks with at least two comparable UK trusts before renewing.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-069",
+      "sourceCommentId": "src-cmt-0069",
+      "postId": "post-syn-10",
+      "commenterProfileId": "prof-syn-42",
+      "publishedAt": "2026-11-10T08:45:00Z",
+      "content": "Peer benchmarking data would make an interesting statistical study.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-070",
+      "sourceCommentId": "src-cmt-0070",
+      "postId": "post-syn-11",
+      "commenterProfileId": "prof-syn-01",
+      "publishedAt": "2026-11-21T18:10:00Z",
+      "content": "Consultants earn long-term mandates by remaining vendor-neutral and focusing on campus outcomes.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-071",
+      "sourceCommentId": "src-cmt-0071",
+      "postId": "post-syn-11",
+      "commenterProfileId": "prof-syn-02",
+      "publishedAt": "2026-11-21T19:05:00Z",
+      "content": "Accreditation readiness and curriculum audits naturally uncover where schools need external partners.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-072",
+      "sourceCommentId": "src-cmt-0072",
+      "postId": "post-syn-11",
+      "commenterProfileId": "prof-syn-03",
+      "publishedAt": "2026-11-22T07:30:00Z",
+      "content": "In India, multi-city school chains increasingly retain independent advisors for IB/CBSE expansion.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-073",
+      "sourceCommentId": "src-cmt-0073",
+      "postId": "post-syn-11",
+      "commenterProfileId": "prof-syn-20",
+      "publishedAt": "2026-11-22T10:00:00Z",
+      "content": "Co-operative academic advisors help smaller schools access vetted solutions they could not evaluate alone.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-074",
+      "sourceCommentId": "src-cmt-0074",
+      "postId": "post-syn-11",
+      "commenterProfileId": "prof-syn-30",
+      "publishedAt": "2026-11-22T12:40:00Z",
+      "content": "Independent school heads value candid implementation diagnostics over generic market reports.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-075",
+      "sourceCommentId": "src-cmt-0075",
+      "postId": "post-syn-12",
+      "commenterProfileId": "prof-syn-02",
+      "publishedAt": "2026-11-11T12:00:00Z",
+      "content": "Often the academic director has quiet veto power even when the board sponsor is enthusiastic.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-076",
+      "sourceCommentId": "src-cmt-0076",
+      "postId": "post-syn-12",
+      "commenterProfileId": "prof-syn-09",
+      "publishedAt": "2026-11-11T14:25:00Z",
+      "content": "Digital transformation succeeds only when curriculum leaders co-own teacher training.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-077",
+      "sourceCommentId": "src-cmt-0077",
+      "postId": "post-syn-12",
+      "commenterProfileId": "prof-syn-13",
+      "publishedAt": "2026-11-11T16:40:00Z",
+      "content": "Trustees rely on principal endorsement before releasing multi-year transformation budgets.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-078",
+      "sourceCommentId": "src-cmt-0078",
+      "postId": "post-syn-12",
+      "commenterProfileId": "prof-syn-22",
+      "publishedAt": "2026-11-12T09:15:00Z",
+      "content": "Department leads can make or break classroom adoption during term one.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-079",
+      "sourceCommentId": "src-cmt-0079",
+      "postId": "post-syn-13",
+      "commenterProfileId": "prof-syn-14",
+      "publishedAt": "2026-11-27T13:00:00Z",
+      "content": "Co-creating pilot rubrics with regional school associations builds far stronger partnerships than affiliate links.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-080",
+      "sourceCommentId": "src-cmt-0080",
+      "postId": "post-syn-13",
+      "commenterProfileId": "prof-syn-16",
+      "publishedAt": "2026-11-27T14:45:00Z",
+      "content": "Bilingual schools in our consortium look for partners committed to 3-year curriculum alignment.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-081",
+      "sourceCommentId": "src-cmt-0081",
+      "postId": "post-syn-13",
+      "commenterProfileId": "prof-syn-23",
+      "publishedAt": "2026-11-27T16:10:00Z",
+      "content": "Association-backed advisory panels surface real school needs early.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-082",
+      "sourceCommentId": "src-cmt-0082",
+      "postId": "post-syn-13",
+      "commenterProfileId": "prof-syn-25",
+      "publishedAt": "2026-11-28T08:30:00Z",
+      "content": "Nordic municipal school leaders prefer transparent research partnerships over promotional sponsorships.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-083",
+      "sourceCommentId": "src-cmt-0083",
+      "postId": "post-syn-13",
+      "commenterProfileId": "prof-syn-52",
+      "publishedAt": "2026-11-28T11:00:00Z",
+      "content": "Cross-campus international partnerships thrive when academic calendars are aligned early.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-084",
+      "sourceCommentId": "src-cmt-0084",
+      "postId": "post-syn-14",
+      "commenterProfileId": "prof-syn-19",
+      "publishedAt": "2026-11-14T15:30:00Z",
+      "content": "Shared pilot KPIs and student-privacy sign-off are non-negotiable across our 10 schools.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-085",
+      "sourceCommentId": "src-cmt-0085",
+      "postId": "post-syn-14",
+      "commenterProfileId": "prof-syn-24",
+      "publishedAt": "2026-11-14T17:15:00Z",
+      "content": "Superintendent advisory cohorts catch edge-case compliance issues weeks before launch.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-086",
+      "sourceCommentId": "src-cmt-0086",
+      "postId": "post-syn-14",
+      "commenterProfileId": "prof-syn-15",
+      "publishedAt": "2026-11-15T08:50:00Z",
+      "content": "Offline resilience and local teacher enablement matter hugely for regional K-12 deployments.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-087",
+      "sourceCommentId": "src-cmt-0087",
+      "postId": "post-syn-14",
+      "commenterProfileId": "prof-syn-21",
+      "publishedAt": "2026-11-15T11:20:00Z",
+      "content": "Clear data-processing agreements accelerate multi-campus sign-off.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-088",
+      "sourceCommentId": "src-cmt-0088",
+      "postId": "post-syn-15",
+      "commenterProfileId": "prof-syn-17",
+      "publishedAt": "2026-11-20T09:45:00Z",
+      "content": "Centralise contracts and data standards, but give campus principals autonomy on instructional pacing.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-089",
+      "sourceCommentId": "src-cmt-0089",
+      "postId": "post-syn-15",
+      "commenterProfileId": "prof-syn-18",
+      "publishedAt": "2026-11-20T11:30:00Z",
+      "content": "Growing past 10 schools requires dedicated network operations and standardised vendor onboarding.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-090",
+      "sourceCommentId": "src-cmt-0090",
+      "postId": "post-syn-15",
+      "commenterProfileId": "prof-syn-19",
+      "publishedAt": "2026-11-20T14:15:00Z",
+      "content": "Shared leadership academies keep culture coherent across newly acquired campuses.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-091",
+      "sourceCommentId": "src-cmt-0091",
+      "postId": "post-syn-15",
+      "commenterProfileId": "prof-syn-29",
+      "publishedAt": "2026-11-20T16:50:00Z",
+      "content": "Board governance templates and pre-vetted supplier lists save months on every new school launch.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-092",
+      "sourceCommentId": "src-cmt-0092",
+      "postId": "post-syn-17",
+      "commenterProfileId": "prof-syn-45",
+      "publishedAt": "2026-11-28T09:00:00Z",
+      "content": "Automated crane telemetry reduced our berth turnaround variance by 14% last quarter.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-093",
+      "sourceCommentId": "src-cmt-0093",
+      "postId": "post-syn-17",
+      "commenterProfileId": "prof-syn-46",
+      "publishedAt": "2026-11-28T10:40:00Z",
+      "content": "Lower congestion also measurably cuts marine cargo delay claims.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-094",
+      "sourceCommentId": "src-cmt-0094",
+      "postId": "post-syn-17",
+      "commenterProfileId": "prof-syn-39",
+      "publishedAt": "2026-11-28T13:15:00Z",
+      "content": "Time-series ingestion pipelines for IoT port sensors are a great engineering problem.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-095",
+      "sourceCommentId": "src-cmt-0095",
+      "postId": "post-syn-19",
+      "commenterProfileId": "prof-syn-07",
+      "publishedAt": "2026-06-15T12:00:00Z",
+      "content": "Summer procurement freezes start earlier every year for independent prep schools.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-096",
+      "sourceCommentId": "src-cmt-0096",
+      "postId": "post-syn-19",
+      "commenterProfileId": "prof-syn-10",
+      "publishedAt": "2026-06-15T14:30:00Z",
+      "content": "We finalise all academic-year vendor commitments by late May.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-097",
+      "sourceCommentId": "src-cmt-0097",
+      "postId": "post-syn-19",
+      "commenterProfileId": "prof-syn-14",
+      "publishedAt": "2026-06-16T08:15:00Z",
+      "content": "Early renewal check-ins in April avoid summer administrative bottlenecks.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-098",
+      "sourceCommentId": "src-cmt-0098",
+      "postId": "post-syn-19",
+      "commenterProfileId": "prof-syn-25",
+      "publishedAt": "2026-06-16T10:45:00Z",
+      "content": "Same pattern across European municipal school districts.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-099",
+      "sourceCommentId": "src-cmt-0099",
+      "postId": "post-syn-20",
+      "commenterProfileId": "prof-syn-05",
+      "publishedAt": "2026-02-10T16:00:00Z",
+      "content": "Trustee financial literacy workshops have transformed our annual budget reviews.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-100",
+      "sourceCommentId": "src-cmt-0100",
+      "postId": "post-syn-20",
+      "commenterProfileId": "prof-syn-12",
+      "publishedAt": "2026-02-11T09:20:00Z",
+      "content": "Structured governance calendars reduce last-minute capital approvals.",
+      "parentCommentId": null
+    },
+    {
+      "id": "cmt-syn-101",
+      "sourceCommentId": "src-cmt-0101",
+      "postId": "post-syn-20",
+      "commenterProfileId": "prof-syn-23",
+      "publishedAt": "2026-02-11T11:50:00Z",
+      "content": "Cross-trust trustee forums are among the highest-value spaces in K-12 education.",
+      "parentCommentId": null
+    }
+  ]
+}

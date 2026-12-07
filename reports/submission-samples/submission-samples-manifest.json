@@ -1,0 +1,92 @@
+{
+  "generatedAt": "2026-12-07T10:59:28.514Z",
+  "searchPhrase": "K12 B2B Sales",
+  "sourceType": "synthetic_test",
+  "isSynthetic": true,
+  "syntheticNotice": "Generated from the built-in deterministic synthetic K-12 fixture dataset (data/fixtures/k12-discovery-test-dataset.json) using local CPU ONNX inference. Represents illustrative synthetic personas, not real LinkedIn members.",
+  "modelMetadata": {
+    "modelId": "Xenova/all-MiniLM-L6-v2",
+    "modelRevision": "751bff37182d3f1213fa05d7196b954e230abad9",
+    "embeddingDimension": 384,
+    "prototypeLibraryVersion": "taxonomy-v1.0.0",
+    "rankingConfigVersion": "ranking-v1.0.0",
+    "isFallbackModel": false
+  },
+  "pipelineSummary": {
+    "selectedPosts": 5,
+    "retrievedComments": 41,
+    "resolvedProfessionals": 34,
+    "uniqueRelationships": 39,
+    "rankedProfessionals": 33,
+    "insufficientContextUnranked": 1,
+    "overallRetrievalStatus": "partial"
+  },
+  "files": [
+    {
+      "filename": "edxso-k12-b2b-sales-professionals.csv",
+      "format": "csv",
+      "scope": "complete",
+      "recordType": "professionals",
+      "byteLength": 41179,
+      "sha256": "ad5594a6b7ec13f4a4f3d33d6277e137072969e353f414d45d165de6fe3ddde3",
+      "rowCount": 34,
+      "validated": true,
+      "validationNotes": "RFC-4180 parsed via csv-parse/sync (34 rows, 38 columns, UTF-8 BOM present, formula neutralization applied)."
+    },
+    {
+      "filename": "edxso-k12-b2b-sales-posts.csv",
+      "format": "csv",
+      "scope": "complete",
+      "recordType": "posts",
+      "byteLength": 2473,
+      "sha256": "04172be3888fdf055eea00ca858385565e120592cd10346f8aa0170b028dd540",
+      "rowCount": 5,
+      "validated": true,
+      "validationNotes": "RFC-4180 parsed via csv-parse/sync (5 rows, 17 columns, UTF-8 BOM present, formula neutralization applied)."
+    },
+    {
+      "filename": "edxso-k12-b2b-sales-comments.csv",
+      "format": "csv",
+      "scope": "complete",
+      "recordType": "comments",
+      "byteLength": 15256,
+      "sha256": "810e49de9fb8c1cdada854bff7f009ebe0de95c862d1c1101ec99f217ecc74ea",
+      "rowCount": 41,
+      "validated": true,
+      "validationNotes": "RFC-4180 parsed via csv-parse/sync (41 rows, 14 columns, UTF-8 BOM present, formula neutralization applied)."
+    },
+    {
+      "filename": "edxso-k12-b2b-sales-relationships.csv",
+      "format": "csv",
+      "scope": "complete",
+      "recordType": "relationships",
+      "byteLength": 11731,
+      "sha256": "9c0010613a124715c642938f8356a2715292528693962b11a0af5b50b984cfad",
+      "rowCount": 39,
+      "validated": true,
+      "validationNotes": "RFC-4180 parsed via csv-parse/sync (39 rows, 13 columns, UTF-8 BOM present, formula neutralization applied)."
+    },
+    {
+      "filename": "edxso-k12-b2b-sales-complete-bundle.json",
+      "format": "json",
+      "scope": "complete",
+      "recordType": "bundle",
+      "byteLength": 389238,
+      "sha256": "d7a354751f76d5caa77853b8d89c552881ff617a09448d12f82c24aaf384a1c0",
+      "rowCount": 34,
+      "validated": true,
+      "validationNotes": "JSON v1.0.0 parsed & referentially closed (34 pros, 5 posts, 41 comments, 39 relationships, synthetic=true, reviewNotesExcluded=true)."
+    },
+    {
+      "filename": "edxso-k12-b2b-sales-shortlist-top5.json",
+      "format": "json",
+      "scope": "shortlist",
+      "recordType": "bundle",
+      "byteLength": 68398,
+      "sha256": "d1dded65de7537ef16877e7a2cb5d659983959ef19a61b22991373bf160bd3d7",
+      "rowCount": 5,
+      "validated": true,
+      "validationNotes": "JSON v1.0.0 parsed & referentially closed (5 pros, 4 posts, 5 comments, 5 relationships, synthetic=true, reviewNotesExcluded=true)."
+    }
+  ]
+}

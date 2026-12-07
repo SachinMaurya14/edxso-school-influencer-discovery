@@ -1,0 +1,6 @@
+{
+  "name": "EDXSO — School Influencer Discovery & Intelligence Platform",
+  "description": "Enterprise B2B intelligence platform for discovering and evaluating relevant professionals across the school education ecosystem.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

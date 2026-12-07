@@ -1,0 +1,391 @@
+﻿evaluation_run_id,model_key,scenario_id,record_id,expected_grade,expected_supported_categories,slice_tags,predicted_score,predicted_rank,full_population_position,abstained,predicted_category,predicted_band,evidence_confidence_index,manual_review_recommended,runtime_ms
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-020,0,unrelated_sales_professional,hard_negative,55.3286,1,1,false,,moderate,,false,0.038
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-008,3,school_education_consultant | multi_school_advisor,standard_positive,54.1573,2,2,false,,moderate,,false,0.238
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-013,3,school_procurement_decision_support,standard_positive,49.6429,3,3,false,,moderate,,false,0.040
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-014,2,school_director_leader,standard_positive,48.9964,4,4,false,,moderate,,false,0.036
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-024,0,student_early_career,standard_negative,46.3419,5,5,false,,moderate,,false,0.034
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-017,2,other_school_ecosystem_professional,standard_positive,44.3973,6,6,false,,low,,false,0.041
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-022,0,unrelated_business_professional,hard_negative,41.9806,7,7,false,,low,,false,0.034
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-011,3,school_network_partnerships,standard_positive,41.5707,8,8,false,,low,,false,0.036
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-021,0,unrelated_business_professional,hard_negative,39.1503,9,9,false,,low,,false,0.036
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-016,2,education_trustee_governance,semantic_paraphrase,38.3082,10,10,false,,low,,false,0.048
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-015,2,education_entrepreneur,standard_positive,34.5092,11,11,false,,low,,false,0.039
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-023,0,individual_tutor,standard_negative,29.9709,12,12,false,,low,,false,0.033
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-018,1,education_entrepreneur | unrelated_business_professional,boundary_weak,29.6251,13,13,false,,low,,false,0.039
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-026,uncertain,conflicting_professional_evidence,conflicting_evidence,28.4694,14,14,false,,low,,false,0.035
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-010,3,school_owner_proprietor | school_director_leader,standard_positive,27.2338,15,15,false,,low,,false,0.039
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-019,1,unrelated_technology_professional,boundary_weak,21.7189,16,16,false,,low,,false,0.035
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-012,3,multi_school_advisor | school_education_consultant,semantic_paraphrase,20.7689,17,17,false,,low,,false,0.036
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-025,0,unrelated_technology_professional,hard_negative,19.5651,18,18,false,,low,,false,0.032
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-009,3,former_principal_headteacher | education_trustee_governance,semantic_paraphrase,10.9920,19,19,false,,low,,false,0.039
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,eval-ho-027,uncertain,insufficient_professional_context,insufficient_context,,,20,true,,insufficient_evidence,,true,0.004
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-035,3,school_procurement_decision_support,standard_positive,58.2642,1,1,false,,moderate,,false,0.052
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-043,2,education_trustee_governance,standard_positive,54.3556,2,2,false,,moderate,,false,0.045
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-037,3,school_education_consultant | school_procurement_decision_support,standard_positive,53.1539,3,3,false,,moderate,,false,0.044
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-039,3,former_principal_headteacher | school_procurement_decision_support,semantic_paraphrase,47.8350,4,4,false,,moderate,,false,0.044
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-038,3,school_network_partnerships | school_procurement_decision_support,standard_positive,44.1022,5,5,false,,low,,false,0.042
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-045,1,other_school_ecosystem_professional,boundary_weak,41.9818,6,6,false,,low,,false,0.044
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-047,0,unrelated_business_professional,hard_negative,41.6488,7,7,false,,low,,false,0.041
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-053,uncertain,conflicting_professional_evidence,conflicting_evidence,41.4303,8,8,false,,low,,false,0.038
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-041,2,school_procurement_decision_support,standard_positive,41.3577,9,9,false,,low,,false,0.041
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-048,0,unrelated_business_professional,hard_negative,40.1885,10,10,false,,low,,false,0.040
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-052,0,unrelated_business_professional,standard_negative,39.7538,11,11,false,,low,,false,0.038
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-044,2,education_entrepreneur,standard_positive,38.0582,12,12,false,,low,,false,0.042
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-042,2,school_director_leader,standard_positive,37.6327,13,13,false,,low,,false,0.039
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-051,0,student_early_career,standard_negative,37.5264,14,14,false,,low,,false,0.043
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-040,3,school_owner_proprietor,standard_positive,37.0387,15,15,false,,low,,false,0.040
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-046,1,unrelated_technology_professional,boundary_weak,34.6632,16,16,false,,low,,false,0.038
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-036,3,school_procurement_decision_support | multi_school_advisor,semantic_paraphrase,31.8963,17,17,false,,low,,false,0.043
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-049,0,unrelated_sales_professional,hard_negative,27.9815,18,18,false,,low,,false,0.039
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-050,0,individual_tutor,standard_negative,15.3057,19,19,false,,low,,false,0.037
+eval-9ac44577cc57,M1,sc-02-school-procurement,eval-ho-054,uncertain,insufficient_professional_context,insufficient_context,,,20,true,,insufficient_evidence,,true,0.005
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-062,3,former_principal_headteacher | school_education_consultant,semantic_paraphrase,57.6099,1,1,false,,moderate,,false,0.045
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-065,3,school_director_leader,standard_positive,51.6473,2,2,false,,moderate,,false,0.044
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-061,3,school_education_consultant | multi_school_advisor,standard_positive,47.6752,3,3,false,,moderate,,false,0.147
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-070,0,unrelated_business_professional,hard_negative,47.5844,4,4,false,,moderate,,false,0.043
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-064,3,education_trustee_governance,standard_positive,45.9659,5,5,false,,moderate,,false,0.043
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-069,1,other_school_ecosystem_professional,boundary_weak,42.6590,6,6,false,,low,,false,0.040
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-067,2,education_entrepreneur | school_education_consultant,standard_positive,38.8528,7,7,false,,low,,false,0.042
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-068,2,school_director_leader,standard_positive,35.8923,8,8,false,,low,,false,0.039
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-066,2,school_owner_proprietor,standard_positive,35.5263,9,9,false,,low,,false,0.041
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-063,3,multi_school_advisor | school_education_consultant,semantic_paraphrase,34.5793,10,10,false,,low,,false,0.065
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-072,0,unrelated_sales_professional,hard_negative,33.8301,11,11,false,,low,,false,0.040
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-071,0,unrelated_business_professional,hard_negative,30.6195,12,12,false,,low,,false,0.040
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-073,0,individual_tutor,standard_negative,26.4354,13,13,false,,low,,false,0.037
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-074,0,student_early_career,standard_negative,20.7885,14,14,false,,low,,false,0.038
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,eval-ho-075,uncertain,insufficient_professional_context,insufficient_context,,,15,true,,insufficient_evidence,,true,0.001
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-082,3,school_network_partnerships,standard_positive,60.5989,1,1,false,,moderate,,false,0.015
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-086,3,school_procurement_decision_support | school_network_partnerships,standard_positive,57.0785,2,2,false,,moderate,,false,0.014
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-087,2,school_director_leader,standard_positive,46.6643,3,3,false,,moderate,,false,0.011
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-089,1,unrelated_technology_professional,boundary_weak,43.4961,4,4,false,,low,,false,0.010
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-084,3,former_principal_headteacher | multi_school_advisor,semantic_paraphrase,42.8699,5,5,false,,low,,false,0.011
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-088,2,education_trustee_governance,standard_positive,40.8013,6,6,false,,low,,false,0.035
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-083,3,school_education_consultant | school_network_partnerships,semantic_paraphrase,40.1378,7,7,false,,low,,false,0.012
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-091,0,unrelated_business_professional,hard_negative,38.8664,8,8,false,,low,,false,0.010
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-085,3,education_entrepreneur | school_network_partnerships,standard_positive,35.9941,9,9,false,,low,,false,0.011
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-094,0,student_early_career,standard_negative,35.4951,10,10,false,,low,,false,0.008
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-092,0,unrelated_sales_professional,hard_negative,30.8897,11,11,false,,low,,false,0.010
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-093,0,individual_tutor,standard_negative,24.5171,12,12,false,,low,,false,0.009
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-090,1,education_entrepreneur | unrelated_business_professional,boundary_weak,24.0720,13,13,false,,low,,false,0.010
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-095,0,unrelated_business_professional,standard_negative,14.9459,14,14,false,,low,,false,0.018
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,eval-ho-096,uncertain,insufficient_professional_context,insufficient_context,,,15,true,,insufficient_evidence,,true,0.001
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-109,2,education_entrepreneur,standard_positive,54.8360,1,1,false,,moderate,,false,0.012
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-106,3,school_education_consultant | multi_school_advisor,standard_positive,52.4892,2,2,false,,moderate,,false,0.012
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-105,3,school_network_partnerships | multi_school_advisor,semantic_paraphrase,47.8926,3,3,false,,moderate,,false,0.012
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-103,3,school_network_partnerships | school_director_leader,standard_positive,46.6843,4,4,false,,moderate,,false,0.015
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-107,3,education_trustee_governance,standard_positive,46.2147,5,5,false,,moderate,,false,0.010
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-110,1,school_director_leader,boundary_weak,45.1461,6,6,false,,moderate,,false,0.013
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-113,0,unrelated_sales_professional,hard_negative,43.6230,7,7,false,,low,,false,0.009
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-116,uncertain,conflicting_professional_evidence,conflicting_evidence,43.4982,8,8,false,,low,,false,0.009
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-108,2,former_principal_headteacher | school_education_consultant,standard_positive,41.8118,9,9,false,,low,,false,0.011
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-104,3,school_owner_proprietor,semantic_paraphrase,37.5296,10,10,false,,low,,false,0.013
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-111,0,unrelated_technology_professional,hard_negative,30.6466,11,11,false,,low,,false,0.009
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-112,0,unrelated_business_professional,hard_negative,26.9943,12,12,false,,low,,false,0.010
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-115,0,student_early_career,standard_negative,24.4461,13,13,false,,low,,false,0.008
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-114,0,individual_tutor,standard_negative,0.0000,14,14,false,,low,,false,0.008
+eval-9ac44577cc57,M1,sc-05-school-network-dev,eval-ho-117,uncertain,insufficient_professional_context,insufficient_context,,,15,true,,insufficient_evidence,,true,0.001
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-126,3,former_principal_headteacher | school_education_consultant,semantic_paraphrase,61.4595,1,1,false,,moderate,,false,0.013
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-124,3,multi_school_advisor | school_director_leader,standard_positive,56.1175,2,2,false,,moderate,,false,0.017
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-136,0,student_early_career,hard_negative,54.8495,3,3,false,,moderate,,false,0.010
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-130,2,school_director_leader,standard_positive,52.4372,4,4,false,,moderate,,false,0.010
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-125,3,multi_school_advisor | school_education_consultant,semantic_paraphrase,50.6000,5,5,false,,moderate,,false,0.013
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-131,1,other_school_ecosystem_professional,boundary_weak,50.3666,6,6,false,,moderate,,false,0.011
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-128,3,school_education_consultant | multi_school_advisor,standard_positive,45.9731,7,7,false,,moderate,,false,0.012
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-133,0,unrelated_sales_professional,hard_negative,45.3095,8,8,false,,moderate,,false,0.011
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-129,2,education_trustee_governance,standard_positive,44.0375,9,9,false,,low,,false,0.011
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-137,0,unrelated_business_professional,hard_negative,43.3240,10,10,false,,low,,false,0.011
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-127,3,multi_school_advisor | school_director_leader,standard_positive,43.0077,11,11,false,,low,,false,0.012
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-132,0,unrelated_business_professional,hard_negative,42.4240,12,12,false,,low,,false,0.010
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-135,0,individual_tutor,standard_negative,26.2390,13,13,false,,low,,false,0.009
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-134,0,unrelated_technology_professional,standard_negative,11.1934,14,14,false,,low,,false,0.010
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,eval-ho-138,uncertain,insufficient_professional_context,insufficient_context,,,15,true,,insufficient_evidence,,true,0.001
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-145,3,education_trustee_governance,standard_positive,61.3658,1,1,false,,moderate,,false,0.014
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-154,0,unrelated_business_professional,hard_negative,49.7411,2,2,false,,moderate,,false,0.009
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-148,3,former_principal_headteacher | education_trustee_governance,semantic_paraphrase,46.2466,3,3,false,,moderate,,false,0.011
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-149,3,school_education_consultant | education_trustee_governance,standard_positive,44.8642,4,4,false,,low,,false,0.011
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-151,2,other_school_ecosystem_professional | education_trustee_governance,standard_positive,43.1337,5,5,false,,low,,false,0.010
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-156,0,unrelated_sales_professional,hard_negative,42.1005,6,6,false,,low,,false,0.009
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-158,uncertain,conflicting_professional_evidence,conflicting_evidence,39.6894,7,7,false,,low,,false,0.008
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-155,0,unrelated_technology_professional,hard_negative,34.6660,8,8,false,,low,,false,0.008
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-153,0,unrelated_business_professional,hard_negative,33.6681,9,9,false,,low,,false,0.009
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-147,3,school_owner_proprietor | education_trustee_governance,standard_positive,33.3274,10,10,false,,low,,false,0.011
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-146,3,education_trustee_governance,semantic_paraphrase,31.7997,11,11,false,,low,,false,0.010
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-157,0,student_early_career,standard_negative,30.3006,12,12,false,,low,,false,0.008
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-152,1,unrelated_business_professional,boundary_weak,23.1639,13,13,false,,low,,false,0.009
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-150,2,education_trustee_governance,standard_positive,22.6770,14,14,false,,low,,false,0.105
+eval-9ac44577cc57,M1,sc-07-governance-trustees,eval-ho-159,uncertain,insufficient_professional_context,insufficient_context,,,15,true,,insufficient_evidence,,true,0.001
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-166,3,school_director_leader | multi_school_advisor,standard_positive,55.9056,1,1,false,,moderate,,false,0.014
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-170,3,former_principal_headteacher | school_education_consultant,semantic_paraphrase,51.1289,2,2,false,,moderate,,false,0.010
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-167,3,multi_school_advisor | school_education_consultant,semantic_paraphrase,50.4082,3,3,false,,moderate,,false,0.011
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-168,3,school_procurement_decision_support | school_director_leader,standard_positive,49.9451,4,4,false,,moderate,,false,0.011
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-171,2,school_procurement_decision_support | school_director_leader,standard_positive,46.9373,5,5,false,,moderate,,false,0.009
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-172,2,education_entrepreneur,standard_positive,39.1955,6,6,false,,low,,false,0.009
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-169,3,school_owner_proprietor,standard_positive,36.3964,7,7,false,,low,,false,0.010
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-173,1,other_school_ecosystem_professional,boundary_weak,33.8852,8,8,false,,low,,false,0.022
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-177,0,unrelated_sales_professional,hard_negative,30.1852,9,9,false,,low,,false,0.009
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-179,0,student_early_career,standard_negative,27.4442,10,10,false,,low,,false,0.009
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-174,0,unrelated_business_professional,hard_negative,26.8637,11,11,false,,low,,false,0.010
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-175,0,unrelated_business_professional,hard_negative,22.8972,12,12,false,,low,,false,0.009
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-178,0,individual_tutor,standard_negative,13.2932,13,13,false,,low,,false,0.007
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-176,0,unrelated_technology_professional,standard_negative,11.6223,14,14,false,,low,,false,0.008
+eval-9ac44577cc57,M1,sc-08-school-operations,eval-ho-180,uncertain,insufficient_professional_context,insufficient_context,,,15,true,,insufficient_evidence,,true,0.001
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-008,3,school_education_consultant | multi_school_advisor,standard_positive,89.7882,1,1,false,,high,,false,19.363
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-020,0,unrelated_sales_professional,hard_negative,74.3870,2,2,false,,high,,false,20.222
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-013,3,school_procurement_decision_support,standard_positive,72.2449,3,3,false,,high,,false,20.334
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-021,0,unrelated_business_professional,hard_negative,70.6687,4,4,false,,high,,false,19.691
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-026,uncertain,conflicting_professional_evidence,conflicting_evidence,70.1603,5,5,false,,high,,false,13.422
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-017,2,other_school_ecosystem_professional,standard_positive,69.5865,6,6,false,,moderate,,false,17.357
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-014,2,school_director_leader,standard_positive,62.8500,7,7,false,,moderate,,false,18.523
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-011,3,school_network_partnerships,standard_positive,61.1688,8,8,false,,moderate,,false,15.112
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-010,3,school_owner_proprietor | school_director_leader,standard_positive,59.4466,9,9,false,,moderate,,false,15.912
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-024,0,student_early_career,standard_negative,55.4262,10,10,false,,moderate,,false,17.288
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-018,1,education_entrepreneur | unrelated_business_professional,boundary_weak,54.0897,11,11,false,,moderate,,false,18.690
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-012,3,multi_school_advisor | school_education_consultant,semantic_paraphrase,49.0854,12,12,false,,moderate,,false,17.883
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-015,2,education_entrepreneur,standard_positive,47.1992,13,13,false,,moderate,,false,16.898
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-023,0,individual_tutor,standard_negative,45.6284,14,14,false,,moderate,,false,19.308
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-025,0,unrelated_technology_professional,hard_negative,42.4281,15,15,false,,low,,false,14.810
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-019,1,unrelated_technology_professional,boundary_weak,41.7880,16,16,false,,low,,false,17.613
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-022,0,unrelated_business_professional,hard_negative,41.7707,17,17,false,,low,,false,16.907
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-016,2,education_trustee_governance,semantic_paraphrase,41.5797,18,18,false,,low,,false,16.165
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-009,3,former_principal_headteacher | education_trustee_governance,semantic_paraphrase,37.8347,19,19,false,,low,,false,19.122
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,eval-ho-027,uncertain,insufficient_professional_context,insufficient_context,,,20,true,,insufficient_evidence,,true,0.045
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-035,3,school_procurement_decision_support,standard_positive,88.2889,1,1,false,,high,,false,19.380
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-037,3,school_education_consultant | school_procurement_decision_support,standard_positive,87.4472,2,2,false,,high,,false,19.652
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-053,uncertain,conflicting_professional_evidence,conflicting_evidence,82.3238,3,3,false,,high,,false,14.527
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-036,3,school_procurement_decision_support | multi_school_advisor,semantic_paraphrase,69.6570,4,4,false,,moderate,,false,20.958
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-048,0,unrelated_business_professional,hard_negative,69.2619,5,5,false,,moderate,,false,17.666
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-047,0,unrelated_business_professional,hard_negative,65.8690,6,6,false,,moderate,,false,17.663
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-041,2,school_procurement_decision_support,standard_positive,64.1020,7,7,false,,moderate,,false,18.359
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-038,3,school_network_partnerships | school_procurement_decision_support,standard_positive,63.7061,8,8,false,,moderate,,false,16.359
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-040,3,school_owner_proprietor,standard_positive,58.2301,9,9,false,,moderate,,false,18.157
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-046,1,unrelated_technology_professional,boundary_weak,57.8692,10,10,false,,moderate,,false,15.014
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-051,0,student_early_career,standard_negative,57.2965,11,11,false,,moderate,,false,11.888
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-039,3,former_principal_headteacher | school_procurement_decision_support,semantic_paraphrase,53.3025,12,12,false,,moderate,,false,19.242
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-044,2,education_entrepreneur,standard_positive,51.6603,13,13,false,,moderate,,false,16.989
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-043,2,education_trustee_governance,standard_positive,50.0247,14,14,false,,moderate,,false,17.521
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-042,2,school_director_leader,standard_positive,48.0647,15,15,false,,moderate,,false,14.968
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-045,1,other_school_ecosystem_professional,boundary_weak,46.5066,16,16,false,,moderate,,false,17.649
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-049,0,unrelated_sales_professional,hard_negative,46.3477,17,17,false,,moderate,,false,13.128
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-050,0,individual_tutor,standard_negative,36.9476,18,18,false,,low,,false,11.024
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-052,0,unrelated_business_professional,standard_negative,21.5417,19,19,false,,low,,false,12.028
+eval-9ac44577cc57,M2,sc-02-school-procurement,eval-ho-054,uncertain,insufficient_professional_context,insufficient_context,,,20,true,,insufficient_evidence,,true,0.043
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-063,3,multi_school_advisor | school_education_consultant,semantic_paraphrase,93.0643,1,1,false,,high,,false,18.274
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-067,2,education_entrepreneur | school_education_consultant,standard_positive,92.4475,2,2,false,,high,,false,13.539
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-070,0,unrelated_business_professional,hard_negative,90.4696,3,3,false,,high,,false,13.011
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-061,3,school_education_consultant | multi_school_advisor,standard_positive,87.2383,4,4,false,,high,,false,19.085
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-065,3,school_director_leader,standard_positive,77.6785,5,5,false,,high,,false,12.636
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-064,3,education_trustee_governance,standard_positive,74.5809,6,6,false,,high,,false,18.740
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-062,3,former_principal_headteacher | school_education_consultant,semantic_paraphrase,71.5035,7,7,false,,high,,false,18.425
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-073,0,individual_tutor,standard_negative,70.2280,8,8,false,,high,,false,10.588
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-066,2,school_owner_proprietor,standard_positive,69.2257,9,9,false,,moderate,,false,12.572
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-069,1,other_school_ecosystem_professional,boundary_weak,68.3772,10,10,false,,moderate,,false,11.845
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-068,2,school_director_leader,standard_positive,60.2803,11,11,false,,moderate,,false,13.424
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-071,0,unrelated_business_professional,hard_negative,60.2327,12,12,false,,moderate,,false,12.454
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-074,0,student_early_career,standard_negative,48.8748,13,13,false,,moderate,,false,13.231
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-072,0,unrelated_sales_professional,hard_negative,48.6465,14,14,false,,moderate,,false,11.260
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,eval-ho-075,uncertain,insufficient_professional_context,insufficient_context,,,15,true,,insufficient_evidence,,true,0.027
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-082,3,school_network_partnerships,standard_positive,100.0000,1,1,false,,high,,false,15.713
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-086,3,school_procurement_decision_support | school_network_partnerships,standard_positive,89.9706,2,2,false,,high,,false,14.439
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-087,2,school_director_leader,standard_positive,84.3698,3,3,false,,high,,false,12.071
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-088,2,education_trustee_governance,standard_positive,77.5261,4,4,false,,high,,false,11.975
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-085,3,education_entrepreneur | school_network_partnerships,standard_positive,73.2841,5,5,false,,high,,false,16.077
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-083,3,school_education_consultant | school_network_partnerships,semantic_paraphrase,73.1561,6,6,false,,high,,false,15.358
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-084,3,former_principal_headteacher | multi_school_advisor,semantic_paraphrase,69.8173,7,7,false,,moderate,,false,13.640
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-092,0,unrelated_sales_professional,hard_negative,66.0597,8,8,false,,moderate,,false,13.291
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-091,0,unrelated_business_professional,hard_negative,60.7952,9,9,false,,moderate,,false,15.982
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-089,1,unrelated_technology_professional,boundary_weak,60.6135,10,10,false,,moderate,,false,14.221
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-090,1,education_entrepreneur | unrelated_business_professional,boundary_weak,48.6075,11,11,false,,moderate,,false,16.367
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-094,0,student_early_career,standard_negative,45.0404,12,12,false,,moderate,,false,13.053
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-093,0,individual_tutor,standard_negative,37.2650,13,13,false,,low,,false,10.199
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-095,0,unrelated_business_professional,standard_negative,35.3760,14,14,false,,low,,false,12.722
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,eval-ho-096,uncertain,insufficient_professional_context,insufficient_context,,,15,true,,insufficient_evidence,,true,0.021
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-109,2,education_entrepreneur,standard_positive,80.2976,1,1,false,,high,,false,15.249
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-104,3,school_owner_proprietor,semantic_paraphrase,73.5420,2,2,false,,high,,false,18.936
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-106,3,school_education_consultant | multi_school_advisor,standard_positive,73.2645,3,3,false,,high,,false,20.670
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-105,3,school_network_partnerships | multi_school_advisor,semantic_paraphrase,71.6596,4,4,false,,high,,false,16.280
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-103,3,school_network_partnerships | school_director_leader,standard_positive,64.2022,5,5,false,,moderate,,false,18.196
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-116,uncertain,conflicting_professional_evidence,conflicting_evidence,64.0630,6,6,false,,moderate,,false,14.818
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-108,2,former_principal_headteacher | school_education_consultant,standard_positive,57.7839,7,7,false,,moderate,,false,21.500
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-107,3,education_trustee_governance,standard_positive,51.9687,8,8,false,,moderate,,false,17.943
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-111,0,unrelated_technology_professional,hard_negative,49.9982,9,9,false,,moderate,,false,16.860
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-110,1,school_director_leader,boundary_weak,42.2629,10,10,false,,low,,false,20.106
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-113,0,unrelated_sales_professional,hard_negative,41.6345,11,11,false,,low,,false,14.530
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-115,0,student_early_career,standard_negative,40.5141,12,12,false,,low,,false,13.833
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-114,0,individual_tutor,standard_negative,39.7935,13,13,false,,low,,false,13.477
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-112,0,unrelated_business_professional,hard_negative,32.3688,14,14,false,,low,,false,16.097
+eval-9ac44577cc57,M2,sc-05-school-network-dev,eval-ho-117,uncertain,insufficient_professional_context,insufficient_context,,,15,true,,insufficient_evidence,,true,0.030
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-124,3,multi_school_advisor | school_director_leader,standard_positive,91.5230,1,1,false,,high,,false,20.815
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-136,0,student_early_career,hard_negative,84.1986,2,2,false,,high,,false,15.726
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-128,3,school_education_consultant | multi_school_advisor,standard_positive,81.0660,3,3,false,,high,,false,18.685
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-132,0,unrelated_business_professional,hard_negative,80.3412,4,4,false,,high,,false,18.154
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-127,3,multi_school_advisor | school_director_leader,standard_positive,78.0449,5,5,false,,high,,false,15.951
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-126,3,former_principal_headteacher | school_education_consultant,semantic_paraphrase,77.2831,6,6,false,,high,,false,21.031
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-125,3,multi_school_advisor | school_education_consultant,semantic_paraphrase,75.7990,7,7,false,,high,,false,23.894
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-129,2,education_trustee_governance,standard_positive,70.8509,8,8,false,,high,,false,17.212
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-130,2,school_director_leader,standard_positive,69.4897,9,9,false,,moderate,,false,15.631
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-131,1,other_school_ecosystem_professional,boundary_weak,58.9441,10,10,false,,moderate,,false,18.238
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-133,0,unrelated_sales_professional,hard_negative,54.6359,11,11,false,,moderate,,false,18.260
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-137,0,unrelated_business_professional,hard_negative,53.7614,12,12,false,,moderate,,false,18.426
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-135,0,individual_tutor,standard_negative,49.0188,13,13,false,,moderate,,false,14.716
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-134,0,unrelated_technology_professional,standard_negative,29.4193,14,14,false,,low,,false,16.446
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,eval-ho-138,uncertain,insufficient_professional_context,insufficient_context,,,15,true,,insufficient_evidence,,true,0.030
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-148,3,former_principal_headteacher | education_trustee_governance,semantic_paraphrase,96.9228,1,1,false,,high,,false,18.207
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-145,3,education_trustee_governance,standard_positive,93.6241,2,2,false,,high,,false,19.235
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-149,3,school_education_consultant | education_trustee_governance,standard_positive,88.1191,3,3,false,,high,,false,18.055
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-150,2,education_trustee_governance,standard_positive,85.4112,4,4,false,,high,,false,17.502
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-146,3,education_trustee_governance,semantic_paraphrase,83.9324,5,5,false,,high,,false,19.839
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-147,3,school_owner_proprietor | education_trustee_governance,standard_positive,81.0492,6,6,false,,high,,false,17.700
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-158,uncertain,conflicting_professional_evidence,conflicting_evidence,80.9595,7,7,false,,high,,false,12.335
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-151,2,other_school_ecosystem_professional | education_trustee_governance,standard_positive,73.0297,8,8,false,,high,,false,17.551
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-156,0,unrelated_sales_professional,hard_negative,69.6521,9,9,false,,moderate,,false,15.557
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-154,0,unrelated_business_professional,hard_negative,68.2034,10,10,false,,moderate,,false,16.919
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-153,0,unrelated_business_professional,hard_negative,63.2169,11,11,false,,moderate,,false,25.605
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-152,1,unrelated_business_professional,boundary_weak,59.2961,12,12,false,,moderate,,false,19.168
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-157,0,student_early_career,standard_negative,43.5974,13,13,false,,low,,false,14.957
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-155,0,unrelated_technology_professional,hard_negative,42.4236,14,14,false,,low,,false,15.405
+eval-9ac44577cc57,M2,sc-07-governance-trustees,eval-ho-159,uncertain,insufficient_professional_context,insufficient_context,,,15,true,,insufficient_evidence,,true,0.022
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-166,3,school_director_leader | multi_school_advisor,standard_positive,90.3225,1,1,false,,high,,false,25.173
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-167,3,multi_school_advisor | school_education_consultant,semantic_paraphrase,82.9832,2,2,false,,high,,false,19.078
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-172,2,education_entrepreneur,standard_positive,72.9331,3,3,false,,high,,false,13.856
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-170,3,former_principal_headteacher | school_education_consultant,semantic_paraphrase,72.8253,4,4,false,,high,,false,18.758
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-169,3,school_owner_proprietor,standard_positive,70.8669,5,5,false,,high,,false,19.922
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-171,2,school_procurement_decision_support | school_director_leader,standard_positive,70.5900,6,6,false,,high,,false,14.053
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-175,0,unrelated_business_professional,hard_negative,59.9981,7,7,false,,moderate,,false,16.643
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-168,3,school_procurement_decision_support | school_director_leader,standard_positive,58.9507,8,8,false,,moderate,,false,21.114
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-173,1,other_school_ecosystem_professional,boundary_weak,53.1807,9,9,false,,moderate,,false,16.840
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-174,0,unrelated_business_professional,hard_negative,52.2259,10,10,false,,moderate,,false,16.644
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-179,0,student_early_career,standard_negative,47.7219,11,11,false,,moderate,,false,16.186
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-177,0,unrelated_sales_professional,hard_negative,45.4501,12,12,false,,moderate,,false,21.027
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-176,0,unrelated_technology_professional,standard_negative,35.4800,13,13,false,,low,,false,17.192
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-178,0,individual_tutor,standard_negative,17.7606,14,14,false,,low,,false,13.488
+eval-9ac44577cc57,M2,sc-08-school-operations,eval-ho-180,uncertain,insufficient_professional_context,insufficient_context,,,15,true,,insufficient_evidence,,true,0.029
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-008,3,school_education_consultant | multi_school_advisor,standard_positive,78.6988,1,1,false,other_school_ecosystem_professional,high,100,false,3.452
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-011,3,school_network_partnerships,standard_positive,76.6902,2,2,false,school_network_partnerships,high,100,false,0.669
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-017,2,other_school_ecosystem_professional,standard_positive,75.2155,3,3,false,other_school_ecosystem_professional,high,100,false,0.535
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-014,2,school_director_leader,standard_positive,65.0035,4,4,false,school_director_leader,moderate,100,false,0.415
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-016,2,education_trustee_governance,semantic_paraphrase,63.5808,5,5,false,education_trustee_governance,moderate,100,false,0.858
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-012,3,multi_school_advisor | school_education_consultant,semantic_paraphrase,60.5439,6,6,false,multi_school_advisor,moderate,100,false,0.488
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-013,3,school_procurement_decision_support,standard_positive,59.9597,7,7,false,school_procurement_decision_support,moderate,98,false,0.434
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-026,uncertain,conflicting_professional_evidence,conflicting_evidence,55.9728,8,8,false,school_education_consultant,moderate,74,true,0.594
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-021,0,unrelated_business_professional,hard_negative,51.0394,9,9,false,school_director_leader,moderate,96,false,0.812
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-009,3,former_principal_headteacher | education_trustee_governance,semantic_paraphrase,42.6202,10,10,false,former_principal_headteacher,low,100,false,0.768
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-015,2,education_entrepreneur,standard_positive,40.3923,11,11,false,education_entrepreneur,low,100,false,0.534
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-010,3,school_owner_proprietor | school_director_leader,standard_positive,38.9042,12,12,false,school_owner_proprietor,low,100,false,0.614
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-022,0,unrelated_business_professional,hard_negative,28.9573,13,13,false,unrelated_business_professional,low,86,true,0.567
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-025,0,unrelated_technology_professional,hard_negative,27.3038,14,14,false,unrelated_technology_professional,low,100,false,0.417
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-018,1,education_entrepreneur | unrelated_business_professional,boundary_weak,21.0196,15,15,false,education_entrepreneur,low,98,false,0.366
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-019,1,unrelated_technology_professional,boundary_weak,11.6181,16,16,false,individual_tutor,low,99,false,0.363
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-020,0,unrelated_sales_professional,hard_negative,11.2220,17,17,false,unrelated_sales_professional,low,100,false,0.308
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-024,0,student_early_career,standard_negative,7.6001,18,18,false,unrelated_sales_professional,low,100,false,0.357
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-023,0,individual_tutor,standard_negative,5.2797,19,19,false,individual_tutor,low,90,false,0.471
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,eval-ho-027,uncertain,insufficient_professional_context,insufficient_context,,,20,true,insufficient_professional_context,insufficient_evidence,4,true,6.988
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-036,3,school_procurement_decision_support | multi_school_advisor,semantic_paraphrase,72.8160,1,1,false,school_network_partnerships,moderate,95,false,0.377
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-039,3,former_principal_headteacher | school_procurement_decision_support,semantic_paraphrase,71.9067,2,2,false,former_principal_headteacher,moderate,100,false,0.308
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-043,2,education_trustee_governance,standard_positive,70.4845,3,3,false,education_trustee_governance,moderate,100,false,0.302
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-035,3,school_procurement_decision_support,standard_positive,67.9252,4,4,false,school_procurement_decision_support,moderate,100,false,0.514
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-042,2,school_director_leader,standard_positive,67.3447,5,5,false,former_principal_headteacher,moderate,100,false,0.305
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-038,3,school_network_partnerships | school_procurement_decision_support,standard_positive,67.2895,6,6,false,school_network_partnerships,moderate,100,false,0.328
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-037,3,school_education_consultant | school_procurement_decision_support,standard_positive,63.1896,7,7,false,school_procurement_decision_support,moderate,100,false,0.329
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-053,uncertain,conflicting_professional_evidence,conflicting_evidence,53.3022,8,8,false,school_procurement_decision_support,moderate,80,true,0.643
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-040,3,school_owner_proprietor,standard_positive,50.8407,9,9,false,school_owner_proprietor,moderate,100,false,0.308
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-048,0,unrelated_business_professional,hard_negative,40.2304,10,10,false,school_procurement_decision_support,low,94,false,0.310
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-044,2,education_entrepreneur,standard_positive,39.7974,11,11,false,school_procurement_decision_support,low,93,false,0.320
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-041,2,school_procurement_decision_support,standard_positive,39.1937,12,12,false,school_owner_proprietor,low,92,false,0.323
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-045,1,other_school_ecosystem_professional,boundary_weak,33.0642,13,13,false,other_school_ecosystem_professional,low,96,false,0.308
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-047,0,unrelated_business_professional,hard_negative,31.6623,14,14,false,school_procurement_decision_support,low,95,false,0.320
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-046,1,unrelated_technology_professional,boundary_weak,19.6456,15,15,false,school_procurement_decision_support,low,90,true,0.309
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-051,0,student_early_career,standard_negative,17.9782,16,16,false,unrelated_business_professional,low,87,true,0.450
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-050,0,individual_tutor,standard_negative,11.0777,17,17,false,individual_tutor,low,88,false,0.639
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-049,0,unrelated_sales_professional,hard_negative,10.5364,18,18,false,unrelated_sales_professional,low,89,true,0.307
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-052,0,unrelated_business_professional,standard_negative,7.4211,19,19,false,unrelated_business_professional,low,100,false,0.331
+eval-9ac44577cc57,M3,sc-02-school-procurement,eval-ho-054,uncertain,insufficient_professional_context,insufficient_context,,,20,true,insufficient_professional_context,insufficient_evidence,4,true,6.187
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-064,3,education_trustee_governance,standard_positive,85.4976,1,1,false,education_trustee_governance,high,100,false,0.295
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-061,3,school_education_consultant | multi_school_advisor,standard_positive,82.3739,2,2,false,school_education_consultant,high,100,false,0.457
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-065,3,school_director_leader,standard_positive,76.0064,3,3,false,school_director_leader,high,100,false,0.292
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-067,2,education_entrepreneur | school_education_consultant,standard_positive,69.9473,4,4,false,former_principal_headteacher,moderate,100,false,0.285
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-062,3,former_principal_headteacher | school_education_consultant,semantic_paraphrase,69.1543,5,5,false,former_principal_headteacher,moderate,100,false,0.300
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-066,2,school_owner_proprietor,standard_positive,62.8156,6,6,false,school_owner_proprietor,moderate,100,false,0.300
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-063,3,multi_school_advisor | school_education_consultant,semantic_paraphrase,61.3869,7,7,false,school_director_leader,moderate,100,false,0.303
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-071,0,unrelated_business_professional,hard_negative,56.7245,8,8,false,school_director_leader,moderate,98,false,0.284
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-068,2,school_director_leader,standard_positive,54.9107,9,9,false,multi_school_advisor,moderate,100,false,0.292
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-070,0,unrelated_business_professional,hard_negative,48.2634,10,10,false,school_education_consultant,low,100,false,0.293
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-069,1,other_school_ecosystem_professional,boundary_weak,28.3086,11,11,false,other_school_ecosystem_professional,low,93,false,0.302
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-073,0,individual_tutor,standard_negative,17.4371,12,12,false,individual_tutor,low,88,false,0.308
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-072,0,unrelated_sales_professional,hard_negative,9.9292,13,13,false,unrelated_sales_professional,low,99,false,0.292
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-074,0,student_early_career,standard_negative,6.4071,14,14,false,student_early_career,low,98,false,0.287
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,eval-ho-075,uncertain,insufficient_professional_context,insufficient_context,,,15,true,insufficient_professional_context,insufficient_evidence,4,true,6.160
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-082,3,school_network_partnerships,standard_positive,85.5264,1,1,false,other_school_ecosystem_professional,high,100,false,0.438
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-086,3,school_procurement_decision_support | school_network_partnerships,standard_positive,71.7043,2,2,false,school_network_partnerships,moderate,100,false,0.321
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-084,3,former_principal_headteacher | multi_school_advisor,semantic_paraphrase,71.3263,3,3,false,school_education_consultant,moderate,100,false,0.311
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-088,2,education_trustee_governance,standard_positive,68.6004,4,4,false,education_trustee_governance,moderate,100,false,0.283
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-085,3,education_entrepreneur | school_network_partnerships,standard_positive,59.9787,5,5,false,education_entrepreneur,moderate,100,false,0.290
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-087,2,school_director_leader,standard_positive,57.5471,6,6,false,other_school_ecosystem_professional,moderate,99,false,0.295
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-083,3,school_education_consultant | school_network_partnerships,semantic_paraphrase,48.2044,7,7,false,school_network_partnerships,low,98,false,0.296
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-092,0,unrelated_sales_professional,hard_negative,39.1115,8,8,false,school_network_partnerships,low,93,false,0.368
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-091,0,unrelated_business_professional,hard_negative,28.1459,9,9,false,school_network_partnerships,low,93,false,0.302
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-095,0,unrelated_business_professional,standard_negative,15.4176,10,10,false,unrelated_business_professional,low,94,false,0.290
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-089,1,unrelated_technology_professional,boundary_weak,10.5075,11,11,false,unrelated_technology_professional,low,98,false,0.286
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-090,1,education_entrepreneur | unrelated_business_professional,boundary_weak,10.1694,12,12,false,education_entrepreneur,low,91,true,0.316
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-094,0,student_early_career,standard_negative,5.9783,13,13,false,student_early_career,low,100,false,0.330
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-093,0,individual_tutor,standard_negative,5.0634,14,14,false,individual_tutor,low,90,false,0.307
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,eval-ho-096,uncertain,insufficient_professional_context,insufficient_context,,,15,true,insufficient_professional_context,insufficient_evidence,4,true,3.760
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-103,3,school_network_partnerships | school_director_leader,standard_positive,81.8885,1,1,false,school_director_leader,high,100,false,0.562
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-107,3,education_trustee_governance,standard_positive,77.3766,2,2,false,education_trustee_governance,high,100,false,0.312
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-105,3,school_network_partnerships | multi_school_advisor,semantic_paraphrase,73.2818,3,3,false,school_network_partnerships,moderate,100,false,0.292
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-108,2,former_principal_headteacher | school_education_consultant,standard_positive,67.7125,4,4,false,former_principal_headteacher,moderate,100,false,0.284
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-106,3,school_education_consultant | multi_school_advisor,standard_positive,66.6942,5,5,false,school_network_partnerships,moderate,100,false,0.306
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-109,2,education_entrepreneur,standard_positive,54.2664,6,6,false,education_entrepreneur,moderate,100,false,0.304
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-104,3,school_owner_proprietor,semantic_paraphrase,51.9706,7,7,false,school_owner_proprietor,moderate,100,false,0.383
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-116,uncertain,conflicting_professional_evidence,conflicting_evidence,47.9381,8,8,false,school_network_partnerships,low,79,true,0.326
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-110,1,school_director_leader,boundary_weak,46.6165,9,9,false,former_principal_headteacher,low,98,false,0.317
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-112,0,unrelated_business_professional,hard_negative,34.3095,10,10,false,multi_school_advisor,low,95,false,0.285
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-111,0,unrelated_technology_professional,hard_negative,27.2693,11,11,false,unrelated_technology_professional,low,87,true,0.292
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-113,0,unrelated_sales_professional,hard_negative,21.5779,12,12,false,unrelated_business_professional,low,90,true,0.430
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-115,0,student_early_career,standard_negative,13.2556,13,13,false,student_early_career,low,97,false,0.285
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-114,0,individual_tutor,standard_negative,7.1076,14,14,false,individual_tutor,low,84,false,0.291
+eval-9ac44577cc57,M3,sc-05-school-network-dev,eval-ho-117,uncertain,insufficient_professional_context,insufficient_context,,,15,true,insufficient_professional_context,insufficient_evidence,4,true,4.461
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-124,3,multi_school_advisor | school_director_leader,standard_positive,80.7941,1,1,false,multi_school_advisor,high,100,false,0.408
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-127,3,multi_school_advisor | school_director_leader,standard_positive,76.1647,2,2,false,school_director_leader,high,100,false,0.417
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-128,3,school_education_consultant | multi_school_advisor,standard_positive,69.7722,3,3,false,school_education_consultant,moderate,100,false,0.335
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-126,3,former_principal_headteacher | school_education_consultant,semantic_paraphrase,67.7689,4,4,false,school_education_consultant,moderate,100,false,0.282
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-129,2,education_trustee_governance,standard_positive,65.9357,5,5,false,education_trustee_governance,moderate,100,false,0.283
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-130,2,school_director_leader,standard_positive,62.5934,6,6,false,school_director_leader,moderate,100,false,0.405
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-131,1,other_school_ecosystem_professional,boundary_weak,52.9971,7,7,false,other_school_ecosystem_professional,moderate,97,false,0.589
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-125,3,multi_school_advisor | school_education_consultant,semantic_paraphrase,52.5569,8,8,false,other_school_ecosystem_professional,moderate,94,false,0.356
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-132,0,unrelated_business_professional,hard_negative,49.1072,9,9,false,school_director_leader,low,100,false,0.391
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-136,0,student_early_career,hard_negative,42.7344,10,10,false,multi_school_advisor,low,91,true,0.270
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-137,0,unrelated_business_professional,hard_negative,37.3321,11,11,false,education_trustee_governance,low,93,false,0.271
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-133,0,unrelated_sales_professional,hard_negative,18.0480,12,12,false,unrelated_sales_professional,low,88,true,0.290
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-134,0,unrelated_technology_professional,standard_negative,3.4555,13,13,false,unrelated_technology_professional,low,95,false,0.282
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-135,0,individual_tutor,standard_negative,1.9278,14,14,false,individual_tutor,low,89,false,0.265
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,eval-ho-138,uncertain,insufficient_professional_context,insufficient_context,,,15,true,insufficient_professional_context,insufficient_evidence,4,true,3.942
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-146,3,education_trustee_governance,semantic_paraphrase,81.1310,1,1,false,education_trustee_governance,high,100,false,0.318
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-148,3,former_principal_headteacher | education_trustee_governance,semantic_paraphrase,75.2707,2,2,false,education_trustee_governance,high,100,false,0.286
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-145,3,education_trustee_governance,standard_positive,72.5366,3,3,false,education_trustee_governance,moderate,100,false,0.438
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-150,2,education_trustee_governance,standard_positive,67.5742,4,4,false,education_trustee_governance,moderate,100,false,0.267
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-149,3,school_education_consultant | education_trustee_governance,standard_positive,67.3621,5,5,false,education_trustee_governance,moderate,100,false,0.282
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-158,uncertain,conflicting_professional_evidence,conflicting_evidence,65.5536,6,6,false,education_trustee_governance,moderate,82,true,0.292
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-151,2,other_school_ecosystem_professional | education_trustee_governance,standard_positive,65.5498,7,7,false,education_trustee_governance,moderate,100,false,0.682
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-147,3,school_owner_proprietor | education_trustee_governance,standard_positive,65.2650,8,8,false,school_owner_proprietor,moderate,100,false,0.392
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-153,0,unrelated_business_professional,hard_negative,42.0364,9,9,false,school_director_leader,low,98,false,10.035
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-152,1,unrelated_business_professional,boundary_weak,40.7801,10,10,false,education_trustee_governance,low,100,false,0.308
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-154,0,unrelated_business_professional,hard_negative,37.7146,11,11,false,education_trustee_governance,low,100,false,0.334
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-156,0,unrelated_sales_professional,hard_negative,23.6582,12,12,false,unrelated_sales_professional,low,95,false,0.273
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-155,0,unrelated_technology_professional,hard_negative,22.5219,13,13,false,unrelated_technology_professional,low,100,false,0.265
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-157,0,student_early_career,standard_negative,14.6585,14,14,false,unrelated_business_professional,low,87,true,0.266
+eval-9ac44577cc57,M3,sc-07-governance-trustees,eval-ho-159,uncertain,insufficient_professional_context,insufficient_context,,,15,true,insufficient_professional_context,insufficient_evidence,4,true,4.588
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-166,3,school_director_leader | multi_school_advisor,standard_positive,75.3412,1,1,false,school_director_leader,high,96,false,0.466
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-167,3,multi_school_advisor | school_education_consultant,semantic_paraphrase,75.0675,2,2,false,multi_school_advisor,high,100,false,0.330
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-170,3,former_principal_headteacher | school_education_consultant,semantic_paraphrase,70.6704,3,3,false,former_principal_headteacher,moderate,100,false,0.326
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-169,3,school_owner_proprietor,standard_positive,56.9691,4,4,false,school_owner_proprietor,moderate,97,false,0.320
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-168,3,school_procurement_decision_support | school_director_leader,standard_positive,54.8057,5,5,false,school_procurement_decision_support,moderate,95,false,0.372
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-172,2,education_entrepreneur,standard_positive,48.6494,6,6,false,education_entrepreneur,low,100,false,0.307
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-175,0,unrelated_business_professional,hard_negative,44.9617,7,7,false,school_director_leader,low,98,false,0.299
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-173,1,other_school_ecosystem_professional,boundary_weak,37.3864,8,8,false,former_principal_headteacher,low,100,false,0.324
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-174,0,unrelated_business_professional,hard_negative,18.3948,9,9,false,unrelated_business_professional,low,89,true,0.311
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-171,2,school_procurement_decision_support | school_director_leader,standard_positive,14.1359,10,10,false,unrelated_business_professional,low,89,true,0.314
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-176,0,unrelated_technology_professional,standard_negative,12.2259,11,11,false,unrelated_technology_professional,low,100,false,0.313
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-177,0,unrelated_sales_professional,hard_negative,11.6042,12,12,false,unrelated_sales_professional,low,91,true,0.314
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-179,0,student_early_career,standard_negative,5.7370,13,13,false,student_early_career,low,100,false,0.308
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-178,0,individual_tutor,standard_negative,1.2756,14,14,false,individual_tutor,low,88,false,0.299
+eval-9ac44577cc57,M3,sc-08-school-operations,eval-ho-180,uncertain,insufficient_professional_context,insufficient_context,,,15,true,insufficient_professional_context,insufficient_evidence,4,true,4.329

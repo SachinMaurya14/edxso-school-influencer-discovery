@@ -1,0 +1,25 @@
+﻿evaluation_run_id,model_key,scenario_id,scenario_title,search_phrase,candidate_count,evaluable_count,uncertain_count,relevant_count,scored_count,abstained_count,ranking_coverage,p_at_5,p_at_10,p_at_20,r_at_5,r_at_10,r_at_20,ndcg_at_5,ndcg_at_10,ndcg_at_20,average_precision,reciprocal_rank,runtime_ms
+eval-9ac44577cc57,M1,sc-01-k12-b2b-sales,K12 B2B Sales,K12 B2B Sales,20,18,2,10,19,1,0.9500,0.6000,0.6000,,0.3000,0.6000,,0.4462,0.4973,,0.6134,0.5000,2.93
+eval-9ac44577cc57,M1,sc-02-school-procurement,School procurement,School procurement,20,18,2,10,19,1,0.9500,1.0000,0.6000,,0.5000,0.6000,,0.8777,0.7232,,0.8321,1.0000,1.79
+eval-9ac44577cc57,M1,sc-03-leadership-consulting,School leadership consulting,School leadership consulting,15,14,1,8,14,1,0.9333,0.8000,0.8000,,0.5000,1.0000,,0.8539,0.9540,,0.8553,1.0000,1.48
+eval-9ac44577cc57,M1,sc-04-edtech-partnerships,EdTech institutional partnerships,EdTech institutional partnerships,15,14,1,7,14,1,0.9333,0.8000,0.7000,,0.5714,1.0000,,0.7779,0.9245,,0.8955,1.0000,1.06
+eval-9ac44577cc57,M1,sc-05-school-network-dev,School network development,School network development,15,13,2,7,14,1,0.9333,1.0000,0.7000,,0.7143,1.0000,,0.8062,0.8708,,0.9325,1.0000,0.83
+eval-9ac44577cc57,M1,sc-06-multi-school-advisory,Multi-school academic advisory,Multi-school academic advisory,15,14,1,7,14,1,0.9333,0.8000,0.6000,,0.5714,0.8571,,0.7470,0.8256,,0.7953,1.0000,0.87
+eval-9ac44577cc57,M1,sc-07-governance-trustees,Education governance and trustees,Education governance and trustees,15,13,2,7,14,1,0.9333,0.8000,0.6000,,0.5714,0.8571,,0.7110,0.8168,,0.7015,1.0000,0.81
+eval-9ac44577cc57,M1,sc-08-school-operations,Institutional school operations,Institutional school operations,15,14,1,7,14,1,0.9333,1.0000,0.7000,,0.7143,1.0000,,0.9250,0.9907,,1.0000,1.0000,0.71
+eval-9ac44577cc57,M2,sc-01-k12-b2b-sales,K12 B2B Sales,K12 B2B Sales,20,18,2,10,19,1,0.9500,0.6000,0.6000,,0.3000,0.6000,,0.5650,0.6540,,0.6786,1.0000,347.32
+eval-9ac44577cc57,M2,sc-02-school-procurement,School procurement,School procurement,20,18,2,10,19,1,0.9500,0.6000,0.6000,,0.3000,0.6000,,0.7227,0.7757,,0.7841,1.0000,322.09
+eval-9ac44577cc57,M2,sc-03-leadership-consulting,School leadership consulting,School leadership consulting,15,14,1,8,14,1,0.9333,0.8000,0.7000,,0.5000,0.8750,,0.7081,0.8614,,0.8432,1.0000,207.68
+eval-9ac44577cc57,M2,sc-04-edtech-partnerships,EdTech institutional partnerships,EdTech institutional partnerships,15,14,1,7,14,1,0.9333,1.0000,0.7000,,0.7143,1.0000,,0.8196,0.9446,,1.0000,1.0000,204.41
+eval-9ac44577cc57,M2,sc-05-school-network-dev,School network development,School network development,15,13,2,7,14,1,0.9333,1.0000,0.7000,,0.7143,1.0000,,0.8062,0.8835,,1.0000,1.0000,247.21
+eval-9ac44577cc57,M2,sc-06-multi-school-advisory,Multi-school academic advisory,Multi-school academic advisory,15,14,1,7,14,1,0.9333,0.6000,0.7000,,0.4286,1.0000,,0.6399,0.8762,,0.7393,1.0000,262.51
+eval-9ac44577cc57,M2,sc-07-governance-trustees,Education governance and trustees,Education governance and trustees,15,13,2,7,14,1,0.9333,1.0000,0.7000,,0.7143,1.0000,,0.9165,0.9734,,1.0000,1.0000,259.81
+eval-9ac44577cc57,M2,sc-08-school-operations,Institutional school operations,Institutional school operations,15,14,1,7,14,1,0.9333,1.0000,0.7000,,0.7143,1.0000,,0.9031,0.9650,,0.9821,1.0000,259.70
+eval-9ac44577cc57,M3,sc-01-k12-b2b-sales,K12 B2B Sales,K12 B2B Sales,20,18,2,10,19,1,0.9500,1.0000,0.9000,,0.5000,0.9000,,0.7447,0.8630,,0.9698,1.0000,445.39
+eval-9ac44577cc57,M3,sc-02-school-procurement,School procurement,School procurement,20,18,2,10,19,1,0.9500,1.0000,0.9000,,0.5000,0.9000,,0.8281,0.9309,,0.9809,1.0000,17.07
+eval-9ac44577cc57,M3,sc-03-leadership-consulting,School leadership consulting,School leadership consulting,15,14,1,8,14,1,0.9333,1.0000,0.8000,,0.6250,1.0000,,0.9165,0.9694,,0.9861,1.0000,13.55
+eval-9ac44577cc57,M3,sc-04-edtech-partnerships,EdTech institutional partnerships,EdTech institutional partnerships,15,14,1,7,14,1,0.9333,1.0000,0.7000,,0.7143,1.0000,,0.9165,0.9569,,1.0000,1.0000,11.61
+eval-9ac44577cc57,M3,sc-05-school-network-dev,School network development,School network development,15,13,2,7,14,1,0.9333,1.0000,0.7000,,0.7143,1.0000,,0.9165,0.9831,,1.0000,1.0000,12.75
+eval-9ac44577cc57,M3,sc-06-multi-school-advisory,Multi-school academic advisory,Multi-school academic advisory,15,14,1,7,14,1,0.9333,1.0000,0.7000,,0.7143,1.0000,,0.9250,0.9860,,0.9821,1.0000,12.54
+eval-9ac44577cc57,M3,sc-07-governance-trustees,Education governance and trustees,Education governance and trustees,15,13,2,7,14,1,0.9333,1.0000,0.7000,,0.7143,1.0000,,0.9165,0.9825,,1.0000,1.0000,21.95
+eval-9ac44577cc57,M3,sc-08-school-operations,Institutional school operations,Institutional school operations,15,14,1,7,14,1,0.9333,1.0000,0.7000,,0.7143,1.0000,,1.0000,0.9942,,0.9571,1.0000,12.26

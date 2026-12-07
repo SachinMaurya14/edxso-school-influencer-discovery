@@ -1,0 +1,102 @@
+{
+  "benchmarkVersion": "edxso-eval-benchmark-v1.0.0",
+  "annotationVersion": "rubric-v1.0.0",
+  "frozenAt": "2026-12-06T00:00:00Z",
+  "datasetFingerprintSha256": "7ee626e4588a72cee659644d25642b0aa4426a7da9e4264a2c01a9f129934c23",
+  "totalRecords": 180,
+  "developmentRecordCount": 50,
+  "heldoutRecordCount": 130,
+  "splitRatio": {
+    "developmentPercent": 27.8,
+    "heldoutPercent": 72.2
+  },
+  "scenarioCount": 8,
+  "scenarios": [
+    {
+      "scenarioId": "sc-01-k12-b2b-sales",
+      "title": "K12 B2B Sales",
+      "searchPhrase": "K12 B2B Sales",
+      "developmentCount": 7,
+      "heldoutCount": 20
+    },
+    {
+      "scenarioId": "sc-02-school-procurement",
+      "title": "School procurement",
+      "searchPhrase": "School procurement",
+      "developmentCount": 7,
+      "heldoutCount": 20
+    },
+    {
+      "scenarioId": "sc-03-leadership-consulting",
+      "title": "School leadership consulting",
+      "searchPhrase": "School leadership consulting",
+      "developmentCount": 6,
+      "heldoutCount": 15
+    },
+    {
+      "scenarioId": "sc-04-edtech-partnerships",
+      "title": "EdTech institutional partnerships",
+      "searchPhrase": "EdTech institutional partnerships",
+      "developmentCount": 6,
+      "heldoutCount": 15
+    },
+    {
+      "scenarioId": "sc-05-school-network-dev",
+      "title": "School network development",
+      "searchPhrase": "School network development",
+      "developmentCount": 6,
+      "heldoutCount": 15
+    },
+    {
+      "scenarioId": "sc-06-multi-school-advisory",
+      "title": "Multi-school academic advisory",
+      "searchPhrase": "Multi-school academic advisory",
+      "developmentCount": 6,
+      "heldoutCount": 15
+    },
+    {
+      "scenarioId": "sc-07-governance-trustees",
+      "title": "Education governance and trustees",
+      "searchPhrase": "Education governance and trustees",
+      "developmentCount": 6,
+      "heldoutCount": 15
+    },
+    {
+      "scenarioId": "sc-08-school-operations",
+      "title": "Institutional school operations",
+      "searchPhrase": "Institutional school operations",
+      "developmentCount": 6,
+      "heldoutCount": 15
+    }
+  ],
+  "gradeDistributionAll": {
+    "grade3": 59,
+    "grade2": 28,
+    "grade1": 14,
+    "grade0": 59,
+    "uncertain": 20
+  },
+  "gradeDistributionDevelopment": {
+    "grade3": 17,
+    "grade2": 7,
+    "grade1": 3,
+    "grade0": 15,
+    "uncertain": 8
+  },
+  "gradeDistributionHeldout": {
+    "grade3": 42,
+    "grade2": 21,
+    "grade1": 11,
+    "grade0": 44,
+    "uncertain": 12
+  },
+  "syntheticNotice": "SYNTHETIC EVALUATION MATERIAL ONLY. All records represent fictional synthetic professional contexts authored solely for EDXSO Phase 09 offline evaluation and do not depict real LinkedIn individuals.",
+  "annotationProvenance": "AI-authored rubric-based synthetic labels (rubric-v1.0.0), grounded in the assignment criteria independently of production model scores. Not yet independently validated by human domain experts; benchmark conclusions are provisional.",
+  "humanValidated": false,
+  "partitioningStrategy": "Grouped partitioning by unique archetypeGroupId across 8 discovery scenarios (~28% development, ~72% held-out) so no archetype group, synthetic identity, or near-duplicate text spans both partitions.",
+  "files": {
+    "development": "data/evaluation/development.json",
+    "heldout": "data/evaluation/heldout.json",
+    "humanReviewTemplate": "data/evaluation/annotation-review-template.csv"
+  }
+}
